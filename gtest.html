@@ -1,6 +1,0 @@
-<!doctype html><html><head><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width"><title>g</title></head><body style="background:#0f1729;color:#fff;font:14px sans-serif;padding:20px">
-<div id="b" style="width:400px;height:44px;background:#fff;border-radius:999px;overflow:hidden"></div><pre id="log"></pre>
-<script>const L=m=>document.getElementById('log').textContent+=m+'\n';
-const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.onload=()=>{L('gsi loaded');try{google.accounts.id.initialize({client_id:'1059735496370-0rarsg7b10lmpm24ri0k22oh4fh4fmr6.apps.googleusercontent.com',callback:r=>L('callback'),ux_mode:'popup'});google.accounts.id.renderButton(document.getElementById('b'),{theme:'outline',size:'large',shape:'pill',text:'continue_with',width:400});L('rendered');setTimeout(()=>{const f=document.querySelector('#b iframe');L('iframe: '+(f?f.src.slice(0,200)+' '+f.offsetWidth+'x'+f.offsetHeight:'none'))},3000)}catch(e){L('err '+e)}};s.onerror=()=>L('gsi failed');document.head.appendChild(s);
-const oe=console.error;console.error=(...a)=>{L('E: '+a.join(' '));oe(...a)};const ow=console.warn;console.warn=(...a)=>{L('W: '+a.join(' '));ow(...a)};const ol=console.log;console.log=(...a)=>{L('L: '+a.join(' '));ol(...a)};
-</script></body></html>
