@@ -403,6 +403,26 @@ footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;pad
 @media(max-width:560px){.fx .tm .nm{white-space:normal;overflow:visible}}
 
 .tlg{display:inline-flex;vertical-align:middle;margin-right:10px}.tlg .bd{width:26px;height:26px;font-size:9px}
+
+.evh{color:var(--mute);margin:-4px 0 14px;font-size:14px}.evh b{color:var(--ink)}
+.fc2{gap:4px;padding:14px 16px 12px}
+.fc2 .fh{display:flex;align-items:center;gap:8px;margin-bottom:6px;min-width:0}
+.fc2 .wc{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 11.5px Inter,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#b8c4dd}
+.fc2 .me{flex:none;background:var(--acc);color:#0B1120;border-radius:999px;padding:2px 9px;font:800 11px Inter,sans-serif;letter-spacing:.3px}
+.fc2 .tbelt{flex:none;background:rgba(255,184,0,.16);color:var(--amber);border:1px solid rgba(255,184,0,.4);border-radius:999px;padding:1px 8px;font:700 11px Inter,sans-serif}
+.fc2 .fh .more{margin-left:auto;flex:none;font-size:12px;color:var(--mute)}
+.fr2{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;line-height:1.2}
+.fr2 .fn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fr2.lo{color:var(--mute);font-weight:500}.fr2.lo .bd{filter:grayscale(.7);opacity:.55}
+.wtag{margin-left:auto;flex:none;background:var(--acc);color:#0B1120;font:800 12px Inter,sans-serif;border-radius:6px;padding:2px 7px}
+.vs2{font:italic 800 13px "Barlow Condensed",sans-serif;color:#5d6a86;letter-spacing:1px;padding-left:40px;line-height:1}
+.fm{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;align-items:center;gap:8px;font-size:13px;color:#cdd6ea;min-height:34px}
+.fm .fd{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mt{flex:none;font:800 11.5px Inter,sans-serif;border-radius:6px;padding:3px 8px;letter-spacing:.3px}
+.mt.ko{background:rgba(255,77,90,.18);color:#ff8a93}.mt.sub{background:rgba(0,210,255,.15);color:var(--cyan)}.mt.dec{background:rgba(255,184,0,.15);color:var(--amber)}
+.fc2.main{grid-column:span 2;background:linear-gradient(135deg,rgba(204,255,0,.10),rgba(0,210,255,.06) 45%,var(--card) 75%);border-color:rgba(204,255,0,.35)}
+.fc2.main .fr2{font-size:22px}.fc2.main .fr2 .bd{width:40px;height:40px;font-size:13px}.fc2.main .vs2{padding-left:50px;font-size:15px}
+@media(max-width:700px){.fc2.main{grid-column:auto}.fc2.main .fr2{font-size:18px}}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -468,8 +488,13 @@ document.addEventListener('click',e=>{const b=e.target.closest('.seemore');if(!b
 function crCard(g,i,live){const w=win(g);return `<button class="card cc${live?' live':''}${wm(g.h,g.a)}" data-g="${i}"><div class="tour"><span class="tl" title="${esc(g.comp)} · ${esc(g.t)}">${esc(g.comp)} · ${esc(g.t)}</span><span class="more">Details ›</span></div>
  ${[['h',g.h,g.hs],['a',g.a,g.as]].map(([k,n,s])=>`<div class="ln${w&&w!==k?' l':''}"><span class="tmn">${bd(n)}${esc(n)}</span><span class="num">${esc(s).replace(/\(([\d.]+)\)/g,'<small>$1 ov</small>').replace(/ &amp; /g,'<br>&amp; ')}</span></div>`).join('')}
  ${g.note?`<div class="rs">${esc(g.note)}</div>`:''}</button>`}
-function fightCard(g,i){const w=win(g);return `<button class="card cc" data-g="${i}"><div class="tour"><span class="tl" title="${esc(g.comp)} · ${esc(g.t)}">${esc(g.comp)} · ${esc(g.t)}</span><span class="more">Details ›</span></div>
- <div class="ln${w==='a'?' l':''}"><span>${esc(g.h)}</span></div><div class="ln${w==='h'?' l':''}"><span>${esc(g.a)}</span></div><div class="rs">${esc(g.note)}</div></button>`}
+function fMeth(note){const n=String(note||'');const c=/ko|tko/i.test(n)?['KO/TKO','ko']:/submission/i.test(n)?['SUB','sub']:/decision/i.test(n)?['DEC','dec']:/draw/i.test(n)?['DRAW','dec']:['',''];
+ const r=(n.match(/round (\d+)/i)||[])[1],t=(n.match(/\(([\d:]+)\)/)||[])[1],d=/split/i.test(n)?'Split decision':/majority/i.test(n)?'Majority decision':/unanimous/i.test(n)?'Unanimous decision':/submission/i.test(n)?'Submission':/ko|tko/i.test(n)?'Knockout':'';
+ return{m:c[0],c:c[1],det:[d,r?'Round '+r:'',t].filter(Boolean).join(' · ')}}
+function fightCard(g,i,main){const w=win(g),M=fMeth(g.note),parts=String(g.comp||'').split(' · '),wc=parts.slice(1).join(' · ')||parts[0];const title=/title/i.test(wc);
+ const row=k=>{const n=k==='h'?g.h:g.a;return `<div class="fr2${w&&w!==k?' lo':''}">${iniBadge(n)}<span class="fn">${esc(n)}</span>${w===k?'<span class="wtag" aria-label="Winner">W</span>':''}</div>`};
+ return `<button class="card cc fc2${main?' main':''}" data-g="${i}"><div class="fh">${main?'<span class="me">Main event</span>':''}<span class="wc">${esc(wc.replace(/\s*title fight/i,''))}</span>${title?'<span class="tbelt">Title fight</span>':''}<span class="more">Details ›</span></div>
+ ${row('h')}<div class="vs2">VS</div>${row('a')}<div class="fm">${M.m?`<span class="mt ${M.c}">${M.m}</span>`:''}<span class="fd">${esc(M.det||g.note||'')}</span></div></button>`}
 const FLAG={'Sri Lanka':'sri-lanka','India':'india','Australia':'australia','New Zealand':'new-zealand','Bangladesh':'bangladesh','Pakistan':'pakistan','Uganda':'uganda','Italy':'italy','UAE':'uae','United Arab Emirates':'uae','Kuwait':'kuwait'};
 const LF={'premier-league':['england'],'champions-league':['europe'],'la-liga':['spain'],'serie-a':['italy'],'bundesliga':['germany'],'ligue-1':['france'],'nba':['usa'],'nfl':['usa'],'nhl':['usa','canada']};
 const DRV={'Kimi Antonelli':'italy','Max Verstappen':'netherlands','George Russell':'uk','Lando Norris':'uk','Lewis Hamilton':'uk','Charles Leclerc':'monaco','Oscar Piastri':'australia','Isack Hadjar':'france','Liam Lawson':'new-zealand','Pierre Gasly':'france','Arvid Lindblad':'uk','Franco Colapinto':'argentina','Oliver Bearman':'uk','Gabriel Bortoleto':'brazil','Nico Hülkenberg':'germany','Carlos Sainz':'spain','Esteban Ocon':'france','Fernando Alonso':'spain','Alex Albon':'thailand','Yuki Tsunoda':'japan','Ryo Hirakawa':'japan','Lance Stroll':'canada','Valtteri Bottas':'finland','Sergio Pérez':'mexico','Rafael Câmara':'brazil'};
@@ -519,7 +544,7 @@ function showSport(key){
   body=`<p class="empty" style="margin-top:20px">${esc(sp.season)}</p><div class="cols"><div><h3>Last race</h3><button class="card" data-g="${i}"><div class="tour">${esc(r.name)} · ${esc(r.t)}<span class="more">Full result ›</span></div>${r.rows.slice(0,3).map((x,k)=>`<div class="ln"><span>P${k+1} · ${DRV[x[0]]?fimg(DRV[x[0]],'dfl'):''}${esc(x[0])} <span style="color:var(--mute);font-weight:500">${esc(x[1])}</span></span><span>${esc(x[2])}</span></div>`).join('')}<div class="rs">${esc(r.note)}</div></button>
   <h3>Next race</h3><div class="card" style="cursor:default"><div class="tour">${esc(nx.name)}</div><div class="ln"><span>${esc(nx.t)}</span></div><div class="rs" style="color:var(--mute);font-weight:500">${esc(nx.note)}</div></div>
   <h3>Constructors</h3>${tb(['#','Team','Pts'],sp.teams,0)}</div><div><h3>Drivers</h3>${tb(['#','Driver','Team','Pts'],sp.drivers,1)}</div></div>`}
- else if(sp.kind==='fight') body=block('Latest event',sp.results,(g,i)=>fightCard(g,i))+(sp.upcoming.length?'':'<h3>Coming up</h3><p class="empty">The next card will show here once it is scheduled.</p>');
+ else if(sp.kind==='fight'){const R=sp.results||[],ev=R[0]?String(R[0].comp||'').split(' · ')[0]:'';body=(R.length?`<h3>Latest event</h3><p class="evh"><b>${esc(ev)}</b> · ${esc(R[0].t)} · ${R.length} fights</p>`+lim(`<div class="grid fgrid lim">${R.map((g,k)=>hideX(fightCard(g,reg(g,sp,'Latest event'),k===0),k>=9)).join('')}</div>`,R.length,9,'fights'):'')+(sp.upcoming.length?'':'<h3>Coming up</h3><p class="empty">The next card will show here once it is scheduled.</p>')}
  else{const R=sp.results||[],F=R.find(g=>g.id&&D.details[g.id])||R[0],rest=R.filter(g=>g!==F);
   const top=F?feat(sp,F,reg(F,sp,'Latest results')):'';
   const res=rest.length?`<h3>Latest results</h3>`+lim(`<div class="rg lim">${rest.map((g,k)=>hideX(resCard(sp,g,reg(g,sp,'Latest results')),k>=6)).join('')}</div>`,rest.length,6,'results'):'';
@@ -527,7 +552,7 @@ function showSport(key){
   body=lv+top+ad('sport')+(sp.table?`<div class="cols"><div>${res}</div><div><h3>Table</h3>${table(sp.table)}</div></div>`:res)+fixtures(sp,sp.upcoming)}
  const NS=(N.items||[]).filter(n=>SK(n.sport)===sp.key);
  if(NS.length)body=`<h3>Latest news</h3><div class="news">${NS.map(n=>story(n,'nw')).join('')}</div>`+body;
- const chips=[];if(sp.table)chips.push(['Leader',sp.table.rows[0][0]+' · '+sp.table.rows[0][4]+' pts']);if(sp.kind==='f1'&&sp.drivers)chips.push(['Champion',sp.drivers[0][0]]);if(sp.results&&sp.results.length)chips.push(['Results',sp.results.length+(sp.results.length===1?' game':' games')]);if(sp.upcoming&&sp.upcoming[0])chips.push(['Next',sp.upcoming[0].t]);if(sp.live&&sp.live.length)chips.push(['Live now',sp.live.length+(sp.live.length===1?' game':' games')]);
+ const chips=[];if(sp.table)chips.push(['Leader',sp.table.rows[0][0]+' · '+sp.table.rows[0][4]+' pts']);if(sp.kind==='f1'&&sp.drivers)chips.push(['Champion',sp.drivers[0][0]]);if(sp.results&&sp.results.length)chips.push(['Results',sp.results.length+(sp.kind==='fight'?(sp.results.length===1?' fight':' fights'):(sp.results.length===1?' game':' games'))]);if(sp.upcoming&&sp.upcoming[0])chips.push(['Next',sp.upcoming[0].t]);if(sp.live&&sp.live.length)chips.push(['Live now',sp.live.length+(sp.live.length===1?' game':' games')]);
  $('main').innerHTML=`<div class="head"><img src="${esc(imgOf(sp.key))}" alt="" aria-hidden="true"><div><h2>${ico(sp.key,'hi')}${esc(sp.name)}</h2><div class="chips">${chips.map(c=>`<span><small>${esc(c[0])}</small>${esc(c[1])}</span>`).join('')}</div></div><div class="watchbar">${W.map(w=>`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.label)}</a>`).join('')}</div></div>${body}`;
 }
 
