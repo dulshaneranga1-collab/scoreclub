@@ -12,7 +12,7 @@
  "cricket": [
   {
    "st": "done",
-   "comp": "2nd Match · Bhutan T20I Tri-Series",
+   "comp": "2nd Match \u00b7 Bhutan T20I Tri-Series",
    "h": "Bhutan",
    "a": "Bahrain",
    "hs": "125/7 (20)",
@@ -22,7 +22,7 @@
   },
   {
    "st": "done",
-   "comp": "1st Match · Bhutan T20I Tri-Series",
+   "comp": "1st Match \u00b7 Bhutan T20I Tri-Series",
    "h": "Bhutan",
    "a": "Maldives",
    "hs": "153/10 (19.2)",
@@ -32,17 +32,17 @@
   },
   {
    "st": "done",
-   "comp": "10th Match · Group A",
+   "comp": "10th Match \u00b7 Group A",
    "h": "Pakistan Women U19",
    "a": "Indonesia Women U19",
-   "hs": "131/8 (20) & 77/10 (19.2)",
-   "as": "",
+   "hs": "131/8 (20)",
+   "as": "77/10 (19.2)",
    "note": "Pakistan Women U19 won by 54 runs",
    "t": "Result"
   },
   {
    "st": "done",
-   "comp": "9th Match · Group A",
+   "comp": "9th Match \u00b7 Group A",
    "h": "India Women U19",
    "a": "Thailand Women U19",
    "hs": "182/4 (20)",
@@ -52,7 +52,7 @@
   },
   {
    "st": "done",
-   "comp": "8th Match · Group B",
+   "comp": "8th Match \u00b7 Group B",
    "h": "Bangladesh Women U19",
    "a": "Nepal Women U19",
    "hs": "86/4 (15.4)",
