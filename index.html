@@ -70,7 +70,7 @@ button{font:inherit;color:inherit}
 .topbar nav{position:static;background:none;border:0;backdrop-filter:none}.topbar nav a{font-size:14px;color:#b8c4dd;padding:8px 10px;min-height:44px}
 @media(max-width:560px){.topbar nav{display:none}}
 </style>
-<div class="topbar"><div class="wrap"><a class="logo" href="#news"><img src="logo-full.png" alt="ScoreClub · Sports news and live scores" width="243" height="45"></a><nav aria-label="Quick links" style="display:flex;gap:4px"><a href="#features">Features</a><a href="#news">News</a><a href="#cricket">Cricket</a></nav></div></div>
+<div class="topbar"><div class="wrap"><a class="logo" href="#news"><img src="logo-full.png" alt="ScoreClub · Sports news and live scores" width="243" height="45"></a><div class="tsearch" role="search"><svg class="qi" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search teams, games, leagues, news" aria-label="Search ScoreClub" autocomplete="off" spellcheck="false" aria-controls="qres" aria-expanded="false"><div id="qres" class="qres" hidden></div><span id="qcount" class="sr" aria-live="polite"></span></div><nav class="qlinks" aria-label="Quick links" style="display:flex;gap:4px"><a href="#features">Features</a><a href="#news">News</a></nav><button type="button" class="signup" id="signupBtn">Sign up</button></div></div>
 <header class="hero">
 
  <div class="wrap">
@@ -343,6 +343,39 @@ footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;pad
 .cols .rg{grid-template-columns:minmax(0,1fr)}
 .nm{overflow-wrap:normal;word-break:normal}
 @media(max-width:560px){.nm{overflow-wrap:break-word}}
+
+.topbar .wrap{flex-wrap:wrap;row-gap:8px}
+.tsearch{position:relative;flex:1 1 300px;max-width:520px;margin-left:auto}
+.tsearch .qi{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:#8e9bb8;pointer-events:none}
+#q{width:100%;height:42px;border-radius:999px;border:1px solid var(--line);background:#141d33;color:#fff;font:500 15px Inter,sans-serif;padding:0 16px 0 38px}
+#q::placeholder{color:#7f8ba6}#q:focus-visible{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
+.qres{position:absolute;top:calc(100% + 8px);left:0;right:0;min-width:min(420px,92vw);max-height:min(70vh,560px);overflow:auto;background:#141d33;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.5);z-index:30;padding:6px}
+.qg+.qg{border-top:1px solid var(--line);margin-top:4px;padding-top:4px}
+.qh{font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--acc);padding:8px 10px 4px}
+.qr{display:block;width:100%;text-align:left;background:none;border:0;border-radius:10px;padding:8px 10px;color:#fff;cursor:pointer;font:inherit;min-height:44px}
+.qr b{display:block;font-weight:600;font-size:15px;overflow-wrap:anywhere}.qr span{display:block;font-size:12.5px;color:#9aa7c0;margin-top:2px;overflow-wrap:anywhere}
+.qr:hover,.qr:focus-visible{background:rgba(204,255,0,.1);outline:none}.qr:focus-visible{box-shadow:inset 0 0 0 2px var(--acc)}
+.qr.qlive b::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--live);margin-right:7px;vertical-align:middle}
+.qe{margin:0;padding:14px 12px;color:#b8c4dd;font-size:14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.signup{flex:none;height:42px;padding:0 18px;border-radius:999px;border:0;background:var(--acc);color:#0B1120;font:700 15px Inter,sans-serif;cursor:pointer}
+.signup:hover{filter:brightness(1.08)}.signup:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:1000px){.qlinks{display:none!important}}
+@media(max-width:640px){.tsearch{order:3;flex-basis:100%;max-width:none;margin:0 0 4px}.qres{min-width:0}.signup{margin-left:auto;height:38px;padding:0 14px;font-size:14px}}
+.sh.su{background:linear-gradient(135deg,#162544,#0B1120);padding-bottom:18px}
+.flb{display:block;float:none;width:auto;position:static;font-weight:600;font-size:15px;margin:4px 0 8px;padding:0;color:var(--ink)}
+.sh.su{min-height:0;padding-top:16px}.sh.su h2{margin-top:18px}
+.fi{width:100%;height:46px;border-radius:10px;border:1px solid var(--line);background:#0B1120;color:#fff;font:500 16px Inter,sans-serif;padding:0 14px}
+.fi:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.fs2{border:0;margin:18px 0 0;padding:0}.chk{display:flex;flex-wrap:wrap;gap:8px}
+.chk label{display:inline-flex;align-items:center;gap:8px;background:#0B1120;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px}
+.chk input{accent-color:#CCFF00;width:16px;height:16px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.ferr{min-height:1.2em;color:#ff7b85;font-size:14px;margin:12px 0 0}
+.fgo2{margin-top:8px;height:46px;padding:0 22px;border-radius:999px;border:0;background:var(--acc);color:#0B1120;font:700 16px Inter,sans-serif;cursor:pointer}
+.fgo2:disabled{opacity:.6;cursor:progress}.fgo2:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.fnote{font-size:13px;color:var(--mute);margin-top:14px}.fnote a{color:var(--cyan)}
+.sudone h3{margin:6px 0 8px}.sudone p{color:#cdd6ea}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -352,13 +385,14 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const $=id=>document.getElementById(id);
 let D,cur,lastFocus,G=[],N={items:[]},FE={items:[]};
 /* AdSense: on your own domain, set client to your 'ca-pub-…' ID and each slot to an ad-unit ID. Empty = no ads, no space used. */
+const SIGNUP_URL='';
 const ADS={client:'',slots:{top:'',sport:'',feed:'',story:''}};
 const ad=k=>ADS.client&&ADS.slots[k]?`<div class="ad"><span>Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(ADS.slots[k])}" data-ad-format="auto" data-full-width-responsive="true"></ins></div>`:'';
 function fillAds(){if(!ADS.client)return;document.querySelectorAll('ins.adsbygoogle:not([data-adsbygoogle-status])').forEach(()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
 if(ADS.client){const s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+encodeURIComponent(ADS.client);document.head.appendChild(s)}
 const PAGES={
 about:['About this site',`<p>ScoreClub is an independent sports site for fans everywhere. It brings together live scores, results, fixtures and tables for cricket, Formula 1, top European football leagues, the NBA, NFL, NHL and UFC, with all times shown in your own time zone.</p><p>Scores and tables refresh twice a day and news refreshes every hour. Our Features section carries original previews, reviews and analysis, and news stories are short summaries written for this site, with links to the original reporting. Photos are from Unsplash and flags from Wikimedia Commons.</p><p>This site is not affiliated with any league, team, broadcaster or governing body.</p>`],
-privacy:['Privacy policy',`<p><b>Last updated:</b> 15 December 2026</p><h4>What we collect</h4><p>This site does not ask you to create an account or submit personal details. Like most websites, the servers that host it may log standard technical information such as your IP address, browser type and the pages you visit.</p><h4>Advertising and cookies</h4><p>This site may show ads served by Google and other third-party vendors. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet. These third parties may place and read cookies on your browser, or use web beacons or IP addresses, to collect information as a result of ad serving on this site.</p><p>You can opt out of personalised advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info" target="_blank" rel="noopener">www.aboutads.info</a>. To learn how Google uses information from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p><h4>Consent</h4><p>Where the law requires it, including for visitors in the European Economic Area, the UK and Switzerland, we ask for your consent before personalised ads or non-essential cookies are used.</p><h4>Links to other sites</h4><p>Stories link to outside news sites and to YouTube. Those sites have their own privacy policies.</p><h4>Contact</h4><p>Questions about this policy can be sent using the details on the Contact page.</p>`],
+privacy:['Privacy policy',`<p><b>Last updated:</b> 15 December 2026</p><h4>What we collect</h4><p>You can use this site without an account. If you choose to sign up for updates, we store the email address and sports you give us in a private Google Sheet and use them only to send ScoreClub updates. To unsubscribe or have your details deleted, email scoreclubhelp@gmail.com. Like most websites, the servers that host it may log standard technical information such as your IP address, browser type and the pages you visit.</p><h4>Advertising and cookies</h4><p>This site may show ads served by Google and other third-party vendors. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet. These third parties may place and read cookies on your browser, or use web beacons or IP addresses, to collect information as a result of ad serving on this site.</p><p>You can opt out of personalised advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info" target="_blank" rel="noopener">www.aboutads.info</a>. To learn how Google uses information from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p><h4>Consent</h4><p>Where the law requires it, including for visitors in the European Economic Area, the UK and Switzerland, we ask for your consent before personalised ads or non-essential cookies are used.</p><h4>Links to other sites</h4><p>Stories link to outside news sites and to YouTube. Those sites have their own privacy policies.</p><h4>Contact</h4><p>Questions about this policy can be sent using the details on the Contact page.</p>`],
 terms:['Terms of use',`<p><b>Last updated:</b> 15 December 2026</p><h4>Information only</h4><p>Scores, fixtures, tables and news on this site are provided for general information. We work to keep them accurate and up to date, but they can be delayed or contain errors, so please check official sources before relying on them.</p><h4>Content</h4><p>Features and news summaries are written for this site. Linked articles, videos and broadcasters belong to their owners. Photos are used under the Unsplash licence, and flags come from Wikimedia Commons.</p><h4>No affiliation</h4><p>This site is independent and is not endorsed by any league, team, governing body or broadcaster. Team and competition names are used only to identify them.</p><h4>Changes</h4><p>We may update these terms from time to time. The date above shows the latest version.</p>`],
 contact:['Contact',`<p>For corrections, feedback or advertising questions, email: <a href="mailto:scoreclubhelp@gmail.com" style="color:var(--cyan);font-weight:600">scoreclubhelp@gmail.com</a></p><p>Please include the page or story you are writing about.</p>`]};
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
@@ -530,6 +564,72 @@ function relLocal(s){return s.replace(RELRE,(m,w,hh,mm,ap)=>{const c=new Date(Da
  const lab=dd===0?'Today':dd===1?'Tomorrow':dd===-1?'Yesterday':x.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
  return lab+', '+x.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})})}
 function localize(o){if(Array.isArray(o))return o.map(localize);if(o&&typeof o==='object'){for(const k in o)o[k]=localize(o[k]);return o}return typeof o==='string'?relLocal(toLocal(o)):o}
+let QIX=null;
+function buildSI(){const out=[],seenT={},add=o=>out.push(o);const nm=s=>(sportOf(s.key).name||s.name);
+ D.sports.forEach(s=>{const tab=SK(s.key);if(s.key!=='sri-lanka')add({k:'Sports',t:s.name,s:'Scores, results and fixtures',href:'#'+tab,hay:s.name+' '+s.key});
+  [['live','Live','Live'],['results','Results','Latest results'],['upcoming','Coming up','Coming up']].forEach(([f,grp,lab])=>(s[f]||[]).forEach(g=>{if(!g.h)return;
+   const sc=f!=='upcoming'&&g.hs!==undefined&&g.hs!==''?`${g.hs}${g.as!==undefined&&g.as!==''?' – '+g.as:''}`:'';
+   add({k:grp,t:`${g.h} v ${g.a}`,s:[nm(s),g.comp||g.tag,sc,g.note&&f!=='upcoming'?g.note:'',g.t].filter(Boolean).join(' · '),g,sp:s,lab,hay:[g.h,g.a,nm(s),s.name,g.comp,g.tag].join(' ')})}));
+  if(s.table)(s.table.rows||[]).forEach(r=>{if(seenT[r[0]])return;seenT[r[0]]=1;add({k:'Teams',t:r[0],s:nm(s)+' · table position '+((s.table.rows.indexOf(r))+1),href:'#'+tab,hay:r[0]+' '+nm(s)})});
+  if(s.kind==='f1'){if(s.race)add({k:'Results',t:s.race.name,s:'Formula 1 · '+s.race.t,href:'#f1',hay:s.race.name+' formula 1 f1 grand prix'});
+   if(s.next)add({k:'Coming up',t:s.next.name,s:'Formula 1 · '+s.next.t,href:'#f1',hay:s.next.name+' formula 1 f1 grand prix'});
+   (s.drivers||[]).forEach(r=>add({k:'Teams',t:r[0],s:'Formula 1 driver · '+r[1]+' · '+r[2]+' pts',href:'#f1',hay:r[0]+' '+r[1]+' f1 driver'}));
+   (s.teams||[]).forEach(r=>add({k:'Teams',t:r[0],s:'Formula 1 team · '+r[1]+' pts',href:'#f1',hay:r[0]+' f1 constructor team'}))}});
+ (N.items||[]).forEach((n,i)=>add({k:'News',t:n.title,s:[sportOf(n.sport).name,n.time,n.source].filter(Boolean).join(' · '),n:i,hay:n.title+' '+(n.summary||'')+' '+(sportOf(n.sport).name||'')}));
+ (FE.items||[]).forEach(f=>add({k:'Features',t:f.title,s:'Feature · '+(sportOf(f.sport).name||'')+' · '+(f.date||''),href:'#f-'+f.slug,hay:f.title+' '+(f.dek||'')+' '+(sportOf(f.sport).name||'')}));
+ Object.entries(PAGES).forEach(([k,v])=>add({k:'Pages',t:v[0],s:'ScoreClub',href:'#'+k,hay:v[0]+' '+k}));
+ const AL=[['big bash','bbl'],['premier league','epl pl'],['champions league','ucl'],['indian premier league','ipl'],['formula 1','f1'],['la liga','laliga'],['ligue 1','ligue1'],['serie a','seriea'],['one day international','odi'],['odi','one day'],['t20','twenty20'],['women','womens'],['national basketball','nba'],['basketball','nba'],['ufc','mma']];
+ out.forEach(o=>{const lo=String(o.hay+' '+o.t).toLowerCase();AL.forEach(([a,b])=>{if(lo.includes(a))o.hay+=' '+b});o.h=nmq(o.hay+' '+o.t);o.tt=nmq(o.t)});return out}
+const nmq=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9/]+/g,' ').trim();
+const GORD=['Live','Sports','Teams','Results','Coming up','News','Features','Pages'];
+function runSearch(q){const box=$('qres'),inp=$('q');const qq=nmq(q);if(!qq){box.hidden=true;inp.setAttribute('aria-expanded','false');$('qcount').textContent='';return}
+ if(!QIX)QIX=buildSI();const toks=qq.split(' ');
+ const hits=QIX.filter(o=>toks.every(t=>(' '+o.h).includes(' '+t))).map(o=>({o,sc:(o.tt.startsWith(qq)?4:0)+(toks.every(t=>(' '+o.tt).includes(' '+t))?2:0)+(o.k==='Live'?1:0)}));
+ const by={};hits.sort((a,b)=>b.sc-a.sc).forEach(x=>{(by[x.o.k]=by[x.o.k]||[]).push(x.o)});
+ const groups=GORD.filter(k=>by[k]).map(k=>[k,by[k].slice(0,k==='Results'||k==='Coming up'?8:6)]);
+ const total=groups.reduce((a,[,v])=>a+v.length,0);
+ box.innerHTML=total?groups.map(([k,v])=>`<div class="qg"><div class="qh">${esc(k)}</div>${v.map(o=>`<button type="button" class="qr${o.k==='Live'?' qlive':''}" data-si="${QIX.indexOf(o)}"><b>${esc(o.t)}</b><span>${esc(o.s)}</span></button>`).join('')}</div>`).join('')
+  :`<p class="qe">No matches for “${esc(q)}”. Try a team, league, player or competition.</p>`;
+ box.hidden=false;inp.setAttribute('aria-expanded','true');$('qcount').textContent=total?total+' results':'No results'}
+function closeSearch(clear){const box=$('qres');box.hidden=true;$('q').setAttribute('aria-expanded','false');if(clear)$('q').value=''}
+function pickSI(i){const o=QIX&&QIX[i];if(!o)return;closeSearch(true);
+ if(o.g){open(reg(o.g,o.sp,o.lab));return}
+ if(o.n!==undefined){openStory(o.n);return}
+ if(o.href){if(location.hash===o.href)route();else location.hash=o.href;setTimeout(()=>window.scrollTo({top:$('tabs').offsetTop}),60)}}
+(function(){const inp=$('q'),box=$('qres');let t;
+ inp.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(()=>runSearch(inp.value),90)});
+ inp.addEventListener('focus',()=>{if(inp.value)runSearch(inp.value)});
+ inp.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){const f=box.querySelector('.qr');if(f){e.preventDefault();f.focus()}}else if(e.key==='Escape'){closeSearch(true)}else if(e.key==='Enter'){const f=box.querySelector('.qr');if(f){e.preventDefault();pickSI(+f.dataset.si)}}});
+ box.addEventListener('click',e=>{const b=e.target.closest('.qr');if(b)pickSI(+b.dataset.si)});
+ box.addEventListener('keydown',e=>{const all=[...box.querySelectorAll('.qr')],i=all.indexOf(document.activeElement);
+  if(e.key==='ArrowDown'){e.preventDefault();(all[i+1]||all[i]).focus()}else if(e.key==='ArrowUp'){e.preventDefault();i>0?all[i-1].focus():inp.focus()}else if(e.key==='Escape'){closeSearch();inp.focus()}});
+ document.addEventListener('click',e=>{if(!e.target.closest('.tsearch'))closeSearch()});
+ document.addEventListener('keydown',e=>{if(e.key==='/'&&!/input|textarea/i.test((e.target.tagName||''))&&!$('ov').classList.contains('on')){e.preventDefault();inp.focus()}});
+ $('signupBtn').addEventListener('click',openSignup)})();
+const SPORTS_PICK=['Cricket','Football','Formula 1','NBA','NFL','NHL','UFC'];
+function openSignup(){lastFocus=document.activeElement;
+ $('panel').innerHTML=`<div class="sh su"><div class="top"><span class="sb2">ScoreClub</span><button class="x" id="cls" aria-label="Close">×</button></div><h2 id="pTitle">Sign up for updates</h2><div class="meta">Big results, live-match alerts and a weekly round-up. Free, and you can unsubscribe any time.</div></div>
+ <div class="pb"><form id="suForm" novalidate>
+  <label class="flb" for="suEmail">Email address</label>
+  <input class="fi" id="suEmail" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@example.com" aria-describedby="suErr">
+  <fieldset class="fs2"><legend class="flb">Sports you follow (optional)</legend><div class="chk">${SPORTS_PICK.map((s,i)=>`<label><input type="checkbox" name="sports" value="${esc(s)}"${i<2?' checked':''}> ${esc(s)}</label>`).join('')}</div></fieldset>
+  <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+  <p id="suErr" class="ferr" role="alert"></p>
+  <button class="fgo2" id="suGo" type="submit">Sign me up</button>
+  <p class="fnote">We only use your email for ScoreClub updates. See our <a href="#privacy">Privacy policy</a>.</p>
+ </form><div id="suDone" class="sudone" role="status" hidden></div></div>`;
+ $('ov').classList.add('on');document.body.style.overflow='hidden';$('panel').scrollTop=0;$('suEmail').focus();
+ $('suForm').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,em=f.email.value.trim(),err=$('suErr');err.textContent='';
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){err.textContent='Please enter a valid email address, like name@example.com.';f.email.focus();return}
+  if(f.website.value)return;
+  const sports=[...f.querySelectorAll('input[name=sports]:checked')].map(x=>x.value).join(', ');
+  const done=msg=>{f.hidden=true;const d=$('suDone');d.hidden=false;d.innerHTML=msg;d.querySelector('button')&&d.querySelector('button').addEventListener('click',close)};
+  if(!SIGNUP_URL){location.href=`mailto:scoreclubhelp@gmail.com?subject=${encodeURIComponent('Sign me up for ScoreClub updates')}&body=${encodeURIComponent('Email: '+em+'\nSports: '+(sports||'All'))}`;
+   done(`<h3>Almost there</h3><p>Your email app should open with a sign-up message. Press send and you're on the list.</p><button type="button" class="fgo2">Done</button>`);return}
+  const b=$('suGo');b.disabled=true;b.textContent='Signing you up…';
+  try{await fetch(SIGNUP_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({email:em,sports,page:location.href})});
+   done(`<h3>You're on the list</h3><p>Thanks for signing up. We'll send ScoreClub updates to <b>${esc(em)}</b>.</p><button type="button" class="fgo2">Done</button>`)}
+  catch(_){b.disabled=false;b.textContent='Sign me up';err.textContent="We couldn't reach the sign-up service. Check your connection and try again."}})}
 function route(){const k=location.hash.slice(1);if(k!=='features'&&!k.startsWith('f-'))setLd(null);if(PAGES[k]){showPage(k);return}if(k==='features'){showFeatures();return}if(k.startsWith('f-')){showFeature(k.slice(2));return}if(k==='news'){showNews();fillAds();return}showSport(D.sports.some(s=>s.key===SK(k))?SK(k):D.sports[0].key)}
 
 document.addEventListener('click',e=>{const s=e.target.closest('[data-n]');if(s){openStory(+s.dataset.n);return}if(e.target.id==='toSport'){close()}const c=e.target.closest('[data-g]');if(c){open(+c.dataset.g);return}
@@ -551,7 +651,7 @@ function applyLive(d,L){if(L&&L.crests)setCrests(L.crests);if(!L||!L.updated||!(
   c.live=L.cricket.filter(g=>g.st==='live').map(g=>({...g,isLive:1}));if(sl)sl.live=[];
   L.cricket.filter(g=>g.st==='done'&&!pairIn(g,c.results)&&!(sl&&pairIn(g,sl.results))).forEach(g=>{(c.results=c.results||[]).unshift({comp:g.comp,h:g.h,a:g.a,hs:g.hs,as:g.as,note:g.note,t:'Today'})});
   [c,sl].forEach(s=>{if(s)s.upcoming=(s.upcoming||[]).filter(u=>!pairIn(u,L.cricket))})}}
-function apply([d,n,fe,L]){sig=sigOf(d,n,fe||{items:[]},L);localize(d);localize(n);localize(fe);applyLive(d,L);N=n;FE=fe||{items:[]};D=d;G=[];pickImgs();render(d);renderNews()}
+function apply([d,n,fe,L]){sig=sigOf(d,n,fe||{items:[]},L);localize(d);localize(n);localize(fe);applyLive(d,L);N=n;FE=fe||{items:[]};D=d;QIX=null;G=[];pickImgs();render(d);renderNews()}
 function poll(){if(document.hidden)return;load().then(r=>{const s=sigOf(r[0],r[1],r[2]||{items:[]},r[3]);if(s===sig)return;
  if($('ov').classList.contains('on')){pending=r;return}const y=window.scrollY;apply(r);window.scrollTo(0,y);flash()}).catch(()=>{})}
 function flash(){const t=$('live');if(!t)return;t.textContent='Updated just now';t.classList.add('new');setTimeout(()=>{t.classList.remove('new');t.textContent='Live · checks every minute'},4000)}
