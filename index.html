@@ -376,6 +376,10 @@ footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;pad
 .fgo2:disabled{opacity:.6;cursor:progress}.fgo2:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .fnote{font-size:13px;color:var(--mute);margin-top:14px}.fnote a{color:var(--cyan)}
 .sudone h3{margin:6px 0 8px}.sudone p{color:#cdd6ea}
+
+.gwrap{margin:2px 0 14px}#gBtn{min-height:44px;display:flex;justify-content:flex-start}
+.orl{display:flex;align-items:center;gap:12px;color:var(--mute);font-size:13px;margin:16px 0 6px}.orl::before,.orl::after{content:"";flex:1;height:1px;background:var(--line)}
+.signup.in{background:#141d33;color:#fff;border:1px solid var(--line)}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -386,6 +390,7 @@ const $=id=>document.getElementById(id);
 let D,cur,lastFocus,G=[],N={items:[]},FE={items:[]};
 /* AdSense: on your own domain, set client to your 'ca-pub-…' ID and each slot to an ad-unit ID. Empty = no ads, no space used. */
 const SIGNUP_URL='https://script.google.com/macros/s/AKfycbyG1mrUAt6P0GeDt1Oz5rS5fVaH96FppqgSQzHA8isGt_bYBNB-vMBVMXie60qgpQ89/exec';
+const GOOGLE_CLIENT_ID='1059735496370-0rarsg7b10lmpm24ri0k22oh4fh4fmr6.apps.googleusercontent.com';
 const ADS={client:'',slots:{top:'',sport:'',feed:'',story:''}};
 const ad=k=>ADS.client&&ADS.slots[k]?`<div class="ad"><span>Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(ADS.slots[k])}" data-ad-format="auto" data-full-width-responsive="true"></ins></div>`:'';
 function fillAds(){if(!ADS.client)return;document.querySelectorAll('ins.adsbygoogle:not([data-adsbygoogle-status])').forEach(()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
@@ -605,11 +610,34 @@ function pickSI(i){const o=QIX&&QIX[i];if(!o)return;closeSearch(true);
   if(e.key==='ArrowDown'){e.preventDefault();(all[i+1]||all[i]).focus()}else if(e.key==='ArrowUp'){e.preventDefault();i>0?all[i-1].focus():inp.focus()}else if(e.key==='Escape'){closeSearch();inp.focus()}});
  document.addEventListener('click',e=>{if(!e.target.closest('.tsearch'))closeSearch()});
  document.addEventListener('keydown',e=>{if(e.key==='/'&&!/input|textarea/i.test((e.target.tagName||''))&&!$('ov').classList.contains('on')){e.preventDefault();inp.focus()}});
- $('signupBtn').addEventListener('click',openSignup)})();
+ $('signupBtn').addEventListener('click',openSignup);showUser()})();
 const SPORTS_PICK=['Cricket','Football','Formula 1','NBA','NFL','NHL','UFC'];
-function openSignup(){lastFocus=document.activeElement;
+function getUser(){try{return JSON.parse(localStorage.getItem('sc_user')||'null')}catch(_){return null}}
+function setUser(u){try{u?localStorage.setItem('sc_user',JSON.stringify(u)):localStorage.removeItem('sc_user')}catch(_){}showUser()}
+function showUser(){const u=getUser(),b=$('signupBtn');if(!b)return;b.textContent=u?('Hi, '+(u.name||u.email).split(/[ @]/)[0]):'Sign up';b.classList.toggle('in',!!u)}
+let gsiP=null;
+function loadGsi(){if(window.google&&google.accounts&&google.accounts.id)return Promise.resolve();if(gsiP)return gsiP;
+ gsiP=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.async=true;s.onload=ok;s.onerror=()=>{gsiP=null;no()};document.head.appendChild(s)});return gsiP}
+function jwtPayload(t){try{const b=t.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');return JSON.parse(decodeURIComponent(atob(b).split('').map(c=>'%'+('00'+c.charCodeAt(0).toString(16)).slice(-2)).join('')))}catch(_){return{}}}
+function mountGoogle(){if(!GOOGLE_CLIENT_ID||!/^https:$/.test(location.protocol))return;
+ loadGsi().then(()=>{const w=$('gWrap'),slot=$('gBtn');if(!w||!slot)return;
+  google.accounts.id.initialize({client_id:GOOGLE_CLIENT_ID,callback:onGoogle,ux_mode:'popup',auto_select:false,cancel_on_tap_outside:true});
+  google.accounts.id.renderButton(slot,{type:'standard',theme:'filled_black',size:'large',shape:'pill',text:'continue_with',logo_alignment:'left',width:Math.min(360,slot.parentElement.clientWidth||320)});
+  w.hidden=false}).catch(()=>{})}
+async function onGoogle(resp){const f=$('suForm'),err=$('suErr');if(!f)return;err.textContent='';
+ const info=jwtPayload(resp.credential),sports=[...f.querySelectorAll('input[name=sports]:checked')].map(x=>x.value).join(', ');
+ $('gWrap').hidden=true;const b=$('suGo');b.disabled=true;b.textContent='Signing you up…';
+ try{await fetch(SIGNUP_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({credential:resp.credential,sports,page:location.href})});
+  setUser({name:info.given_name||info.name||'',email:info.email||''});
+  f.hidden=true;const d=$('suDone');d.hidden=false;d.innerHTML=`<h3>You're on the list${info.given_name?', '+esc(info.given_name):''}</h3><p>We'll send ScoreClub updates to <b>${esc(info.email||'your Google email')}</b>.</p><button type="button" class="fgo2">Done</button>`;d.querySelector('button').addEventListener('click',close)}
+ catch(_){b.disabled=false;b.textContent='Sign me up';$('gWrap').hidden=false;err.textContent="We couldn't reach the sign-up service. Check your connection and try again."}}
+function openAccount(){const u=getUser();lastFocus=document.activeElement;
+ $('panel').innerHTML=`<div class="sh su"><div class="top"><span class="sb2">ScoreClub</span><button class="x" id="cls" aria-label="Close">×</button></div><h2 id="pTitle">You're signed up</h2><div class="meta">Updates go to ${esc(u.email||'your email')}.</div></div><div class="pb"><p>To stop updates or delete your details, email <a href="mailto:scoreclubhelp@gmail.com" style="color:var(--cyan)">scoreclubhelp@gmail.com</a>.</p><button type="button" class="fgo2" id="soBtn">Sign out on this device</button></div>`;
+ $('ov').classList.add('on');document.body.style.overflow='hidden';$('cls').focus();
+ $('soBtn').addEventListener('click',()=>{setUser(null);try{google.accounts.id.disableAutoSelect()}catch(_){}close()})}
+function openSignup(){if(getUser()){openAccount();return}lastFocus=document.activeElement;
  $('panel').innerHTML=`<div class="sh su"><div class="top"><span class="sb2">ScoreClub</span><button class="x" id="cls" aria-label="Close">×</button></div><h2 id="pTitle">Sign up for updates</h2><div class="meta">Big results, live-match alerts and a weekly round-up. Free, and you can unsubscribe any time.</div></div>
- <div class="pb"><form id="suForm" novalidate>
+ <div class="pb"><div id="gWrap" class="gwrap" hidden><div id="gBtn"></div><div class="orl"><span>or use your email</span></div></div><form id="suForm" novalidate>
   <label class="flb" for="suEmail">Email address</label>
   <input class="fi" id="suEmail" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@example.com" aria-describedby="suErr">
   <fieldset class="fs2"><legend class="flb">Sports you follow (optional)</legend><div class="chk">${SPORTS_PICK.map((s,i)=>`<label><input type="checkbox" name="sports" value="${esc(s)}"${i<2?' checked':''}> ${esc(s)}</label>`).join('')}</div></fieldset>
@@ -619,6 +647,7 @@ function openSignup(){lastFocus=document.activeElement;
   <p class="fnote">We only use your email for ScoreClub updates. See our <a href="#privacy">Privacy policy</a>.</p>
  </form><div id="suDone" class="sudone" role="status" hidden></div></div>`;
  $('ov').classList.add('on');document.body.style.overflow='hidden';$('panel').scrollTop=0;$('suEmail').focus();
+ mountGoogle();
  $('suForm').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,em=f.email.value.trim(),err=$('suErr');err.textContent='';
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){err.textContent='Please enter a valid email address, like name@example.com.';f.email.focus();return}
   if(f.website.value)return;
@@ -628,7 +657,7 @@ function openSignup(){lastFocus=document.activeElement;
    done(`<h3>Almost there</h3><p>Your email app should open with a sign-up message. Press send and you're on the list.</p><button type="button" class="fgo2">Done</button>`);return}
   const b=$('suGo');b.disabled=true;b.textContent='Signing you up…';
   try{await fetch(SIGNUP_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({email:em,sports,page:location.href})});
-   done(`<h3>You're on the list</h3><p>Thanks for signing up. We'll send ScoreClub updates to <b>${esc(em)}</b>.</p><button type="button" class="fgo2">Done</button>`)}
+   setUser({name:'',email:em});done(`<h3>You're on the list</h3><p>Thanks for signing up. We'll send ScoreClub updates to <b>${esc(em)}</b>.</p><button type="button" class="fgo2">Done</button>`)}
   catch(_){b.disabled=false;b.textContent='Sign me up';err.textContent="We couldn't reach the sign-up service. Check your connection and try again."}})}
 function route(){const k=location.hash.slice(1);if(k!=='features'&&!k.startsWith('f-'))setLd(null);if(PAGES[k]){showPage(k);return}if(k==='features'){showFeatures();return}if(k.startsWith('f-')){showFeature(k.slice(2));return}if(k==='news'){showNews();fillAds();return}showSport(D.sports.some(s=>s.key===SK(k))?SK(k):D.sports[0].key)}
 
