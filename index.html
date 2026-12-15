@@ -385,7 +385,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const $=id=>document.getElementById(id);
 let D,cur,lastFocus,G=[],N={items:[]},FE={items:[]};
 /* AdSense: on your own domain, set client to your 'ca-pub-…' ID and each slot to an ad-unit ID. Empty = no ads, no space used. */
-const SIGNUP_URL='';
+const SIGNUP_URL='https://script.google.com/macros/s/AKfycbyG1mrUAt6P0GeDt1Oz5rS5fVaH96FppqgSQzHA8isGt_bYBNB-vMBVMXie60qgpQ89/exec';
 const ADS={client:'',slots:{top:'',sport:'',feed:'',story:''}};
 const ad=k=>ADS.client&&ADS.slots[k]?`<div class="ad"><span>Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(ADS.slots[k])}" data-ad-format="auto" data-full-width-responsive="true"></ins></div>`:'';
 function fillAds(){if(!ADS.client)return;document.querySelectorAll('ins.adsbygoogle:not([data-adsbygoogle-status])').forEach(()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
