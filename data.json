@@ -163,7 +163,7 @@
      "t": "Tue 22 Dec, 7:00 PM"
     }
    ],
-   "img": "img/p-cricket.jpg"
+   "img": "p-cricket.jpg"
   },
   {
    "key": "cricket",
@@ -327,7 +327,7 @@
      "t": "Wed 16 Dec, 8:45 AM"
     }
    ],
-   "img": "img/p-cricket2.jpg"
+   "img": "p-cricket2.jpg"
   },
   {
    "key": "f1",
@@ -573,7 +573,7 @@
    },
    "results": [],
    "upcoming": [],
-   "img": "img/p-f1.jpg"
+   "img": "p-f1.jpg"
   },
   {
    "key": "premier-league",
@@ -861,7 +861,7 @@
      ]
     ]
    },
-   "img": "img/p-pl.jpg"
+   "img": "p-pl.jpg"
   },
   {
    "key": "champions-league",
@@ -1361,7 +1361,7 @@
      ]
     ]
    },
-   "img": "img/p-ucl.jpg"
+   "img": "p-ucl.jpg"
   },
   {
    "key": "la-liga",
@@ -1648,7 +1648,7 @@
      ]
     ]
    },
-   "img": "img/p-laliga.jpg"
+   "img": "p-laliga.jpg"
   },
   {
    "key": "serie-a",
@@ -1935,7 +1935,7 @@
      ]
     ]
    },
-   "img": "img/p-seriea.jpg"
+   "img": "p-seriea.jpg"
   },
   {
    "key": "bundesliga",
@@ -2196,7 +2196,7 @@
      ]
     ]
    },
-   "img": "img/p-bundesliga.jpg"
+   "img": "p-bundesliga.jpg"
   },
   {
    "key": "ligue-1",
@@ -2457,7 +2457,7 @@
      ]
     ]
    },
-   "img": "img/p-ligue1.jpg"
+   "img": "p-ligue1.jpg"
   },
   {
    "key": "nba",
@@ -2621,7 +2621,7 @@
      "t": "Thu 17 Dec, 8:00 AM"
     }
    ],
-   "img": "img/p-nba.jpg"
+   "img": "p-nba.jpg"
   },
   {
    "key": "nfl",
@@ -2824,7 +2824,7 @@
      "tag": "Monday Night Football"
     }
    ],
-   "img": "img/p-nfl.jpg"
+   "img": "p-nfl.jpg"
   },
   {
    "key": "nhl",
@@ -2953,7 +2953,7 @@
      "t": "Wed 16 Dec, 8:00 AM"
     }
    ],
-   "img": "img/p-nhl.jpg"
+   "img": "p-nhl.jpg"
   },
   {
    "key": "ufc",
@@ -3059,7 +3059,7 @@
     }
    ],
    "upcoming": [],
-   "img": "img/p-ufc.jpg"
+   "img": "p-ufc.jpg"
   }
  ],
  "details": {

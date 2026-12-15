@@ -13,10 +13,10 @@
 <meta property="og:type" content="website">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ScoreClub","url":"https://scoreclub.xyz/","description":"Live scores, fixtures, tables, news and features from sport around the world.","inLanguage":"en"}</script>
 <script type="application/ld+json" id="ld"></script>
-<meta property="og:image" content="https://scoreclub.xyz/img/p-hero.jpg">
+<meta property="og:image" content="https://scoreclub.xyz/p-hero.jpg">
 <meta name="claude:search" content="ScoreClub, a multi-sport scoreboard covering international cricket, the Premier League, Formula 1, Champions League, La Liga, Serie A, Bundesliga, Ligue 1, NBA, NFL, NHL and UFC. Top stories refresh hourly, with a News page of photo-led stories and highlight links, and a stadium photo at the top. National teams show faded flags on their match cards, each sport has its own icon and F1 drivers show their nationality. It includes original Features articles plus About, Privacy, Terms and Contact pages. Pick a sport from the tabs to see live games, results, fixtures in the visitor's local time and league tables, and tap any game for its details and where to watch. It uses a dark navy theme with lime, cyan and amber accents and bold italic headings, matching the ScoreClub logo. Similar to a live scores app or sports results hub.">
-<link rel="icon" type="image/png" href="img/favicon-64.png">
-<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="icon" type="image/png" href="favicon-64.png">
+<link rel="apple-touch-icon" href="icon-180.png">
 <meta name="theme-color" content="#0B1120">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -36,7 +36,7 @@ button{font:inherit;color:inherit}
 
 <style>
 .hero{background:var(--pitch);color:#fff;position:relative;overflow:hidden}
-.hero{background:#0B1120 url(img/p-hero.jpg) center 60%/cover no-repeat}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,17,32,.92) 0%,rgba(11,17,32,.75) 45%,rgba(11,17,32,.35) 100%);pointer-events:none}
+.hero{background:#0B1120 url(p-hero.jpg) center 60%/cover no-repeat}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,17,32,.92) 0%,rgba(11,17,32,.75) 45%,rgba(11,17,32,.35) 100%);pointer-events:none}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;padding-block:34px 38px;align-items:center}
 .eyebrow{font-size:14px;color:#b8c4dd;margin:0 0 10px}
 .hero h1{font-size:clamp(34px,5.4vw,54px)}
@@ -63,7 +63,7 @@ button{font:inherit;color:inherit}
 .topbar nav{position:static;background:none;border:0;backdrop-filter:none}.topbar nav a{font-size:14px;color:#b8c4dd;padding:8px 10px;min-height:44px}
 @media(max-width:560px){.topbar nav{display:none}}
 </style>
-<div class="topbar"><div class="wrap"><a class="logo" href="#news"><img src="img/logo-full.png" alt="ScoreClub · Sports news and live scores" width="243" height="45"></a><nav aria-label="Quick links" style="display:flex;gap:4px"><a href="#features">Features</a><a href="#news">News</a><a href="#cricket">Cricket</a></nav></div></div>
+<div class="topbar"><div class="wrap"><a class="logo" href="#news"><img src="logo-full.png" alt="ScoreClub · Sports news and live scores" width="243" height="45"></a><nav aria-label="Quick links" style="display:flex;gap:4px"><a href="#features">Features</a><a href="#news">News</a><a href="#cricket">Cricket</a></nav></div></div>
 <header class="hero">
 
  <div class="wrap">
@@ -265,7 +265,7 @@ footer.site .links a:hover{color:var(--acc)}
 footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;padding-bottom:22px;color:#8e9bb8;font-size:13px;display:block}
 </style>
 <main class="wrap" id="main"></main>
-<footer class="site"><div class="wrap"><div><img src="img/logo-white.png" alt="ScoreClub" width="293" height="55" style="height:55px;width:auto;display:block"><p class="tag">Scores, fixtures, tables and stories from sport around the world.</p></div><div class="links"><a href="#features">Features</a><a href="#news">News</a><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a></div></div><div class="wrap base" id="foot"></div></footer>
+<footer class="site"><div class="wrap"><div><img src="logo-white.png" alt="ScoreClub" width="293" height="55" style="height:55px;width:auto;display:block"><p class="tag">Scores, fixtures, tables and stories from sport around the world.</p></div><div class="links"><a href="#features">Features</a><a href="#news">News</a><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a></div></div><div class="wrap base" id="foot"></div></footer>
 
 <style>
 #ov{position:fixed;inset:0;z-index:20;background:rgba(5,8,16,.72);display:none;align-items:flex-end;justify-content:center;padding:0}
@@ -328,7 +328,7 @@ const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 function fcard(f,big){return `<a class="fc${big?' big':''}" href="#f-${esc(f.slug)}"><div class="fci"><img src="${esc(f.img)}" alt="${esc(sportOf(f.sport).name||'Sport')} photo" loading="lazy" decoding="async"><span>${esc(sportOf(f.sport).name||'')}</span></div><div class="fct"><small>Feature · ${esc(f.date)} · ${esc(f.read)}</small><h3>${esc(f.title)}</h3><p>${esc(f.dek)}</p><b class="go">Read feature ›</b></div></a>`}
 function setLd(o){try{$('ld').textContent=o?JSON.stringify(o):''}catch(e){}}
 function showFeatures(){document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.k==='features'?'page':'false'));const it=FE.items||[];setLd(null);
- $('main').innerHTML=`<div class="head"><img src="img/p-hero.jpg" alt="" aria-hidden="true"><div><h2>${ico('features','hi')}Features</h2><div class="chips"><span><small>Previews, reviews and analysis</small>${it.length} articles</span></div></div></div>${it.length?fcard(it[0],1)+`<div class="fg">${it.slice(1).map(f=>fcard(f)).join('')}</div>`:'<p class="empty">No features yet.</p>'}${ad('feed')}`;fillAds()}
+ $('main').innerHTML=`<div class="head"><img src="p-hero.jpg" alt="" aria-hidden="true"><div><h2>${ico('features','hi')}Features</h2><div class="chips"><span><small>Previews, reviews and analysis</small>${it.length} articles</span></div></div></div>${it.length?fcard(it[0],1)+`<div class="fg">${it.slice(1).map(f=>fcard(f)).join('')}</div>`:'<p class="empty">No features yet.</p>'}${ad('feed')}`;fillAds()}
 function showFeature(slug){const f=(FE.items||[]).find(x=>x.slug===slug);if(!f){showFeatures();return}
  document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.k==='features'?'page':'false'));
  const mid=Math.min(3,f.body.length);
@@ -342,8 +342,8 @@ const yt=n=>'https://www.youtube.com/results?search_query='+encodeURIComponent(n
 const IMG={'sri-lanka':'cricket','cricket':'cricket2','f1':'f1','premier-league':'pl','champions-league':'ucl','la-liga':'laliga','serie-a':'seriea','bundesliga':'bundesliga','ligue-1':'ligue1','nba':'nba','nfl':'nfl','nhl':'nhl','ufc':'ufc'};
 const SK=k=>k==='sri-lanka'?'cricket':k;
 const sportOf=k=>(D&&D.sports.find(s=>s.key===SK(k)))||{};
-const imgOf=k=>((D&&D.sports.find(s=>s.key===k))||{}).img||(IMG[k]?'img/p-'+IMG[k]+'.jpg':'img/p-news.jpg');
-const ALT={'sri-lanka':'img/p-cball.jpg','cricket':'img/p-cricket.jpg','nfl':'img/p-nflball.jpg','premier-league':'img/p-ucl.jpg','f1':'img/p-f1b.jpg','bundesliga':'img/p-seriea.jpg'};
+const imgOf=k=>((D&&D.sports.find(s=>s.key===k))||{}).img||(IMG[k]?'p-'+IMG[k]+'.jpg':'p-news.jpg');
+const ALT={'sri-lanka':'p-cball.jpg','cricket':'p-cricket.jpg','nfl':'p-nflball.jpg','premier-league':'p-ucl.jpg','f1':'p-f1b.jpg','bundesliga':'p-seriea.jpg'};
 function pickImgs(){const seen={};(N.items||[]).forEach(n=>{n._img=seen[n.sport]&&ALT[n.sport]?ALT[n.sport]:imgOf(n.sport);seen[n.sport]=1})}
 function story(n,cls){const inner=cls==='story'?`<img src="${esc(n._img||imgOf(n.sport))}" alt="" aria-hidden="true" loading="lazy" decoding="async"><div><b>${esc(n.title)}</b><small>${esc(sportOf(n.sport).name||'')} · ${esc(n.time)} · ${esc(n.source)}</small></div>`:`<b>${esc(n.title)}</b><p>${esc(n.summary)}</p><small>${esc(n.time)} · ${esc(n.source)}${n.url?' · Read more ›':''}</small>`;
  return `<button class="${cls}" data-n="${(N.items||[]).indexOf(n)}">${inner}</button>`}
@@ -352,7 +352,7 @@ function showNews(){
  const it=N.items||[],nm=k=>sportOf(k).name||'';
  const btns=n=>`<div class="nb"><button class="rd" data-n="${it.indexOf(n)}">Read story ›</button><a class="vid" href="${esc(yt(n))}" target="_blank" rel="noopener"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Watch highlights</a></div>`;
  const card=(n,lead)=>`<article class="nc${lead?' lead':''}"><div class="ni" data-n="${it.indexOf(n)}" role="button" tabindex="0" aria-label="Open story"><img src="${esc(n._img||imgOf(n.sport))}" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>${esc(nm(n.sport))}</span></div><div class="nt"><small>${esc(n.time)} · ${esc(n.source)}</small><h3><button class="lnk" data-n="${it.indexOf(n)}">${esc(n.title)}</button></h3><p>${esc(n.summary)}</p>${btns(n)}</div></article>`;
- const fe=(FE.items||[]).slice(0,3);$('main').innerHTML=(fe.length?`<h3 class="sec">Features</h3><div class="fg">${fe.map(f=>fcard(f)).join('')}</div>`:'')+`<div class="head"><img src="img/p-news.jpg" alt="" aria-hidden="true"><h2>Sports news</h2><span style="color:#fff;font-size:14px">${esc(N.updated?'Updated '+sh(N.updated):'')}</span></div>${it.length?card(it[0],1)+`<div class="ng">${it.slice(1).map((n,j)=>card(n)+(j===3?`<div class="adf">${ad('feed')}</div>`:'')).join('')}</div>`:'<p class="empty">No stories yet.</p>'}`;
+ const fe=(FE.items||[]).slice(0,3);$('main').innerHTML=(fe.length?`<h3 class="sec">Features</h3><div class="fg">${fe.map(f=>fcard(f)).join('')}</div>`:'')+`<div class="head"><img src="p-news.jpg" alt="" aria-hidden="true"><h2>Sports news</h2><span style="color:#fff;font-size:14px">${esc(N.updated?'Updated '+sh(N.updated):'')}</span></div>${it.length?card(it[0],1)+`<div class="ng">${it.slice(1).map((n,j)=>card(n)+(j===3?`<div class="adf">${ad('feed')}</div>`:'')).join('')}</div>`:'<p class="empty">No stories yet.</p>'}`;
 }
 function renderNews(){$('adTop').innerHTML=ad('top');$('srow').innerHTML=(N.items||[]).map(n=>story(n,'story')).join('');$('nUp').innerHTML=(N.updated?esc('Updated '+sh(N.updated))+' · ':'')+'<a href="#news">All news ›</a>'}
 
@@ -381,8 +381,8 @@ hockey:'<path d="M15 3l-6 13c-.6 1.3-1.6 2-3 2H3"/><path d="M3 21h4c1.6 0 2.8-.8
 fight:'<path d="M7 10V7a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H9a2 2 0 0 1-2-2v-3"/><path d="M7 10a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2M7 17v4h8v-4"/>'};
 const SI={features:'pen',news:'news',cricket:'cricket',f1:'f1','premier-league':'football','champions-league':'trophy','la-liga':'football','serie-a':'football',bundesliga:'football','ligue-1':'football',nba:'basketball',nfl:'gridiron',nhl:'hockey',ufc:'fight'};
 const ico=(k,c)=>IC[SI[k]]?`<svg class="${c||'ti'}" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[SI[k]]}</svg>`:'';
-const fimg=(f,c)=>`<img class="${c||'fl'}" src="img/flags/${f}.svg" alt="" aria-hidden="true">`;
-const flu=n=>FLAG[n]?`url('img/flags/${FLAG[n]}.svg')`:'';
+const fimg=(f,c)=>`<img class="${c||'fl'}" src="${f}.svg" alt="" aria-hidden="true">`;
+const flu=n=>FLAG[n]?`url('${FLAG[n]}.svg')`:'';
 function wm(a,b){const fa=flu(a),fb=flu(b);return fa||fb?` flg" style="--fa:${fa||'none'};--fb:${fb||'none'}`:''}
 function bd(n){if(FLAG[n])return '';let x=0;for(const c of String(n))x=(x*31+c.charCodeAt(0))%360;const ini=String(n).split(/\s+/).filter(Boolean).map(w=>w[0]).join('').slice(0,2).toUpperCase();return `<i class="bd" style="background:hsl(${x} 55% 32%)" aria-hidden="true">${esc(ini)}</i>`}
 function feat(sp,g,i){const[x,y]=order(sp,g),w=win(g);return `<button class="feat" data-g="${i}" style="background-image:linear-gradient(90deg,rgba(11,17,32,.92),rgba(11,17,32,.55)),url('${esc(imgOf(sp.key))}')"><span class="ft">${g.id&&D.details[g.id]?'Match of the round · full stats inside':'Featured result'} · ${esc(g.t)}</span><span class="fr"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}${esc(x[1])}</span><span class="fs">${esc(x[2])}<em>–</em>${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}">${esc(y[1])}${bd(y[1])}</span></span><span class="fgo">Open match centre ›</span></button>`}
