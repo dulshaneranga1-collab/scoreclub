@@ -423,6 +423,12 @@ footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;pad
 .fc2.main{grid-column:span 2;background:linear-gradient(135deg,rgba(204,255,0,.10),rgba(0,210,255,.06) 45%,var(--card) 75%);border-color:rgba(204,255,0,.35)}
 .fc2.main .fr2{font-size:22px}.fc2.main .fr2 .bd{width:40px;height:40px;font-size:13px}.fc2.main .vs2{padding-left:50px;font-size:15px}
 @media(max-width:700px){.fc2.main{grid-column:auto}.fc2.main .fr2{font-size:18px}}
+
+tr.cw{position:relative;background:linear-gradient(90deg,color-mix(in srgb,var(--tc) 22%,transparent),transparent 55%)}
+tr.cw td.rk{box-shadow:inset 4px 0 var(--tc)}
+tr.cw td.tm{position:relative;overflow:hidden;font-size:16px}
+tr.cw td.tm::after{content:"";position:absolute;right:6px;top:50%;width:84px;height:84px;transform:translateY(-50%);background:var(--lg,none) center/contain no-repeat;filter:grayscale(1) invert(1) contrast(1.4);mix-blend-mode:screen;opacity:.22;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+tr.cw:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--tc) 32%,transparent),transparent 60%)}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -540,7 +546,8 @@ function showSport(key){
  if(sp.kind==='cricket'&&sp.sl){const a=sp.sl,b=sp.oc;body=`<h3 class="sec">Sri Lanka</h3>`+block('Live · Sri Lanka',a.live,(g,i)=>crCard(g,i,1),1)+block('Results · Sri Lanka',a.results,(g,i)=>crCard(g,i))+block('Coming up · Sri Lanka',a.upcoming,(g,i)=>upCard(sp,g,i))+`<h3 class="sec">Around the world</h3>`+block('Live',b.live,(g,i)=>crCard(g,i,1),1)+block('Results',b.results,(g,i)=>crCard(g,i))+block('Coming up',b.upcoming,(g,i)=>upCard(sp,g,i))}
  else if(sp.kind==='cricket') body=block('Live',sp.live,(g,i)=>crCard(g,i,1),1)+block('Results',sp.results,(g,i)=>crCard(g,i))+block('Coming up',sp.upcoming,(g,i)=>upCard(sp,g,i));
  else if(sp.kind==='f1'){const r=sp.race,i=reg({...r,isRace:1,comp:r.name},sp,'Results'),nx=sp.next;
-  const tb=(h,rows,tc)=>`<div class="scroll"><table><thead><tr>${h.map((c,k)=>`<th class="${k===1||(k===2&&h.length===4)?'tm':''}">${c}</th>`).join('')}</tr></thead><tbody>${rows.map((r,k)=>`<tr class="${k===0?'top':''}"><td class="rk">${k+1}</td>${r.map((v,j)=>`<td class="${j===r.length-1?'pts':'tm'}">${j===0&&DRV[v]?fimg(DRV[v],'dfl'):''}${j===tc?`<span class="tlg">${bd(v,'f1')}</span>`:''}${esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const TCOL={"Mercedes": "#27F4D2", "Ferrari": "#E8002D", "Red Bull": "#3671C6", "McLaren": "#FF8000", "Racing Bulls": "#6692FF", "Alpine": "#FF87BC", "Haas": "#B6BABD", "Audi": "#C0C6CC", "Williams": "#64C4FF", "Aston Martin": "#229971", "Cadillac": "#D4AF37"};
+  const tb=(h,rows,tc)=>`<div class="scroll"><table><thead><tr>${h.map((c,k)=>`<th class="${k===1||(k===2&&h.length===4)?'tm':''}">${c}</th>`).join('')}</tr></thead><tbody>${rows.map((r,k)=>{const cw=tc===0&&h[1]==='Team',lg=cw&&LOGO.f1[r[0]];return `<tr class="${k===0?'top':''}${cw?' cw':''}"${cw?` style="--tc:${TCOL[r[0]]||'#8e9bb8'}${lg?`;--lg:url('${esc(lg)}')`:''}"`:''}><td class="rk">${k+1}</td>${r.map((v,j)=>`<td class="${j===r.length-1?'pts':'tm'}">${j===0&&DRV[v]?fimg(DRV[v],'dfl'):''}${j===tc&&!cw?`<span class="tlg">${bd(v,'f1')}</span>`:''}${esc(v)}</td>`).join('')}</tr>`}).join('')}</tbody></table></div>`;
   body=`<p class="empty" style="margin-top:20px">${esc(sp.season)}</p><div class="cols"><div><h3>Last race</h3><button class="card" data-g="${i}"><div class="tour">${esc(r.name)} · ${esc(r.t)}<span class="more">Full result ›</span></div>${r.rows.slice(0,3).map((x,k)=>`<div class="ln"><span>P${k+1} · ${DRV[x[0]]?fimg(DRV[x[0]],'dfl'):''}${esc(x[0])} <span style="color:var(--mute);font-weight:500">${esc(x[1])}</span></span><span>${esc(x[2])}</span></div>`).join('')}<div class="rs">${esc(r.note)}</div></button>
   <h3>Next race</h3><div class="card" style="cursor:default"><div class="tour">${esc(nx.name)}</div><div class="ln"><span>${esc(nx.t)}</span></div><div class="rs" style="color:var(--mute);font-weight:500">${esc(nx.note)}</div></div>
   <h3>Constructors</h3>${tb(['#','Team','Pts'],sp.teams,0)}</div><div><h3>Drivers</h3>${tb(['#','Driver','Team','Pts'],sp.drivers,1)}</div></div>`}
