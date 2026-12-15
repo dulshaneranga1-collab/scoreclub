@@ -41,6 +41,11 @@ button{font:inherit;color:inherit}
 </style>
 </head>
 <body>
+<div id="dbg" style="position:fixed;left:0;top:0;z-index:9999;background:#000;color:#0f0;font:11px monospace;max-width:100%;white-space:pre-wrap;padding:4px"></div>
+<script>(function(){const D=m=>{const e=document.getElementById('dbg');if(e)e.textContent+=m+'\n'};const wo=window.open;window.open=function(){D('window.open '+String(arguments[0]).slice(0,60));const r=wo.apply(this,arguments);D('open result '+(r?'win':'null'));return r};
+addEventListener('message',e=>{if(/google/.test(e.origin))D('msg '+String(JSON.stringify(e.data)).slice(0,90))});
+setInterval(()=>{const w=document.getElementById('gWrap'),b=document.getElementById('gBtn');if(w&&!window.__d){window.__d=1;setTimeout(()=>D('wrap='+w.className+' btnop='+getComputedStyle(b).opacity+' ifr='+(b.querySelector('iframe')?b.querySelector('iframe').getBoundingClientRect().width+'x'+b.querySelector('iframe').getBoundingClientRect().height:'none')),6000)}},500);
+window.addEventListener('error',e=>D('ERR '+e.message));})();</script>
 
 <style>
 .hero{background:var(--pitch);color:#fff;position:relative;overflow:hidden}
