@@ -75,7 +75,7 @@ button{font:inherit;color:inherit}
 
  <div class="wrap">
   <div>
-   <p class="eyebrow">Latest headline</p>
+   <p class="eyebrow" id="hEye">Latest headline</p>
    <h1 id="hHead">Loading scores…</h1>
    <p class="sub" id="hSub"></p>
    <p class="stamp" id="hStamp"></p>
@@ -445,6 +445,10 @@ tr.cw:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--tc) 32%,tra
 #panel.supw .fgo2{width:100%;margin-top:20px}
 #panel.supw .fnote{text-align:center;margin-top:12px}
 @media(max-width:560px){#panel.supw .sh.su,#panel.supw .pb{padding-left:20px;padding-right:20px}}
+
+.board.sm .num{font-size:24px}.board.sm .team{font-size:22px}
+.board[hidden],.nextup[hidden]{display:none!important}
+.hero{transition:background-image .25s}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -620,13 +624,39 @@ function openStory(i){const n=(N.items||[])[i];if(!n)return;const sp=sportOf(n.s
  $('panel').insertAdjacentHTML('beforeend',ad('story')?`<div class="pb">${ad('story')}</div>`:'');$('ov').classList.add('on');document.body.style.overflow='hidden';$('panel').scrollTop=0;$('cls').focus();fillAds()}
 function close(){$('panel').classList.remove('supw');if(pending){const r=pending;pending=null;setTimeout(()=>{const y=window.scrollY;apply(r);window.scrollTo(0,y);flash()},0)}$('ov').classList.remove('on');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
 
-function render(data){
- D=data;
+function heroGlobal(){const hero=document.querySelector('header.hero');hero.style.backgroundImage='';$('hEye').textContent='Latest headline';$('hBoard').hidden=false;$('hNext').hidden=false;$('hBoard').classList.remove('sm');
  $('hHead').textContent=D.headline;$('hSub').textContent=D.sub;$('hStamp').textContent='Updated '+sh(D.updated);
  let sl=D.sports.find(s=>[...(s.results||[]),...(s.live||[])].some(g=>g.id===D.headlineId))||D.sports[0];const top=[...(sl.results||[]),...(sl.live||[])].find(g=>g.id===D.headlineId)||(sl.results||[])[0];
  if(top){const i=reg(top,sl,'Results');$('hBoard').dataset.g=i;$('hBoard').className='board'+(flu(top.h)||flu(top.a)?' flg':'');$('hBoard').style.setProperty('--fa',flu(top.h)||'none');$('hBoard').style.setProperty('--fb',flu(top.a)||'none');
   $('hBoard').innerHTML=[[top.h,top.hs],[top.a,top.as]].map(r=>`<div class="row"><span class="team" style="display:flex;align-items:center;gap:12px">${bd(r[0])}${esc(r[0])}</span><span class="num">${esc(r[1])}</span></div>`).join('')+`<div class="res">${esc(top.note)} · ${esc(top.t)} · Tap for the scorecard</div>`}
  $('hNext').innerHTML=`${esc(D.next.match)} <span>${esc(D.next.when)}</span>`;
+}
+function heroBoard(g,sp,lab,rows,res,small){const b=$('hBoard');b.hidden=false;b.dataset.g=reg(g,sp,lab);const fa=flu(rows[0][0]),fb=rows[1]?flu(rows[1][0]):'';
+ b.className='board'+(fa||fb?' flg':'')+(small?' sm':'');b.style.setProperty('--fa',fa||'none');b.style.setProperty('--fb',fb||'none');
+ b.innerHTML=rows.map(r=>`<div class="row"><span class="team" style="display:flex;align-items:center;gap:12px">${r[2]===false?'':bd(r[0],sp.key)}${esc(r[0])}</span><span class="num">${esc(r[1]===undefined?'':r[1])}</span></div>`).join('')+`<div class="res">${esc(res)}</div>`}
+function setHero(key){const sp=key&&D.sports.find(s=>s.key===key);if(!sp){heroGlobal();return}
+ const hero=document.querySelector('header.hero');hero.style.backgroundImage=`url('${imgOf(sp.key)}')`;$('hEye').textContent=sp.name+' · Latest';
+ const ns=(N.items||[]).filter(n=>SK(n.sport)===sp.key),n0=ns[0];const nx=$('hNext');
+ const setNext=(a,t)=>{if(a){nx.hidden=false;nx.innerHTML=`${esc(a)} <span>${esc(t||'')}</span>`}else nx.hidden=true};
+ let head='',sub='',stamp=n0?[n0.time,n0.source].filter(Boolean).join(' · '):'Updated '+sh(D.updated);
+ if(sp.kind==='f1'&&sp.race){const r=sp.race,g={...r,isRace:1,comp:r.name};
+  heroBoard(g,sp,'Results',r.rows.slice(0,3).map((x,k)=>[`P${k+1} · ${x[0]}`,x[2],false]),`${r.name} · ${r.t} · Tap for the full result`,1);
+  head=n0?n0.title:`${r.rows[0][0]} wins the ${String(r.name).split(' · ')[0]}`;sub=n0?n0.summary:(sp.season||'');
+  setNext(sp.next&&sp.next.name,sp.next&&sp.next.t)}
+ else{const L=sp.live||[],R=sp.results||[],all=[...L,...R];
+  const inTitle=n0&&all.find(g=>g.h&&g.a&&(String(n0.title).includes(String(g.h).split(' ')[0])||String(n0.title).includes(String(g.a).split(' ')[0])));
+  const g=L[0]||inTitle||R.find(x=>x.id&&D.details[x.id])||R[0];
+  if(g){const live=L.includes(g),w=win(g);
+   if(sp.kind==='fight'){heroBoard(g,sp,'Latest event',[[g.h,w==='h'?'W':'',false],[g.a,w==='a'?'W':'',false]],[g.note,g.t].filter(Boolean).join(' · ')+' · Tap for details',1);
+    head=n0?n0.title:`${w==='a'?g.a:g.h} wins at ${String(g.comp).split(' · ')[0]}`;sub=n0?n0.summary:(g.comp||'')}
+   else{const[x,y]=order(sp,g);heroBoard(g,sp,live?'Live':'Results',[[x[1],x[2]],[y[1],y[2]]],(live?'LIVE · ':'')+[g.note,g.comp&&sp.kind!=='cricket'?'':'',g.t].filter(Boolean).join(' · ')+' · Tap for the scorecard',sp.kind==='cricket');
+    head=n0?n0.title:(sp.kind==='cricket'&&g.note?g.note:`${x[1]} ${x[2]}–${y[2]} ${y[1]}`);sub=n0?n0.summary:[sp.name,g.comp||g.tag].filter(Boolean).join(' · ')}}
+  else{$('hBoard').hidden=true;head=n0?n0.title:sp.name;sub=n0?n0.summary:''}
+  const u=(sp.upcoming||[])[0];setNext(u&&`${u.h} ${sp.kind==='us'?'at':'v'} ${u.a}${u.comp||u.tag?' · '+(u.comp||u.tag):''}`,u&&u.t)}
+ $('hHead').textContent=head;$('hSub').textContent=sub;$('hStamp').textContent=stamp}
+function render(data){
+ D=data;
+ heroGlobal();
  {const a=D.sports.find(s=>s.key==='sri-lanka'),b=D.sports.find(s=>s.key==='cricket');
   if(a&&b){D.watch.cricketAll=[...(D.watch[a.watch]||[]),...(D.watch[b.watch]||[])];
    const m={key:'cricket',name:'Cricket',kind:'cricket',watch:'cricketAll',img:a.img,live:[...(a.live||[]),...(b.live||[])],results:[...(a.results||[]),...(b.results||[])],upcoming:[...(a.upcoming||[])]};
@@ -736,7 +766,7 @@ function openSignup(){if(getUser()){openAccount();return}lastFocus=document.acti
   try{await fetch(SIGNUP_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({email:em,sports,page:location.href})});
    setUser({name:'',email:em});done(`<h3>You're on the list</h3><p>Thanks for signing up. We'll send ScoreClub updates to <b>${esc(em)}</b>.</p><button type="button" class="fgo2">Done</button>`)}
   catch(_){b.disabled=false;b.textContent='Sign me up';err.textContent="We couldn't reach the sign-up service. Check your connection and try again."}})}
-function route(){const k=location.hash.slice(1);if(k!=='features'&&!k.startsWith('f-'))setLd(null);if(PAGES[k]){showPage(k);return}if(k==='features'){showFeatures();return}if(k.startsWith('f-')){showFeature(k.slice(2));return}if(k==='news'){showNews();fillAds();return}showSport(D.sports.some(s=>s.key===SK(k))?SK(k):D.sports[0].key)}
+function route(){const k=location.hash.slice(1);if(D){const sk=SK(k);setHero(D.sports.some(s=>s.key===sk)?sk:null)}if(k!=='features'&&!k.startsWith('f-'))setLd(null);if(PAGES[k]){showPage(k);return}if(k==='features'){showFeatures();return}if(k.startsWith('f-')){showFeature(k.slice(2));return}if(k==='news'){showNews();fillAds();return}showSport(D.sports.some(s=>s.key===SK(k))?SK(k):D.sports[0].key)}
 
 document.addEventListener('click',e=>{const s=e.target.closest('[data-n]');if(s){openStory(+s.dataset.n);return}if(e.target.id==='toSport'){close()}const c=e.target.closest('[data-g]');if(c){open(+c.dataset.g);return}
  if(e.target.id==='ov'||e.target.id==='cls')close()});
