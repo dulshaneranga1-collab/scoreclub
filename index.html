@@ -449,6 +449,14 @@ tr.cw:hover{background:linear-gradient(90deg,color-mix(in srgb,var(--tc) 32%,tra
 .board.sm .num{font-size:24px}.board.sm .team{font-size:22px}
 .board[hidden],.nextup[hidden]{display:none!important}
 .hero{transition:background-image .25s}
+
+html{scrollbar-gutter:stable}
+#panel.supw .gwrap{position:relative;min-height:44px}
+#panel.supw .gph{position:absolute;inset:0;height:44px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:#202124;color:#e8eaed;font:500 14px Inter,sans-serif;border:1px solid #3c4043;transition:opacity .2s}
+#panel.supw #gBtn{position:relative;min-height:44px;opacity:0;transition:opacity .2s}
+#panel.supw .gwrap.ready #gBtn{opacity:1}#panel.supw .gwrap.ready .gph{opacity:0;pointer-events:none}
+#ov.on{animation:ovin .16s ease-out}@keyframes ovin{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){#ov.on{animation:none}}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -730,7 +738,7 @@ function mountGoogle(){if(!GOOGLE_CLIENT_ID||!/^https:$/.test(location.protocol)
  loadGsi().then(()=>{const w=$('gWrap'),slot=$('gBtn');if(!w||!slot)return;
   google.accounts.id.initialize({client_id:GOOGLE_CLIENT_ID,callback:onGoogle,ux_mode:'popup',auto_select:false,cancel_on_tap_outside:true});
   google.accounts.id.renderButton(slot,{type:'standard',theme:'filled_black',size:'large',shape:'pill',text:'continue_with',logo_alignment:'center',width:Math.min(400,Math.floor(($('suForm')||slot).clientWidth)||320)});
-  w.hidden=false}).catch(()=>{})}
+  const show=()=>{w.classList.add('ready')};slot.querySelector('iframe')?setTimeout(show,250):new MutationObserver((m,o)=>{if(slot.querySelector('iframe')){o.disconnect();setTimeout(show,250)}}).observe(slot,{childList:true,subtree:true});setTimeout(show,2500)}).catch(()=>{const w=$('gWrap');if(w)w.hidden=true})}
 async function onGoogle(resp){const f=$('suForm'),err=$('suErr');if(!f)return;err.textContent='';
  const info=jwtPayload(resp.credential),sports=[...f.querySelectorAll('input[name=sports]:checked')].map(x=>x.value).join(', ');
  $('gWrap').hidden=true;const b=$('suGo');b.disabled=true;b.textContent='Signing you up…';
@@ -744,7 +752,7 @@ function openAccount(){const u=getUser();lastFocus=document.activeElement;$('pan
  $('soBtn').addEventListener('click',()=>{setUser(null);try{google.accounts.id.disableAutoSelect()}catch(_){}close()})}
 function openSignup(){if(getUser()){openAccount();return}lastFocus=document.activeElement;$('panel').classList.add('supw');
  $('panel').innerHTML=`<div class="sh su"><div class="top"><span class="sb2">ScoreClub</span><button class="x" id="cls" aria-label="Close">×</button></div><h2 id="pTitle">Sign up for updates</h2><div class="meta">Big results, live-match alerts and a weekly round-up. Free, and you can unsubscribe any time.</div></div>
- <div class="pb"><div id="gWrap" class="gwrap" hidden><div id="gBtn"></div><div class="orl"><span>or use your email</span></div></div><form id="suForm" novalidate>
+ <div class="pb"><div id="gWrap" class="gwrap"${GOOGLE_CLIENT_ID&&location.protocol==='https:'?'':' hidden'}><div class="gph" aria-hidden="true">Continue with Google</div><div id="gBtn"></div><div class="orl"><span>or use your email</span></div></div><form id="suForm" novalidate>
   <label class="flb" for="suEmail">Email address</label>
   <input class="fi" id="suEmail" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@example.com" aria-describedby="suErr">
   <fieldset class="fs2"><legend class="flb">Sports you follow (optional)</legend><div class="chk">${SPORTS_PICK.map((s,i)=>`<label><input type="checkbox" name="sports" value="${esc(s)}"${i<2?' checked':''}> ${esc(s)}</label>`).join('')}</div></fieldset>
@@ -753,7 +761,7 @@ function openSignup(){if(getUser()){openAccount();return}lastFocus=document.acti
   <button class="fgo2" id="suGo" type="submit">Sign me up</button>
   <p class="fnote">We only use your email for ScoreClub updates. See our <a href="#privacy">Privacy policy</a>.</p>
  </form><div id="suDone" class="sudone" role="status" hidden></div></div>`;
- $('ov').classList.add('on');document.body.style.overflow='hidden';$('panel').scrollTop=0;$('suEmail').focus();
+ $('ov').classList.add('on');document.body.style.overflow='hidden';$('panel').scrollTop=0;if(matchMedia('(pointer:fine)').matches)$('suEmail').focus({preventScroll:true});else $('cls').focus({preventScroll:true});
  mountGoogle();
  $('suForm').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,em=f.email.value.trim(),err=$('suErr');err.textContent='';
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){err.textContent='Please enter a valid email address, like name@example.com.';f.email.focus();return}
