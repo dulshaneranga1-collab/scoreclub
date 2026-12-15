@@ -1,1 +1,66 @@
-{}
+{
+ "football": [],
+ "fcomps": [
+  "premier-league",
+  "champions-league",
+  "la-liga",
+  "serie-a",
+  "bundesliga",
+  "ligue-1"
+ ],
+ "footballAt": "2026-12-15T14:51:13.011Z",
+ "cricket": [
+  {
+   "st": "done",
+   "comp": "2nd Match · Bhutan T20I Tri-Series",
+   "h": "Bhutan",
+   "a": "Bahrain",
+   "hs": "125/7 (20)",
+   "as": "168/4 (20)",
+   "note": "Bahrain won by 43 runs",
+   "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "1st Match · Bhutan T20I Tri-Series",
+   "h": "Bhutan",
+   "a": "Maldives",
+   "hs": "153/10 (19.2)",
+   "as": "177/7 (20)",
+   "note": "Maldives won by 24 runs",
+   "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "10th Match · Group A",
+   "h": "Pakistan Women U19",
+   "a": "Indonesia Women U19",
+   "hs": "131/8 (20) & 77/10 (19.2)",
+   "as": "",
+   "note": "Pakistan Women U19 won by 54 runs",
+   "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "9th Match · Group A",
+   "h": "India Women U19",
+   "a": "Thailand Women U19",
+   "hs": "182/4 (20)",
+   "as": "78/8 (20)",
+   "note": "India Women U19 won by 104 runs",
+   "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "8th Match · Group B",
+   "h": "Bangladesh Women U19",
+   "a": "Nepal Women U19",
+   "hs": "86/4 (15.4)",
+   "as": "85/9 (20)",
+   "note": "Bangladesh Women U19 won by 6 wkts",
+   "t": "Result"
+  }
+ ],
+ "cricketAt": "2026-12-15T14:51:13.011Z",
+ "updated": "2026-12-15T14:51:13.011Z"
+}
