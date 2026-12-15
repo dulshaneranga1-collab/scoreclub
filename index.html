@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScoreClub · Live scores, news and features</title>
+<meta name="description" content="Live scores, results, fixtures and tables for international cricket, Formula 1, the Premier League, Champions League, La Liga, Serie A, Bundesliga, Ligue 1, NBA, NFL, NHL and UFC, with hourly sports news.">
+<meta property="og:title" content="ScoreClub">
+<meta property="og:site_name" content="ScoreClub">
+<meta property="og:url" content="https://scoreclub.xyz/">
+<link rel="canonical" href="https://scoreclub.xyz/">
+<meta property="og:description" content="Live scores, fixtures, tables and hourly sports news from around the world.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ScoreClub","url":"https://scoreclub.xyz/","description":"Live scores, fixtures, tables, news and features from sport around the world.","inLanguage":"en"}</script>
+<script type="application/ld+json" id="ld"></script>
+<meta property="og:image" content="https://scoreclub.xyz/img/p-hero.jpg">
+<meta name="claude:search" content="ScoreClub, a multi-sport scoreboard covering international cricket, the Premier League, Formula 1, Champions League, La Liga, Serie A, Bundesliga, Ligue 1, NBA, NFL, NHL and UFC. Top stories refresh hourly, with a News page of photo-led stories and highlight links, and a stadium photo at the top. National teams show faded flags on their match cards, each sport has its own icon and F1 drivers show their nationality. It includes original Features articles plus About, Privacy, Terms and Contact pages. Pick a sport from the tabs to see live games, results, fixtures in the visitor's local time and league tables, and tap any game for its details and where to watch. It uses a dark navy theme with lime, cyan and amber accents and bold italic headings, matching the ScoreClub logo. Similar to a live scores app or sports results hub.">
+<link rel="icon" type="image/png" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<meta name="theme-color" content="#0B1120">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0B1120;--card:#141d33;--ink:#f1f5ff;--mute:#9aa7c0;--line:#26324d;--pitch:#1d3a66;--pitch2:#0B1120;--acc:#CCFF00;--cyan:#00D2FF;--amber:#FFB800;--live:#ff4d5a;--good:#00D2FF}
+:root[data-theme=light]{color-scheme:dark}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:800;font-style:italic;line-height:1.05;margin:0;letter-spacing:.2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}.scroll a,.scroll button{flex:none}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--pitch);color:#fff;position:relative;overflow:hidden}
+.hero{background:#0B1120 url(img/p-hero.jpg) center 60%/cover no-repeat}.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,17,32,.92) 0%,rgba(11,17,32,.75) 45%,rgba(11,17,32,.35) 100%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;padding-block:34px 38px;align-items:center}
+.eyebrow{font-size:14px;color:#b8c4dd;margin:0 0 10px}
+.hero h1{font-size:clamp(34px,5.4vw,54px)}
+.hero p.sub{color:#cdd6ea;margin:12px 0 0}
+.board{display:block;width:100%;text-align:left;cursor:pointer;background:#0B1120;border:2px solid rgba(255,255,255,.12);border-radius:14px;padding:18px 22px;box-shadow:0 18px 40px rgba(0,0,0,.35);color:#fff}
+.board:hover,.board:focus-visible{border-color:var(--acc);outline:none}
+.board .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.board .row:last-of-type{border:0}
+.board .team{font-family:"Barlow Condensed";font-weight:600;font-size:26px}
+.board .num{font-size:44px;color:var(--acc);font-variant-numeric:tabular-nums}
+.board .res{margin-top:10px;font-size:15px;color:#cdd6ea}
+.nextup{margin-top:14px;background:var(--acc);color:#0B1120;border-radius:10px;padding:12px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:600}
+.nextup span{font-weight:500}
+.stamp{font-size:13px;color:#b8c4dd;margin-top:14px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.topbar{background:#0B1120;color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:68px}
+.logo img{display:block;height:45px;width:auto}@media(max-width:560px){.logo img{height:36px}}
+.logo{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:"Barlow Condensed",Inter,sans-serif;font-size:28px;font-weight:800;letter-spacing:.2px}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--acc);display:grid;place-items:center;color:#0B1120;font-style:normal;font-size:17px}
+.logo b{color:var(--acc)}
+.topbar nav{position:static;background:none;border:0;backdrop-filter:none}.topbar nav a{font-size:14px;color:#b8c4dd;padding:8px 10px;min-height:44px}
+@media(max-width:560px){.topbar nav{display:none}}
+</style>
+<div class="topbar"><div class="wrap"><a class="logo" href="#news"><img src="img/logo-full.png" alt="ScoreClub · Sports news and live scores" width="243" height="45"></a><nav aria-label="Quick links" style="display:flex;gap:4px"><a href="#features">Features</a><a href="#news">News</a><a href="#cricket">Cricket</a></nav></div></div>
+<header class="hero">
+
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">Latest headline</p>
+   <h1 id="hHead">Loading scores…</h1>
+   <p class="sub" id="hSub"></p>
+   <p class="stamp" id="hStamp"></p>
+  </div>
+  <div>
+   <button class="board" id="hBoard" aria-label="Open match details"></button>
+   <div class="nextup" id="hNext"></div>
+  </div>
+ </div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(11,17,32,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;padding-block:8px}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+nav a:hover{background:rgba(255,255,255,.12)}
+nav a[aria-current=page]{background:var(--acc);color:#0B1120}
+nav a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+</style>
+<style>
+.stories{background:#0B1120;color:#fff;padding:18px 0 22px}
+.stories .hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+.stories h2{font-size:26px}
+.stories .hd span{font-size:13px;color:#8e9bb8}
+.srow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.story{flex:0 0 min(300px,82%);scroll-snap-align:start;background:#141d33;border:1px solid rgba(255,255,255,.1);border-radius:12px;overflow:hidden;color:#fff;text-decoration:none;display:flex;flex-direction:column}
+.story img{width:100%;height:92px;object-fit:cover;display:block}
+.story div{padding:12px 14px 14px}
+.story b{display:block;font-size:15px;line-height:1.35}
+.story small{display:block;margin-top:8px;font-size:12px;color:#8e9bb8}
+a.story:hover{border-color:var(--acc)}
+</style>
+<section class="stories" aria-label="Top stories"><div class="wrap"><div class="hd"><h2>Top stories</h2><span><b id="live" class="lv">Live · checks every minute</b> <span id="nUp"></span></span></div><div class="srow" id="srow"></div></div></section>
+<div class="wrap" id="adTop"></div>
+<nav aria-label="Sports"><div class="wrap scroll" id="tabs"></div></nav>
+
+<style>
+main{padding-bottom:20px}
+.head{position:relative;display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-top:28px;min-height:180px;padding:24px;border-radius:18px;overflow:hidden;background:#162544}
+.head img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.head::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.6),rgba(0,0,0,0) 70%)}
+.head>*:not(img){position:relative;z-index:1}
+.head h2{font-size:clamp(34px,4.4vw,48px);color:#fff}
+.nc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.nc.lead{margin-top:24px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.ni{position:relative;aspect-ratio:16/9;background:#162544}.nc.lead .ni{aspect-ratio:auto;min-height:280px}
+.ni img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ni span{position:absolute;left:12px;top:12px;background:var(--acc);color:#0B1120;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.nt{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.nt small{font-size:12px;color:var(--mute)}
+.nt h3{margin:0;font-size:24px}.nc.lead .nt h3{font-size:34px}
+.nt p{margin:0;color:var(--mute);font-size:15px}
+.nb{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.nb a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+.nb a.vid{background:var(--live);border-color:var(--live);color:#fff}
+.ng{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px;margin-top:14px}
+@media(max-width:760px){.nc.lead{grid-template-columns:minmax(0,1fr)}.nc.lead .ni{min-height:200px}}
+.lv{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:#fff;margin-right:8px}.lv::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--live);animation:p 1.6s infinite}.lv.new{color:var(--acc)}
+.stories .hd a{color:var(--acc);text-decoration:none;font-weight:600}
+.head{min-height:240px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chips span{background:rgba(255,255,255,.14);backdrop-filter:blur(6px);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:6px 12px;font-weight:600;font-size:14px}
+.chips small{display:block;font-size:11px;font-weight:500;color:#b8c4dd}
+.bd{display:inline-grid;place-items:center;flex:none;width:30px;height:30px;border-radius:50%;color:#fff;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.3px}
+.fx .tm{display:flex;align-items:center;gap:8px}.fx .tm.r{justify-content:flex-end}
+.rg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.rc{border-top:4px solid var(--pitch)}
+.feat{display:block;width:100%;margin-top:24px;border:0;border-radius:18px;padding:26px 28px;color:#fff;text-align:left;cursor:pointer;background-size:cover;background-position:center;min-height:200px}
+.feat:hover,.feat:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ft{display:block;font-size:13px;color:#b8c4dd}
+.fr{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:center;margin-top:18px}
+.fr .tm{display:flex;align-items:center;gap:12px;font-family:"Barlow Condensed";font-size:clamp(22px,3.4vw,34px);font-weight:700}
+.fr .tm.r{justify-content:flex-end}.fr .tm.l{opacity:.7}
+.fr .bd{width:44px;height:44px;font-size:14px}
+.fs{font-family:"Barlow Condensed";font-weight:800;font-size:clamp(44px,7vw,72px);color:var(--acc);white-space:nowrap}.fs em{font-style:normal;margin:0 10px;color:#fff}
+.fgo{display:inline-block;margin-top:16px;background:var(--acc);color:#0B1120;font-weight:700;border-radius:999px;padding:10px 16px}
+.band{margin-top:32px;background:var(--pitch);color:#fff;border-radius:18px;padding:6px 22px 22px}
+.band h3{color:#fff}
+.day{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid rgba(255,255,255,.14)}
+.dp{font-family:"Barlow Condensed";font-size:20px;font-weight:700;color:var(--acc)}
+.dl{display:grid;gap:8px}
+.fxr{display:grid;grid-template-columns:72px minmax(0,1fr) 28px minmax(0,1fr) auto;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:8px 12px;color:#fff;text-align:left;cursor:pointer;font-weight:600}
+.fxr:hover,.fxr:focus-visible{background:rgba(255,255,255,.16);outline:none}
+.fxr .tt{color:#b8c4dd;font-size:14px}.fxr .vs{color:#8e9bb8;font-size:13px;text-align:center}
+.fxr .tm{display:flex;align-items:center;gap:8px;min-width:0}
+.fxr .tg{font-size:11px;background:var(--acc);color:#0B1120;border-radius:999px;padding:3px 8px}
+@media(max-width:640px){.day{grid-template-columns:minmax(0,1fr)}.fxr{grid-template-columns:56px minmax(0,1fr) 22px minmax(0,1fr)}.fxr .tg{display:none}.fr .bd{display:none}}
+.story,.nw{font:inherit;text-align:left;cursor:pointer;width:auto}
+button.nw{width:100%}
+.ni[data-n]{cursor:pointer}
+.lnk{all:unset;cursor:pointer}.lnk:hover{text-decoration:underline}.lnk:focus-visible{outline:2px solid var(--acc)}
+.nb button.rd{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer}
+.sh{min-height:300px;background-size:cover;background-position:center;color:#fff;padding:18px 22px 22px;display:flex;flex-direction:column;justify-content:space-between}
+.sh .top{display:flex;justify-content:space-between;align-items:center}
+.sb2{background:var(--acc);color:#0B1120;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.sh h2{font-size:clamp(28px,4.4vw,40px);margin-top:80px}
+.sh .meta{margin-top:8px;color:#b8c4dd;font-size:14px}
+.lede{font-size:18px;line-height:1.6;margin:20px 0 0}
+.kf{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.kf li{background:var(--card);border:1px solid var(--line);border-left:0;border-radius:10px;padding:10px 14px;font-weight:600;box-shadow:inset 4px 0 var(--pitch)}
+.ms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
+.ms button{font:inherit;text-align:left;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;padding:0;color:var(--ink)}
+.ms img{width:100%;height:90px;object-fit:cover;display:block}.ms b{display:block;padding:10px 12px;font-size:14px}
+.flg{position:relative;overflow:hidden;isolation:isolate}
+.flg::before,.flg::after{content:"";position:absolute;top:0;bottom:0;width:55%;z-index:-1;background-size:cover;background-position:center;opacity:.22;pointer-events:none}
+.flg::before{left:0;background-image:var(--fa);-webkit-mask-image:linear-gradient(90deg,#000 10%,transparent 95%);mask-image:linear-gradient(90deg,#000 10%,transparent 95%)}
+.flg::after{right:0;background-image:var(--fb);-webkit-mask-image:linear-gradient(270deg,#000 10%,transparent 95%);mask-image:linear-gradient(270deg,#000 10%,transparent 95%)}
+.board.flg::before,.board.flg::after{opacity:.16;width:60%}
+.board.flg::before{-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 55%);mask-image:linear-gradient(180deg,#000 0%,transparent 55%);width:100%}
+.board.flg::after{-webkit-mask-image:linear-gradient(0deg,#000 0%,transparent 60%);mask-image:linear-gradient(0deg,#000 0%,transparent 60%);width:100%}
+.ad{margin:20px 0;text-align:center}.ad span{display:block;font-size:11px;color:var(--mute);margin-bottom:4px}
+.adf:empty{display:none}
+.pg{max-width:760px;margin:32px 0 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 28px}
+.pg h2{font-size:40px;margin-bottom:12px}.pg h4{font-size:20px;margin:18px 0 6px}.pg p{margin:8px 0;line-height:1.65}.pg a{color:var(--good)}
+.fl2{display:inline-flex;gap:16px;margin-left:16px}.fl2 a{color:var(--mute)}
+.sec{font-size:30px;margin-top:34px;padding-bottom:6px;border-bottom:3px solid var(--acc);display:inline-block}
+.lfl{width:44px;height:30px;object-fit:cover;border-radius:5px;margin-right:12px;vertical-align:middle;box-shadow:0 0 0 2px rgba(255,255,255,.6)}
+.ti{flex:none;margin-right:8px}
+.hi{width:40px;height:40px;margin-right:12px;vertical-align:-4px;padding:6px;border-radius:12px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3)}
+.tfl{width:20px;height:14px;object-fit:cover;border-radius:3px;margin-right:8px;flex:none}
+nav a{gap:0}
+.dfl{width:22px;height:15px;object-fit:cover;border-radius:3px;margin-right:8px;vertical-align:-2px;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px;margin-top:14px}
+.fc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:var(--ink);text-decoration:none}
+.fc:hover{border-color:var(--pitch)}.fc:focus-visible{outline:3px solid var(--acc)}
+.fc.big{margin-top:24px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.fci{position:relative;aspect-ratio:16/9}.fc.big .fci{aspect-ratio:auto;min-height:300px}
+.fci img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fci span{position:absolute;left:12px;top:12px;background:var(--acc);color:#0B1120;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.fct{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px}
+.fct small{color:var(--mute);font-size:12px}.fct h3{margin:0;font-size:26px}.fc.big .fct h3{font-size:36px}.fct p{margin:0;color:var(--mute)}
+.fct .go{color:var(--good);margin-top:6px}
+@media(max-width:760px){.fc.big{grid-template-columns:minmax(0,1fr)}.fc.big .fci{min-height:200px}}
+.art{max-width:820px;margin:24px auto 0}.back{color:var(--good);font-weight:600;text-decoration:none;display:inline-block;min-height:44px;line-height:44px}
+.ah{border-radius:18px;min-height:380px;background-size:cover;background-position:center;color:#fff;padding:24px 26px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px}
+.ah h1{font-size:clamp(32px,5vw,50px)}.ah p{margin:0;font-size:18px;color:#cdd6ea}.ah small{color:#b8c4dd}.ah .sb2{align-self:flex-start}
+.ab{font-size:18px;line-height:1.7;margin-top:12px}.ab h3{font-size:28px;margin:28px 0 6px}.ab p{margin:12px 0}
+.fl{flex:none;width:34px;height:23px;object-fit:cover;border-radius:4px;box-shadow:0 0 0 1px rgba(0,0,0,.15);vertical-align:middle}
+.fr .fl{width:52px;height:35px}.board .fl{width:40px;height:27px}
+.tmn{display:inline-flex;align-items:center;gap:10px}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.nw{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);text-decoration:none}
+a.nw:hover{border-color:var(--pitch)}
+.nw b{display:block;font-size:16px;line-height:1.35}
+.nw p{margin:6px 0 0;font-size:14px;color:var(--mute)}
+.nw small{display:block;margin-top:8px;font-size:12px;color:var(--mute)}
+.watchbar{display:flex;gap:8px;flex-wrap:wrap}
+.watchbar a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+.watchbar a::before{content:"";width:0;height:0;border-left:9px solid var(--live);border-top:6px solid transparent;border-bottom:6px solid transparent}
+.watchbar a:hover{border-color:var(--pitch)}
+h3{font-size:24px;margin:28px 0 12px;display:flex;align-items:center;gap:10px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--live);animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.3}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:12px}
+.card{display:block;width:100%;text-align:left;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--pitch);transform:translateY(-1px)}
+.card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.card .tour{font-size:13px;color:var(--mute);margin-bottom:8px}
+.card .ln{display:flex;justify-content:space-between;gap:10px;font-weight:600;padding:2px 0}
+.card .ln.l{color:var(--mute);font-weight:500}
+.card .ln .num{font-size:24px;font-variant-numeric:tabular-nums}
+.card .rs{margin-top:8px;font-size:14px;font-weight:600;color:var(--good)}
+.card.live{border-color:var(--live)}
+.card.live .rs{color:var(--live)}
+.card .more{display:block;text-align:right;font-size:12px;color:var(--mute);font-weight:500;margin-top:2px}
+.fx{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;font-weight:600}
+.fx .r{text-align:right}
+.fx .sc{font-family:"Barlow Condensed";font-size:26px;font-weight:700;background:var(--pitch);color:#fff;border-radius:8px;padding:2px 12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fx .vs{font-size:13px;color:var(--mute);text-align:center}
+.fx .l{color:var(--mute);font-weight:500}
+.when{font-size:13px;color:var(--mute);margin-top:6px;text-align:center}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+.list{display:grid;gap:10px}
+.empty{color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:18px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line);font-size:15px}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.tm,th.tm{text-align:left;font-weight:600}
+td.rk{color:var(--mute);width:2.5em}
+td.pts{font-family:"Barlow Condensed";font-size:20px;font-weight:700}
+tr.top td.rk{box-shadow:inset 4px 0 var(--cyan)}
+tr.mid td.rk{box-shadow:inset 4px 0 var(--amber)}
+tr.bot td.rk{box-shadow:inset 4px 0 var(--live)}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:8px}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
+footer.site{margin-top:56px;background:#0B1120;color:#b8c4dd;font-size:14px}
+footer.site .wrap{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;padding-top:32px;padding-bottom:20px}
+footer.site .brand{font-family:"Barlow Condensed",Inter,sans-serif;font-size:28px;font-weight:700;color:#fff;line-height:1}
+footer.site .tag{margin:6px 0 0;color:#8e9bb8;max-width:360px}
+footer.site .links{display:flex;flex-wrap:wrap;gap:4px 24px}
+footer.site .links a{color:#fff;text-decoration:none;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+footer.site .links a:hover{color:var(--acc)}
+footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;padding-bottom:22px;color:#8e9bb8;font-size:13px;display:block}
+</style>
+<main class="wrap" id="main"></main>
+<footer class="site"><div class="wrap"><div><img src="img/logo-white.png" alt="ScoreClub" width="293" height="55" style="height:55px;width:auto;display:block"><p class="tag">Scores, fixtures, tables and stories from sport around the world.</p></div><div class="links"><a href="#features">Features</a><a href="#news">News</a><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a></div></div><div class="wrap base" id="foot"></div></footer>
+
+<style>
+#ov{position:fixed;inset:0;z-index:20;background:rgba(5,8,16,.72);display:none;align-items:flex-end;justify-content:center;padding:0}
+#ov.on{display:flex}
+#panel{background:var(--bg);width:min(760px,100%);max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.4)}
+@media(min-width:760px){#ov{align-items:center;padding:24px}#panel{border-radius:18px}}
+.ph{background:var(--pitch);color:#fff;padding:18px 20px 20px;position:sticky;top:0;z-index:1}
+.ph .top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;color:#b8c4dd}
+.x{min-width:44px;min-height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
+.x:focus-visible{outline:2px solid var(--acc)}
+.sb{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin-top:10px}
+.sb .t{font-family:"Barlow Condensed";font-size:clamp(22px,4vw,30px);font-weight:700;line-height:1.1}
+.sb .t.r{text-align:right}
+.sb .s{font-family:"Barlow Condensed";font-size:clamp(34px,7vw,48px);font-weight:800;color:var(--acc);white-space:nowrap;font-variant-numeric:tabular-nums;text-align:center}
+.sb .s small{display:block;font-size:14px;font-weight:600;color:#b8c4dd;font-family:Inter}
+.ph .st{margin-top:10px;font-weight:600;color:#fff}
+.pb{padding:4px 20px 24px}
+.pb h4{font-family:"Barlow Condensed";font-size:22px;margin:22px 0 10px}
+.bars{display:grid;gap:10px}
+.bar .lb{display:flex;justify-content:space-between;font-size:14px;font-variant-numeric:tabular-nums}
+.bar .lb span:nth-child(2){color:var(--mute)}
+.bar .tr{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--line);margin-top:4px;gap:2px}
+.bar .tr i{display:block;background:var(--pitch)}
+.bar .tr i+i{background:var(--acc)}
+.ev{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ev li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px}
+.pl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.pl div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.pl b{display:block;margin-bottom:6px}
+.pl p{margin:4px 0;font-size:14px}
+.pl p span{color:var(--mute)}
+.inf{display:grid;gap:6px;font-size:15px}
+.inf div{display:flex;gap:10px}.inf dt{color:var(--mute);min-width:6.5em}.inf dd{margin:0}
+.wl{display:grid;gap:8px}
+.wl a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.wl a b{color:var(--good)}
+.wl a span{display:block;font-size:13px;color:var(--mute)}
+.wl a:hover{border-color:var(--pitch)}
+.note{font-size:14px;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:12px 14px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 7px}}
+</style>
+<div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let D,cur,lastFocus,G=[],N={items:[]},FE={items:[]};
+/* AdSense: on your own domain, set client to your 'ca-pub-…' ID and each slot to an ad-unit ID. Empty = no ads, no space used. */
+const ADS={client:'',slots:{top:'',sport:'',feed:'',story:''}};
+const ad=k=>ADS.client&&ADS.slots[k]?`<div class="ad"><span>Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(ADS.slots[k])}" data-ad-format="auto" data-full-width-responsive="true"></ins></div>`:'';
+function fillAds(){if(!ADS.client)return;document.querySelectorAll('ins.adsbygoogle:not([data-adsbygoogle-status])').forEach(()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
+if(ADS.client){const s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+encodeURIComponent(ADS.client);document.head.appendChild(s)}
+const PAGES={
+about:['About this site',`<p>ScoreClub is an independent sports site for fans everywhere. It brings together live scores, results, fixtures and tables for cricket, Formula 1, top European football leagues, the NBA, NFL, NHL and UFC, with all times shown in your own time zone.</p><p>Scores and tables refresh twice a day and news refreshes every hour. Our Features section carries original previews, reviews and analysis, and news stories are short summaries written for this site, with links to the original reporting. Photos are from Unsplash and flags from Wikimedia Commons.</p><p>This site is not affiliated with any league, team, broadcaster or governing body.</p>`],
+privacy:['Privacy policy',`<p><b>Last updated:</b> 15 December 2026</p><h4>What we collect</h4><p>This site does not ask you to create an account or submit personal details. Like most websites, the servers that host it may log standard technical information such as your IP address, browser type and the pages you visit.</p><h4>Advertising and cookies</h4><p>This site may show ads served by Google and other third-party vendors. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet. These third parties may place and read cookies on your browser, or use web beacons or IP addresses, to collect information as a result of ad serving on this site.</p><p>You can opt out of personalised advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info" target="_blank" rel="noopener">www.aboutads.info</a>. To learn how Google uses information from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p><h4>Consent</h4><p>Where the law requires it, including for visitors in the European Economic Area, the UK and Switzerland, we ask for your consent before personalised ads or non-essential cookies are used.</p><h4>Links to other sites</h4><p>Stories link to outside news sites and to YouTube. Those sites have their own privacy policies.</p><h4>Contact</h4><p>Questions about this policy can be sent using the details on the Contact page.</p>`],
+terms:['Terms of use',`<p><b>Last updated:</b> 15 December 2026</p><h4>Information only</h4><p>Scores, fixtures, tables and news on this site are provided for general information. We work to keep them accurate and up to date, but they can be delayed or contain errors, so please check official sources before relying on them.</p><h4>Content</h4><p>Features and news summaries are written for this site. Linked articles, videos and broadcasters belong to their owners. Photos are used under the Unsplash licence, and flags come from Wikimedia Commons.</p><h4>No affiliation</h4><p>This site is independent and is not endorsed by any league, team, governing body or broadcaster. Team and competition names are used only to identify them.</p><h4>Changes</h4><p>We may update these terms from time to time. The date above shows the latest version.</p>`],
+contact:['Contact',`<p>For corrections, feedback or advertising questions, email: <b>your email address here</b></p><p>Please include the page or story you are writing about.</p>`]};
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+function fcard(f,big){return `<a class="fc${big?' big':''}" href="#f-${esc(f.slug)}"><div class="fci"><img src="${esc(f.img)}" alt="${esc(sportOf(f.sport).name||'Sport')} photo" loading="lazy" decoding="async"><span>${esc(sportOf(f.sport).name||'')}</span></div><div class="fct"><small>Feature · ${esc(f.date)} · ${esc(f.read)}</small><h3>${esc(f.title)}</h3><p>${esc(f.dek)}</p><b class="go">Read feature ›</b></div></a>`}
+function setLd(o){try{$('ld').textContent=o?JSON.stringify(o):''}catch(e){}}
+function showFeatures(){document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.k==='features'?'page':'false'));const it=FE.items||[];setLd(null);
+ $('main').innerHTML=`<div class="head"><img src="img/p-hero.jpg" alt="" aria-hidden="true"><div><h2>${ico('features','hi')}Features</h2><div class="chips"><span><small>Previews, reviews and analysis</small>${it.length} articles</span></div></div></div>${it.length?fcard(it[0],1)+`<div class="fg">${it.slice(1).map(f=>fcard(f)).join('')}</div>`:'<p class="empty">No features yet.</p>'}${ad('feed')}`;fillAds()}
+function showFeature(slug){const f=(FE.items||[]).find(x=>x.slug===slug);if(!f){showFeatures();return}
+ document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.k==='features'?'page':'false'));
+ const mid=Math.min(3,f.body.length);
+ const body=f.body.map((p,i)=>(p.startsWith('## ')?`<h3>${esc(p.slice(3))}</h3>`:`<p>${md(p)}</p>`)+(i===mid?ad('story'):'')).join('');
+ const more=(FE.items||[]).filter(x=>x!==f).slice(0,2);
+ $('main').innerHTML=`<article class="art"><a class="back" href="#features">‹ All features</a><div class="ah" style="background-image:linear-gradient(0deg,rgba(11,17,32,.92),rgba(11,17,32,.15) 70%),url('${esc(f.img)}')"><span class="sb2">${esc(sportOf(f.sport).name||'')}</span><h1>${esc(f.title)}</h1><p>${esc(f.dek)}</p><small>${esc(f.date)} · ${esc(f.read)}</small></div><div class="ab">${body}</div>${more.length?`<h3 class="sec">More features</h3><div class="fg">${more.map(x=>fcard(x)).join('')}</div>`:''}</article>`;
+ setLd({"@context":"https://schema.org","@type":"Article","headline":f.title,"description":f.dek,"datePublished":f.iso,"dateModified":f.iso,"image":[f.img],"author":{"@type":"Organization","name":"ScoreClub"},"publisher":{"@type":"Organization","name":"ScoreClub","url":"https://scoreclub.xyz/"}});
+ window.scrollTo({top:$('tabs').offsetTop});fillAds()}
+function showPage(k){const[t,b]=PAGES[k];document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current','false'));$('main').innerHTML=`<article class="pg"><h2>${t}</h2>${b}</article>`;window.scrollTo({top:$('tabs').offsetTop})}const sh=s=>String(s||'').replace(' 2026','').replace(' (Colombo)','');
+const yt=n=>'https://www.youtube.com/results?search_query='+encodeURIComponent(n.title+' highlights');
+const IMG={'sri-lanka':'cricket','cricket':'cricket2','f1':'f1','premier-league':'pl','champions-league':'ucl','la-liga':'laliga','serie-a':'seriea','bundesliga':'bundesliga','ligue-1':'ligue1','nba':'nba','nfl':'nfl','nhl':'nhl','ufc':'ufc'};
+const SK=k=>k==='sri-lanka'?'cricket':k;
+const sportOf=k=>(D&&D.sports.find(s=>s.key===SK(k)))||{};
+const imgOf=k=>((D&&D.sports.find(s=>s.key===k))||{}).img||(IMG[k]?'img/p-'+IMG[k]+'.jpg':'img/p-news.jpg');
+const ALT={'sri-lanka':'img/p-cball.jpg','cricket':'img/p-cricket.jpg','nfl':'img/p-nflball.jpg','premier-league':'img/p-ucl.jpg','f1':'img/p-f1b.jpg','bundesliga':'img/p-seriea.jpg'};
+function pickImgs(){const seen={};(N.items||[]).forEach(n=>{n._img=seen[n.sport]&&ALT[n.sport]?ALT[n.sport]:imgOf(n.sport);seen[n.sport]=1})}
+function story(n,cls){const inner=cls==='story'?`<img src="${esc(n._img||imgOf(n.sport))}" alt="" aria-hidden="true" loading="lazy" decoding="async"><div><b>${esc(n.title)}</b><small>${esc(sportOf(n.sport).name||'')} · ${esc(n.time)} · ${esc(n.source)}</small></div>`:`<b>${esc(n.title)}</b><p>${esc(n.summary)}</p><small>${esc(n.time)} · ${esc(n.source)}${n.url?' · Read more ›':''}</small>`;
+ return `<button class="${cls}" data-n="${(N.items||[]).indexOf(n)}">${inner}</button>`}
+function showNews(){
+ document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.k==='news'?'page':'false'));
+ const it=N.items||[],nm=k=>sportOf(k).name||'';
+ const btns=n=>`<div class="nb"><button class="rd" data-n="${it.indexOf(n)}">Read story ›</button><a class="vid" href="${esc(yt(n))}" target="_blank" rel="noopener"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Watch highlights</a></div>`;
+ const card=(n,lead)=>`<article class="nc${lead?' lead':''}"><div class="ni" data-n="${it.indexOf(n)}" role="button" tabindex="0" aria-label="Open story"><img src="${esc(n._img||imgOf(n.sport))}" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>${esc(nm(n.sport))}</span></div><div class="nt"><small>${esc(n.time)} · ${esc(n.source)}</small><h3><button class="lnk" data-n="${it.indexOf(n)}">${esc(n.title)}</button></h3><p>${esc(n.summary)}</p>${btns(n)}</div></article>`;
+ const fe=(FE.items||[]).slice(0,3);$('main').innerHTML=(fe.length?`<h3 class="sec">Features</h3><div class="fg">${fe.map(f=>fcard(f)).join('')}</div>`:'')+`<div class="head"><img src="img/p-news.jpg" alt="" aria-hidden="true"><h2>Sports news</h2><span style="color:#fff;font-size:14px">${esc(N.updated?'Updated '+sh(N.updated):'')}</span></div>${it.length?card(it[0],1)+`<div class="ng">${it.slice(1).map((n,j)=>card(n)+(j===3?`<div class="adf">${ad('feed')}</div>`:'')).join('')}</div>`:'<p class="empty">No stories yet.</p>'}`;
+}
+function renderNews(){$('adTop').innerHTML=ad('top');$('srow').innerHTML=(N.items||[]).map(n=>story(n,'story')).join('');$('nUp').innerHTML=(N.updated?esc('Updated '+sh(N.updated))+' · ':'')+'<a href="#news">All news ›</a>'}
+
+function reg(g,sp,st){g.sp=sp;g.st=st;G.push(g);return G.length-1}
+const order=(sp,g)=>sp.kind==='us'?[['a',g.a,g.as],['h',g.h,g.hs]]:[['h',g.h,g.hs],['a',g.a,g.as]];
+function win(g){if(g.w)return g.w;if(typeof g.hs==='number'&&g.hs!==g.as)return g.hs>g.as?'h':'a';return''}
+
+function crCard(g,i,live){const w=win(g);return `<button class="card${live?' live':''}${wm(g.h,g.a)}" data-g="${i}"><div class="tour">${esc(g.comp)} · ${esc(g.t)}<span class="more">Details ›</span></div>
+ ${[['h',g.h,g.hs],['a',g.a,g.as]].map(([k,n,s])=>`<div class="ln${w&&w!==k?' l':''}"><span class="tmn">${bd(n)}${esc(n)}</span><span class="num">${esc(s)}</span></div>`).join('')}
+ ${g.note?`<div class="rs">${esc(g.note)}</div>`:''}</button>`}
+function fightCard(g,i){const w=win(g);return `<button class="card" data-g="${i}"><div class="tour">${esc(g.comp)} · ${esc(g.t)}<span class="more">Details ›</span></div>
+ <div class="ln${w==='a'?' l':''}"><span>${esc(g.h)}</span></div><div class="ln${w==='h'?' l':''}"><span>${esc(g.a)}</span></div><div class="rs">${esc(g.note)}</div></button>`}
+const FLAG={'Sri Lanka':'sri-lanka','India':'india','Australia':'australia','New Zealand':'new-zealand','Bangladesh':'bangladesh','Pakistan':'pakistan','Uganda':'uganda','Italy':'italy','UAE':'uae','United Arab Emirates':'uae','Kuwait':'kuwait'};
+const LF={'premier-league':['england'],'champions-league':['europe'],'la-liga':['spain'],'serie-a':['italy'],'bundesliga':['germany'],'ligue-1':['france'],'nba':['usa'],'nfl':['usa'],'nhl':['usa','canada']};
+const DRV={'Kimi Antonelli':'italy','Max Verstappen':'netherlands','George Russell':'uk','Lando Norris':'uk','Lewis Hamilton':'uk','Charles Leclerc':'monaco','Oscar Piastri':'australia','Isack Hadjar':'france','Liam Lawson':'new-zealand','Pierre Gasly':'france','Arvid Lindblad':'uk','Franco Colapinto':'argentina','Oliver Bearman':'uk','Gabriel Bortoleto':'brazil','Nico Hülkenberg':'germany','Carlos Sainz':'spain','Esteban Ocon':'france','Fernando Alonso':'spain','Alex Albon':'thailand','Yuki Tsunoda':'japan','Ryo Hirakawa':'japan','Lance Stroll':'canada','Valtteri Bottas':'finland','Sergio Pérez':'mexico','Rafael Câmara':'brazil'};
+const IC={
+pen:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',
+news:'<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/>',
+cricket:'<path d="M14.5 3.5l3 3L8 16l-3-3z"/><path d="M5 13l-2 2 3 3 2-2"/><circle cx="18" cy="17" r="2.5"/>',
+f1:'<path d="M5 21V4"/><path d="M5 4h14v9H5"/><path d="M5 8.5h14M9.7 4v9M14.3 4v9"/>',
+football:'<circle cx="12" cy="12" r="9"/><path d="M12 7.5l3.4 2.5-1.3 4h-4.2l-1.3-4z"/><path d="M12 3v4.5M20.5 9.5l-5.1.5M17.5 19.5l-3.4-5.5M6.5 19.5l3.4-5.5M3.5 9.5l5.1.5"/>',
+trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4"/><path d="M12 13v4M8.5 20h7M10 17h4v3h-4z"/>',
+basketball:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18"/><path d="M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/>',
+gridiron:'<ellipse cx="12" cy="12" rx="9.5" ry="6" transform="rotate(-35 12 12)"/><path d="M9.5 14.5l5-5M10.5 11l1.5 1.5M12 9.5l1.5 1.5M9 12.5l1.5 1.5"/>',
+hockey:'<path d="M15 3l-6 13c-.6 1.3-1.6 2-3 2H3"/><path d="M3 21h4c1.6 0 2.8-.8 3.5-2.2L17 4"/><ellipse cx="18" cy="19" rx="3" ry="1.5"/>',
+fight:'<path d="M7 10V7a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H9a2 2 0 0 1-2-2v-3"/><path d="M7 10a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2M7 17v4h8v-4"/>'};
+const SI={features:'pen',news:'news',cricket:'cricket',f1:'f1','premier-league':'football','champions-league':'trophy','la-liga':'football','serie-a':'football',bundesliga:'football','ligue-1':'football',nba:'basketball',nfl:'gridiron',nhl:'hockey',ufc:'fight'};
+const ico=(k,c)=>IC[SI[k]]?`<svg class="${c||'ti'}" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[SI[k]]}</svg>`:'';
+const fimg=(f,c)=>`<img class="${c||'fl'}" src="img/flags/${f}.svg" alt="" aria-hidden="true">`;
+const flu=n=>FLAG[n]?`url('img/flags/${FLAG[n]}.svg')`:'';
+function wm(a,b){const fa=flu(a),fb=flu(b);return fa||fb?` flg" style="--fa:${fa||'none'};--fb:${fb||'none'}`:''}
+function bd(n){if(FLAG[n])return '';let x=0;for(const c of String(n))x=(x*31+c.charCodeAt(0))%360;const ini=String(n).split(/\s+/).filter(Boolean).map(w=>w[0]).join('').slice(0,2).toUpperCase();return `<i class="bd" style="background:hsl(${x} 55% 32%)" aria-hidden="true">${esc(ini)}</i>`}
+function feat(sp,g,i){const[x,y]=order(sp,g),w=win(g);return `<button class="feat" data-g="${i}" style="background-image:linear-gradient(90deg,rgba(11,17,32,.92),rgba(11,17,32,.55)),url('${esc(imgOf(sp.key))}')"><span class="ft">${g.id&&D.details[g.id]?'Match of the round · full stats inside':'Featured result'} · ${esc(g.t)}</span><span class="fr"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}${esc(x[1])}</span><span class="fs">${esc(x[2])}<em>–</em>${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}">${esc(y[1])}${bd(y[1])}</span></span><span class="fgo">Open match centre ›</span></button>`}
+function fixtures(sp,arr){if(!arr||!arr.length)return'';const days=[];arr.forEach(g=>{const d=String(g.t).split(',')[0];let b=days.find(x=>x.d===d);if(!b){b={d,g:[]};days.push(b)}b.g.push(g)});
+ return `<section class="band"><h3>Coming up</h3>${days.map(b=>`<div class="day"><span class="dp">${esc(b.d)}</span><div class="dl">${b.g.map(g=>{const i=reg(g,sp,'Coming up'),[x,y]=order(sp,g);return `<button class="fxr" data-g="${i}"><span class="tt">${esc((String(g.t).split(', ')[1])||'')}</span><span class="tm">${bd(x[1])}${esc(x[1])}</span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm">${bd(y[1])}${esc(y[1])}</span>${g.tag?`<span class="tg">${esc(g.tag)}</span>`:''}</button>`}).join('')}</div></div>`).join('')}</section>`}
+function resCard(sp,g,i){const w=win(g),[x,y]=order(sp,g);return `<button class="card rc" data-g="${i}">${g.tag?`<div class="tour">${esc(g.tag)}</div>`:''}<div class="fx"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}${esc(x[1])}</span><span class="sc">${esc(x[2])} – ${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}">${esc(y[1])}${bd(y[1])}</span></div><div class="when">${esc(g.t)}${g.id&&D.details[g.id]?' · full stats':''}</div></button>`}
+function upCard(sp,g,i){const[x,y]=order(sp,g);return `<button class="card${wm(x[1],y[1])}" data-g="${i}">${g.comp||g.tag?`<div class="tour">${esc(g.comp||g.tag)}</div>`:''}<div class="fx"><span class="tm">${bd(x[1])}${esc(x[1])}</span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm r">${esc(y[1])}${bd(y[1])}</span></div><div class="when">${esc(g.t)}</div></button>`}
+
+function table(t){const z=[];let n=1;const tot=t.rows.length;
+ const cls=r=>{const[top,...rest]=t.zones;if(r<=top[0])return top[1];if(t.zones.length===3&&r<=top[0]+t.zones[1][0])return 'mid';const b=t.zones[t.zones.length-1];return r>tot-b[0]?'bot':''};
+ return `<div class="scroll"><table><thead><tr><th>#</th><th class="tm">Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead><tbody>${t.rows.map((r,i)=>`<tr class="${cls(i+1)}"><td class="rk">${i+1}</td><td class="tm">${esc(r[0])}</td><td>${r[1]+r[2]+r[3]}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td class="pts">${esc(r[4])}</td></tr>`).join('')}</tbody></table></div>
+ <div class="key">${t.zones.map(z=>`<span><i style="background:var(--${z[1]==='top'?'cyan':z[1]==='mid'?'amber':'live'})"></i>${esc(z[2])}</span>`).join('')}</div>`}
+
+function showSport(key){
+ cur=D.sports.find(s=>s.key===key)||D.sports[0];
+ document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.k===cur.key?'page':'false'));
+ const sp=cur,W=D.watch[sp.watch]||[];
+ const block=(title,arr,fn,live)=>arr&&arr.length?`<h3>${live?'<span class="dot"></span>':''}${title}</h3><div class="${sp.kind==='football'||sp.kind==='us'?'list':'grid'}">${arr.map(g=>fn(g,reg(g,sp,title))).join('')}</div>`:'';
+ let body;
+ if(sp.kind==='cricket'&&sp.sl){const a=sp.sl,b=sp.oc;body=`<h3 class="sec">Sri Lanka</h3>`+block('Live · Sri Lanka',a.live,(g,i)=>crCard(g,i,1),1)+block('Results · Sri Lanka',a.results,(g,i)=>crCard(g,i))+block('Coming up · Sri Lanka',a.upcoming,(g,i)=>upCard(sp,g,i))+`<h3 class="sec">Around the world</h3>`+block('Live',b.live,(g,i)=>crCard(g,i,1),1)+block('Results',b.results,(g,i)=>crCard(g,i))+block('Coming up',b.upcoming,(g,i)=>upCard(sp,g,i))}
+ else if(sp.kind==='cricket') body=block('Live',sp.live,(g,i)=>crCard(g,i,1),1)+block('Results',sp.results,(g,i)=>crCard(g,i))+block('Coming up',sp.upcoming,(g,i)=>upCard(sp,g,i));
+ else if(sp.kind==='f1'){const r=sp.race,i=reg({...r,isRace:1,comp:r.name},sp,'Results'),nx=sp.next;
+  const tb=(h,rows)=>`<div class="scroll"><table><thead><tr>${h.map((c,k)=>`<th class="${k===1||(k===2&&h.length===4)?'tm':''}">${c}</th>`).join('')}</tr></thead><tbody>${rows.map((r,k)=>`<tr class="${k===0?'top':''}"><td class="rk">${k+1}</td>${r.map((v,j)=>`<td class="${j===r.length-1?'pts':'tm'}">${j===0&&DRV[v]?fimg(DRV[v],'dfl'):''}${esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  body=`<p class="empty" style="margin-top:20px">${esc(sp.season)}</p><div class="cols"><div><h3>Last race</h3><button class="card" data-g="${i}"><div class="tour">${esc(r.name)} · ${esc(r.t)}<span class="more">Full result ›</span></div>${r.rows.slice(0,3).map((x,k)=>`<div class="ln"><span>P${k+1} · ${DRV[x[0]]?fimg(DRV[x[0]],'dfl'):''}${esc(x[0])} <span style="color:var(--mute);font-weight:500">${esc(x[1])}</span></span><span>${esc(x[2])}</span></div>`).join('')}<div class="rs">${esc(r.note)}</div></button>
+  <h3>Next race</h3><div class="card" style="cursor:default"><div class="tour">${esc(nx.name)}</div><div class="ln"><span>${esc(nx.t)}</span></div><div class="rs" style="color:var(--mute);font-weight:500">${esc(nx.note)}</div></div>
+  <h3>Constructors</h3>${tb(['#','Team','Pts'],sp.teams)}</div><div><h3>Drivers</h3>${tb(['#','Driver','Team','Pts'],sp.drivers)}</div></div>`}
+ else if(sp.kind==='fight') body=block('Latest event',sp.results,(g,i)=>fightCard(g,i))+(sp.upcoming.length?'':'<h3>Coming up</h3><p class="empty">The next card will show here once it is scheduled.</p>');
+ else{const R=sp.results||[],F=R.find(g=>g.id&&D.details[g.id])||R[0],rest=R.filter(g=>g!==F);
+  const top=F?feat(sp,F,reg(F,sp,'Latest results')):'';
+  const res=rest.length?`<h3>Latest results</h3><div class="rg">${rest.map(g=>resCard(sp,g,reg(g,sp,'Latest results'))).join('')}</div>`:'';
+  body=top+ad('sport')+(sp.table?`<div class="cols"><div>${res}</div><div><h3>Table</h3>${table(sp.table)}</div></div>`:res)+fixtures(sp,sp.upcoming)}
+ const NS=(N.items||[]).filter(n=>SK(n.sport)===sp.key);
+ if(NS.length)body=`<h3>Latest news</h3><div class="news">${NS.map(n=>story(n,'nw')).join('')}</div>`+body;
+ const chips=[];if(sp.table)chips.push(['Leader',sp.table.rows[0][0]+' · '+sp.table.rows[0][4]+' pts']);if(sp.kind==='f1'&&sp.drivers)chips.push(['Champion',sp.drivers[0][0]]);if(sp.results&&sp.results.length)chips.push(['Results',sp.results.length+(sp.results.length===1?' game':' games')]);if(sp.upcoming&&sp.upcoming[0])chips.push(['Next',sp.upcoming[0].t]);if(sp.live&&sp.live.length)chips.push(['Live now',sp.live.length+(sp.live.length===1?' game':' games')]);
+ $('main').innerHTML=`<div class="head"><img src="${esc(imgOf(sp.key))}" alt="" aria-hidden="true"><div><h2>${ico(sp.key,'hi')}${esc(sp.name)}</h2><div class="chips">${chips.map(c=>`<span><small>${esc(c[0])}</small>${esc(c[1])}</span>`).join('')}</div></div><div class="watchbar">${W.map(w=>`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.label)}</a>`).join('')}</div></div>${body}`;
+}
+
+function bars(st){return `<div class="bars">${st.map(([l,h,a])=>{const n=x=>typeof x==='number'?x:NaN,hh=n(h),aa=n(a),ok=!isNaN(hh)&&!isNaN(aa)&&hh+aa>0;
+ return `<div class="bar"><div class="lb"><b>${esc(h)}</b><span>${esc(l)}</span><b>${esc(a)}</b></div>${ok?`<div class="tr"><i style="width:${hh/(hh+aa)*100}%"></i><i style="width:${aa/(hh+aa)*100}%"></i></div>`:''}</div>`}).join('')}</div>`}
+
+function open(i){
+ const g=G[i],sp=g.sp,d=(g.id&&D.details[g.id])||null,W=D.watch[sp.watch]||[];
+ const wl=`<h4>Where to watch</h4>${W.length?`<div class="wl">${W.map(w=>`<a href="${esc(w.url)}" target="_blank" rel="noopener"><b>${esc(w.label)} ›</b><span>${esc(w.note)}</span></a>`).join('')}</div>`:'<p class="note">No verified broadcaster found for this competition yet.</p>'}</div>`;
+ if(g.isRace){lastFocus=document.activeElement;
+  $('panel').innerHTML=`<div class="ph"><div class="top"><span>Formula 1 · ${esc(g.t)}</span><button class="x" id="cls" aria-label="Close">×</button></div><div class="sb" style="grid-template-columns:1fr"><span class="t" id="pTitle">${esc(g.name)}</span></div><div class="st">Winner: ${esc(g.rows[0][0])} (${esc(g.rows[0][1])})</div></div><div class="pb"><h4>Classification · top 10</h4><div class="scroll"><table><thead><tr><th>Pos</th><th class="tm">Driver</th><th class="tm">Team</th><th>Gap</th></tr></thead><tbody>${g.rows.map((r,k)=>`<tr class="${k<3?'top':''}"><td class="rk">${k+1}</td><td class="tm">${DRV[r[0]]?fimg(DRV[r[0]],'dfl'):''}${esc(r[0])}</td><td class="tm" style="font-weight:400">${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</tbody></table></div><h4>Race notes</h4><p class="note">${esc(g.note)}</p>${wl}`;
+  $('ov').classList.add('on');document.body.style.overflow='hidden';$('cls').focus();return}
+ const isUp=/^Coming up/.test(g.st),live=/^Live/.test(g.st),[x,y]=sp.kind==='us'?[['a',g.a,g.as],['h',g.h,g.hs]]:[['h',g.h,g.hs],['a',g.a,g.as]];
+ let score=isUp?`<span class="s">${sp.kind==='us'?'at':'v'}</span>`:sp.kind==='fight'?`<span class="s">v</span>`:sp.kind==='cricket'?`<span class="s"><small>${esc(x[2]||'yet to bat')}</small>v<small>${esc(y[2]||'yet to bat')}</small></span>`:`<span class="s">${esc(x[2])} – ${esc(y[2])}</span>`;
+ let h=`<div class="ph"><div class="top"><span>${esc(sp.name)}${g.comp?' · '+esc(g.comp):''}${g.tag?' · '+esc(g.tag):''}</span><button class="x" id="cls" aria-label="Close">×</button></div>
+ <div class="sb"><span class="t" id="pTitle">${esc(x[1])}</span>${score}<span class="t r">${esc(y[1])}</span></div>
+ <div class="st">${live?'Live · ':''}${isUp?'Starts '+esc(g.t):esc(g.note||(/^(Latest results|Results|Latest event)/.test(g.st)?'Full time · '+g.t:g.t))}</div></div><div class="pb">`;
+ if(d){
+  if(d.info)h+=`<h4>Match info</h4><dl class="inf">${d.info.map(r=>`<div><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></div>`).join('')}</dl>`;
+  if(d.periods){const P=d.periods,rows=sp.kind==='us'?[[g.a,P.a,g.as],[g.h,P.h,g.hs]]:[[g.h,P.h,g.hs],[g.a,P.a,g.as]];
+   h+=`<h4>Scoring by period</h4><div class="scroll"><table><thead><tr><th class="tm">Team</th>${P.cols.map(c=>`<th>${esc(c)}</th>`).join('')}<th>T</th></tr></thead><tbody>${rows.map(r=>`<tr><td class="tm">${esc(r[0])}</td>${r[1].map(v=>`<td>${esc(v)}</td>`).join('')}<td class="pts">${esc(r[2])}</td></tr>`).join('')}</tbody></table></div>`}
+  if(d.innings)d.innings.forEach(inn=>{h+=`<h4>${esc(inn.team)} · ${esc(inn.score)}</h4><div class="scroll"><table><thead><tr><th class="tm">Batter</th><th>R</th><th>B</th><th>4s</th><th>6s</th></tr></thead><tbody>${inn.bat.map(b=>`<tr><td class="tm">${esc(b[0])}<div style="font-weight:400;font-size:12px;color:var(--mute)">${esc(b[5])}</div></td><td class="pts">${esc(b[1])}</td><td>${esc(b[2])}</td><td>${esc(b[3])}</td><td>${esc(b[4])}</td></tr>`).join('')}</tbody></table></div>
+   <div class="scroll" style="margin-top:10px"><table><thead><tr><th class="tm">Bowler</th><th>O</th><th>R</th><th>W</th></tr></thead><tbody>${inn.bowl.map(b=>`<tr><td class="tm">${esc(b[0])}</td><td>${esc(b[1])}</td><td>${esc(b[2])}</td><td class="pts">${esc(b[3])}</td></tr>`).join('')}</tbody></table></div>`});
+  if(d.stats){const st=sp.kind==='us'?d.stats.map(r=>[r[0],r[2],r[1]]):d.stats;h+=`<h4>Team stats</h4>${bars(st)}`}
+  if(d.events)h+=`<h4>Key moments</h4><ul class="ev">${d.events.map(e=>`<li>${esc(e)}</li>`).join('')}</ul>`;
+  if(d.players)h+=`<h4>Top performers</h4><div class="pl">${d.players.map(([t,ps])=>`<div><b>${esc(t)}</b>${ps.map(p=>`<p>${esc(p[0])} <span>${esc(p[1])}</span></p>`).join('')}</div>`).join('')}</div>`;
+  if(d.lineups)h+=`<h4>Starting line-ups</h4><div class="pl">${d.lineups.map(([t,l])=>`<div><b>${esc(t)}</b><p>${esc(l)}</p></div>`).join('')}</div>`;
+ }else{
+  h+=`<h4>Match info</h4><dl class="inf"><div><dt>Competition</dt><dd>${esc(g.comp||sp.name)}</dd></div><div><dt>${isUp?'Starts':'Played'}</dt><dd>${esc(g.t)} (your time)</dd></div>${g.note?`<div><dt>Status</dt><dd>${esc(g.note)}</dd></div>`:''}</dl>`;
+  h+=`<p class="note" style="margin-top:14px">${isUp?'Line-ups, scorecard and stats appear here once the game starts and the page refreshes.':'Full stats for this game are added at the next twice-daily refresh.'}</p>`;
+ }
+ h+=`<h4>Where to watch</h4>${W.length?`<div class="wl">${W.map(w=>`<a href="${esc(w.url)}" target="_blank" rel="noopener"><b>${esc(w.label)} ›</b><span>${esc(w.note)}</span></a>`).join('')}</div>`:'<p class="note">No verified broadcaster found for this competition yet.</p>'}</div>`;
+ lastFocus=document.activeElement;$('panel').innerHTML=h;$('ov').classList.add('on');document.body.style.overflow='hidden';$('cls').focus();
+}
+function openStory(i){const n=(N.items||[])[i];if(!n)return;const sp=sportOf(n.sport);
+ lastFocus=document.activeElement;
+ $('panel').innerHTML=`<div class="sh" style="background-image:linear-gradient(0deg,rgba(11,17,32,.95),rgba(11,17,32,.2) 70%),url('${esc(n._img||imgOf(n.sport))}')"><div class="top"><span class="sb2">${esc(sp.name||'')}</span><button class="x" id="cls" aria-label="Close">×</button></div><h2 id="pTitle">${esc(n.title)}</h2><div class="meta">${esc(n.time)} · ${esc(n.source)}</div></div>
+ <div class="pb"><p class="lede">${esc(n.body||n.summary)}</p>
+ ${n.facts&&n.facts.length?`<h4>Key facts</h4><ul class="kf">${n.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}
+ <div class="nb" style="margin-top:20px"><a class="vid" href="${esc(yt(n))}" target="_blank" rel="noopener"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Watch highlights</a><a href="#${esc(SK(n.sport))}" id="toSport">${esc(sp.name||'Sport')} scores ›</a>${n.url?`<a href="${esc(n.url)}" target="_blank" rel="noopener">Original story at ${esc(n.source)} ›</a>`:''}</div>
+ ${(()=>{const more=(N.items||[]).filter(m=>m!==n).slice(0,3);return more.length?`<h4>More stories</h4><div class="ms">${more.map(m=>`<button data-n="${N.items.indexOf(m)}"><img src="${esc(m._img||imgOf(m.sport))}" alt="" aria-hidden="true"><b>${esc(m.title)}</b></button>`).join('')}</div>`:''})()}</div>`;
+ $('panel').insertAdjacentHTML('beforeend',ad('story')?`<div class="pb">${ad('story')}</div>`:'');$('ov').classList.add('on');document.body.style.overflow='hidden';$('panel').scrollTop=0;$('cls').focus();fillAds()}
+function close(){if(pending){const r=pending;pending=null;setTimeout(()=>{const y=window.scrollY;apply(r);window.scrollTo(0,y);flash()},0)}$('ov').classList.remove('on');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+
+function render(data){
+ D=data;
+ $('hHead').textContent=D.headline;$('hSub').textContent=D.sub;$('hStamp').textContent='Updated '+sh(D.updated);
+ let sl=D.sports.find(s=>[...(s.results||[]),...(s.live||[])].some(g=>g.id===D.headlineId))||D.sports[0];const top=[...(sl.results||[]),...(sl.live||[])].find(g=>g.id===D.headlineId)||(sl.results||[])[0];
+ if(top){const i=reg(top,sl,'Results');$('hBoard').dataset.g=i;$('hBoard').className='board'+(flu(top.h)||flu(top.a)?' flg':'');$('hBoard').style.setProperty('--fa',flu(top.h)||'none');$('hBoard').style.setProperty('--fb',flu(top.a)||'none');
+  $('hBoard').innerHTML=[[top.h,top.hs],[top.a,top.as]].map(r=>`<div class="row"><span class="team" style="display:flex;align-items:center;gap:12px">${bd(r[0])}${esc(r[0])}</span><span class="num">${esc(r[1])}</span></div>`).join('')+`<div class="res">${esc(top.note)} · ${esc(top.t)} · Tap for the scorecard</div>`}
+ $('hNext').innerHTML=`${esc(D.next.match)} <span>${esc(D.next.when)}</span>`;
+ {const a=D.sports.find(s=>s.key==='sri-lanka'),b=D.sports.find(s=>s.key==='cricket');
+  if(a&&b){D.watch.cricketAll=[...(D.watch[a.watch]||[]),...(D.watch[b.watch]||[])];
+   const m={key:'cricket',name:'Cricket',kind:'cricket',watch:'cricketAll',img:a.img,live:[...(a.live||[]),...(b.live||[])],results:[...(a.results||[]),...(b.results||[])],upcoming:[...(a.upcoming||[])]};
+   D.sports=[m,...D.sports.filter(s=>s!==a&&s!==b)]}}
+ $('tabs').innerHTML='<a href="#news" data-k="news">'+ico('news')+'News</a><a href="#features" data-k="features">'+ico('features')+'Features</a>'+D.sports.map(s=>`<a href="#${esc(s.key)}" data-k="${esc(s.key)}">${ico(s.key)}${esc(s.name)}</a>`).join('');
+ $('foot').textContent='Updated '+sh(D.updated)+' · Times shown in your time zone · Photos from Unsplash';
+ route();fillAds();
+}
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const TZRE=/\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?: (\d{4}))?,? (\d{1,2}):(\d{2}) ?(AM|PM)(?: \(Colombo\))?/g;
+function toLocal(s){return typeof s!=='string'?s:s.replace(TZRE,(m,dw,d,mo,y,hh,mm,ap)=>{const now=new Date();let yr=+y||now.getFullYear();const mi=MON.indexOf(mo);let H=(+hh%12)+(ap==='PM'?12:0);
+ let t=Date.UTC(yr,mi,+d,H,+mm)-330*60000;if(!y){const diff=t-now;if(diff>200*864e5)t=Date.UTC(yr-1,mi,+d,H,+mm)-330*60000;else if(diff<-200*864e5)t=Date.UTC(yr+1,mi,+d,H,+mm)-330*60000}
+ const x=new Date(t);return x.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+', '+x.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})})}
+const RELRE=/\b(Today|Tomorrow|Yesterday),? (\d{1,2}):(\d{2}) ?(AM|PM)/g;
+function relLocal(s){return s.replace(RELRE,(m,w,hh,mm,ap)=>{const c=new Date(Date.now()+330*60000);const off={Today:0,Tomorrow:1,Yesterday:-1}[w];
+ const H=(+hh%12)+(ap==='PM'?12:0);const x=new Date(Date.UTC(c.getUTCFullYear(),c.getUTCMonth(),c.getUTCDate()+off,H,+mm)-330*60000);
+ const dd=Math.round((new Date(x.getFullYear(),x.getMonth(),x.getDate())-new Date(new Date().toDateString()))/864e5);
+ const lab=dd===0?'Today':dd===1?'Tomorrow':dd===-1?'Yesterday':x.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+ return lab+', '+x.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})})}
+function localize(o){if(Array.isArray(o))return o.map(localize);if(o&&typeof o==='object'){for(const k in o)o[k]=localize(o[k]);return o}return typeof o==='string'?relLocal(toLocal(o)):o}
+function route(){const k=location.hash.slice(1);if(k!=='features'&&!k.startsWith('f-'))setLd(null);if(PAGES[k]){showPage(k);return}if(k==='features'){showFeatures();return}if(k.startsWith('f-')){showFeature(k.slice(2));return}if(k==='news'){showNews();fillAds();return}showSport(D.sports.some(s=>s.key===SK(k))?SK(k):D.sports[0].key)}
+
+document.addEventListener('click',e=>{const s=e.target.closest('[data-n]');if(s){openStory(+s.dataset.n);return}if(e.target.id==='toSport'){close()}const c=e.target.closest('[data-g]');if(c){open(+c.dataset.g);return}
+ if(e.target.id==='ov'||e.target.id==='cls')close()});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches&&e.target.matches('.ni[data-n]')){openStory(+e.target.dataset.n);return}if(e.key==='Escape'&&$('ov').classList.contains('on'))close()});
+window.addEventListener('hashchange',()=>{if(D){if($('ov').classList.contains('on'))close();route();window.scrollTo({top:$('tabs').offsetTop})}});
+const load=()=>Promise.all([fetch('data.json',{cache:'no-store'}).then(r=>r.json()),fetch('news.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({items:[]})),fetch('features.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({items:[]}))]);
+let sig='',pending=null;
+const sigOf=(d,n,fe)=>[d.updated,n.updated,(fe.items||[]).length,(fe.items||[])[0]&&fe.items[0].slug].join('|');
+function apply([d,n,fe]){sig=sigOf(d,n,fe||{items:[]});localize(d);localize(n);localize(fe);N=n;FE=fe||{items:[]};D=d;G=[];pickImgs();render(d);renderNews()}
+function poll(){if(document.hidden)return;load().then(r=>{const s=sigOf(r[0],r[1],r[2]||{items:[]});if(s===sig)return;
+ if($('ov').classList.contains('on')){pending=r;return}const y=window.scrollY;apply(r);window.scrollTo(0,y);flash()}).catch(()=>{})}
+function flash(){const t=$('live');if(!t)return;t.textContent='Updated just now';t.classList.add('new');setTimeout(()=>{t.classList.remove('new');t.textContent='Live · checks every minute'},4000)}
+setInterval(poll,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()});
+load().then(apply).catch(()=>{$('hHead').textContent='Scores could not load. Try reopening the page.'});
+}
+</script>
+</body>
+</html>
