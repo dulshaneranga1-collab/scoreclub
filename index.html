@@ -542,6 +542,7 @@ header.hero.rfade .wrap>*{animation:rfade .45s ease}
 .ahs{margin:0;padding-left:20px}.ahs li{margin:6px 0}.ahh{font-weight:700;color:#fff;margin:14px 0 4px}
 body:has(#ov.on) .appbar{display:none!important}
 @media (max-width:760px){body:has(.appbar:not([hidden])){padding-bottom:78px}}
+#panel.supw #gBtn{height:44px;min-height:0;overflow:hidden;align-items:center}#panel.supw .gph{bottom:auto}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -886,7 +887,7 @@ function mountGoogle(){if(!GOOGLE_CLIENT_ID||!/^https:$/.test(location.protocol)
  loadGsi().then(()=>{const w=$('gWrap'),slot=$('gBtn');if(!w||!slot)return;
   google.accounts.id.initialize({client_id:GOOGLE_CLIENT_ID,callback:onGoogle,ux_mode:'popup',auto_select:false,cancel_on_tap_outside:true});
   google.accounts.id.renderButton(slot,{type:'standard',theme:'filled_black',size:'large',shape:'pill',text:'continue_with',logo_alignment:'center',width:Math.min(400,Math.floor(($('suForm')||slot).clientWidth)||320)});
-  const show=()=>{w.classList.add('ready')};slot.querySelector('iframe')?setTimeout(show,250):new MutationObserver((m,o)=>{if(slot.querySelector('iframe')){o.disconnect();setTimeout(show,250)}}).observe(slot,{childList:true,subtree:true});setTimeout(show,2500)}).catch(()=>{const w=$('gWrap');if(w)w.hidden=true})}
+  let shown=0;const show=()=>{if(shown||!document.body.contains(w))return;shown=1;w.classList.add('ready')};const hook=f=>{f.addEventListener('load',()=>setTimeout(show,900),{once:true})};const f0=slot.querySelector('iframe');f0?hook(f0):new MutationObserver((m,o)=>{const f=slot.querySelector('iframe');if(f){o.disconnect();hook(f)}}).observe(slot,{childList:true,subtree:true});setTimeout(show,3500)}).catch(()=>{const w=$('gWrap');if(w)w.hidden=true})}
 async function onGoogle(resp){const f=$('suForm'),err=$('suErr');if(!f)return;err.textContent='';
  const info=jwtPayload(resp.credential),sports=[...f.querySelectorAll('input[name=sports]:checked')].map(x=>x.value).join(', ');
  $('gWrap').hidden=true;const b=$('suGo');b.disabled=true;b.textContent='Signing you up…';
