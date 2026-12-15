@@ -1,129 +1,145 @@
 {
- "updated": "Tue 15 Dec 2026, 3:00 PM (Colombo)",
+ "updated": "Tue 15 Dec 2026, 9:00 PM (Colombo)",
  "items": [
   {
-   "sport": "premier-league",
-   "title": "Hull beat Tottenham to climb to sixth",
-   "summary": "A 2–0 win on Monday night moved Hull level on points with Leeds, one behind Brentford.",
-   "source": "Match data",
-   "url": "",
-   "time": "Tue 15 Dec",
-   "body": "Hull City won 2–0 against Tottenham on Monday night. The result moves them to sixth on 24 points, level with Leeds and one behind Brentford.",
+   "sport": "champions-league",
+   "title": "PSG face Sundowns for world club title",
+   "summary": "European champions PSG meet Mamelodi Sundowns in the Intercontinental Cup final in Qatar on Wednesday.",
+   "body": "The South African side reached the final by beating Palmeiras 5–4 on penalties after a goalless draw, with goalkeeper Ronwen Williams saving two spot-kicks. PSG went straight into the final as Champions League winners. They are the holders after beating Flamengo on penalties in last year's final.",
    "facts": [
-    "Hull City 2–0 Tottenham",
-    "Hull: 6th, 24 points",
-    "Next: Man City v Hull, Sat 19 Dec, 8:30 PM"
-   ]
+    "Final: Wed 16 Dec, 9:30 PM",
+    "Venue: Ahmad bin Ali Stadium, Al Rayyan",
+    "Sundowns beat Palmeiras 5–4 on penalties"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final",
+   "time": "Sun 13 Dec"
+  },
+  {
+   "sport": "nfl",
+   "title": "Allen leads Bills comeback at Lambeau",
+   "summary": "Josh Allen had a hand in five touchdowns as Buffalo came from 17 points down to beat Green Bay 40–37 on Sunday Night Football.",
+   "body": "The Packers led 30–13 early in the third quarter before Buffalo took over. Allen threw four touchdown passes and then sneaked in from a yard out in the final minute for the winning score. A week earlier he had been stopped on the 1-yard line in a narrow loss to New England.",
+   "facts": [
+    "Bills 40–37 Packers",
+    "Allen: 28/34, 256 yds, 4 TD passes, 1 rush TD",
+    "Bills stay top of the AFC"
+   ],
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/nfl/news/13623626/nfl-josh-allen-throws-four-touchdown-passes-to-guide-buffalo-bills-to-40-37-comeback-victory-over-green-bay-packers",
+   "time": "Mon 14 Dec"
+  },
+  {
+   "sport": "premier-league",
+   "title": "City and Chelsea share six goals",
+   "summary": "A late Levi Colwill own goal earned Manchester City a 3–3 draw with Chelsea after the visitors had come from behind to lead.",
+   "body": "Colwill put Chelsea ahead in the first half before Erling Haaland and Iliman Ndiaye turned the game around after the break. Morgan Rogers and Cole Palmer struck four minutes apart to put Chelsea back in front. Colwill then turned the ball into his own net after a mix-up with his goalkeeper, and the goal stood after a long VAR check.",
+   "facts": [
+    "Man City 3–3 Chelsea",
+    "Haaland 52', Ndiaye 62', Colwill og 84'",
+    "City 2nd on 28 points, six behind Arsenal"
+   ],
+   "source": "theScore",
+   "url": "https://www.thescore.com/epl/news/3682028",
+   "time": "Sat 12 Dec"
+  },
+  {
+   "sport": "la-liga",
+   "title": "Real Madrid hit Osasuna for five",
+   "summary": "Five different players scored as Real Madrid beat Osasuna 5–0 at the Bernabéu to cut Barcelona's lead at the top to eight points.",
+   "body": "Kylian Mbappé opened the scoring from the penalty spot midway through the first half. Bernardo Silva, Arda Güler, Vinícius Júnior and Carlos Espí all added goals after the break as Madrid took control. Osasuna arrived unbeaten in four league games but did not manage a shot on target.",
+   "facts": [
+    "Real Madrid 5–0 Osasuna",
+    "Barcelona 48 pts, Real Madrid 40 pts",
+    "Madrid unbeaten in 19 home league games v Osasuna"
+   ],
+   "source": "Flashscore",
+   "url": "https://www.flashscore.com/news/soccer-laliga-real-madrid-osasuna-report-2026-12-13/hQabsjc5/",
+   "time": "Mon 14 Dec"
+  },
+  {
+   "sport": "bundesliga",
+   "title": "Hoffenheim hand Bayern first league loss",
+   "summary": "Adam Hložek scored twice as Hoffenheim beat Bayern Munich 3–1, leaving the champions four points behind leaders Dortmund.",
+   "body": "Hložek converted a penalty early on before Nathaniel Brown levelled for Bayern. Hoffenheim missed a second penalty before the break, but Hložek restored their lead midway through the second half and Fisnik Asllani added a third late on. It was Bayern's first Bundesliga defeat of the season and their second loss in a row in all competitions.",
+   "facts": [
+    "Hoffenheim 3–1 Bayern Munich",
+    "Hložek 19' pen, 65'; Asllani 85'",
+    "Dortmund 30 pts, Bayern 26 pts"
+   ],
+   "source": "Bundesliga.com",
+   "url": "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-bayern-munich-match-report-highlights-matchday-13-40410",
+   "time": "Sun 13 Dec"
   },
   {
    "sport": "nba",
    "title": "Celtics win the NBA Cup",
-   "summary": "Boston claimed the in-season NBA Cup title on Friday.",
-   "source": "NBA.com",
-   "url": "https://nba.com/game/sas-vs-bos-0062600001",
-   "time": "Fri 11 Dec",
-   "body": "Boston are the NBA Cup champions after winning the final on Friday.",
+   "summary": "Boston beat San Antonio 94–84 at Hinkle Fieldhouse in Indianapolis to win the in-season tournament for the first time.",
+   "body": "Paul George led the Celtics with 22 points and Jayson Tatum added 14 points and 18 rebounds. Tatum was named Cup MVP after a strong run through the tournament. The Spurs, led by Victor Wembanyama, lost a Cup final for the second year in a row.",
    "facts": [
-    "Celtics: NBA Cup winners",
-    "Next: Celtics host the Wizards, Thu 17 Dec, 5:30 AM"
-   ]
+    "Celtics 94–84 Spurs",
+    "Cup MVP: Jayson Tatum",
+    "Boston's first Cup title"
+   ],
+   "source": "AP via NY1",
+   "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/12/boston-celtics-win-the-nba-cup-beating-the-san-antonio-spurs-94-84",
+   "time": "Sat 12 Dec"
   },
   {
-   "sport": "f1",
-   "title": "McLaren lose third in the constructors' table after Norris penalty",
-   "summary": "Lando Norris's five-second post-race penalty in Abu Dhabi dropped him to fifth, and the lost points let Red Bull move one point clear of McLaren for third.",
-   "source": "Evo India",
-   "url": "https://www.evoindia.com/article/2026-f1-abu-dhabi-gp-max-verstappen-sweeps-76th-victory-as-mclaren-loses-championship-spot-post-race",
-   "time": "Last week",
-   "body": "Lando Norris finished fourth in Abu Dhabi but a five-second penalty for passing George Russell off the track dropped him to fifth. Those lost points left McLaren on 484, one behind Red Bull's 485, so Red Bull took third in the constructors' championship.",
+   "sport": "premier-league",
+   "title": "Palace sink Man United in basement clash",
+   "summary": "Jean-Philippe Mateta scored twice as Crystal Palace beat Manchester United 2–1, leaving the two clubs level on 11 points at the bottom of the table.",
+   "body": "Mateta struck before half-time and again early in the second half to end Palace's eight-game winless run in the league. Bryan Mbeumo pulled one back with nine minutes left, but United could not find an equaliser. Mauricio Pochettino has now lost four of his first five Premier League games in charge.",
    "facts": [
-    "Red Bull 485, McLaren 484",
-    "Norris: 5th after penalty",
-    "Max Verstappen won the race"
-   ]
+    "Crystal Palace 2–1 Man United",
+    "Mateta 35', 59'; Mbeumo 81'",
+    "Both sides on 11 points, 19th and 20th"
+   ],
+   "source": "Flashscore",
+   "url": "https://www.flashscore.co.uk/news/football-premier-league-crystal-palace-survive-late-fightback-to-beat-man-utd-and-move-level-on-points/MPi1IPOj/",
+   "time": "Mon 14 Dec"
   },
   {
-   "sport": "bundesliga",
-   "title": "Bayern drop to fourth after a 3–1 loss at Hoffenheim",
-   "summary": "Adam Hlozek scored twice. It was Bayern's second defeat in a row after losing to Slavia Prague in the Champions League, and they are now four points behind leaders Dortmund.",
-   "source": "Taipei Times",
-   "url": "https://www.taipeitimes.com/News/sport/archives/2026/12/15/2003869486",
-   "time": "Today",
-   "body": "Bayern Munich's title defence took another hit as Hoffenheim beat them 3–1, with Adam Hlozek scoring twice. It follows their surprise home defeat to Slavia Prague in the Champions League. Dortmund lead the table, four points clear of Bayern.",
+   "sport": "serie-a",
+   "title": "Monza stun Juventus in Turin",
+   "summary": "A late Federico Gatti own goal gave Monza a 2–1 comeback win, leaving Juventus seventh and nine points off the top four.",
+   "body": "Nick Woltemade put Juventus ahead before half-time after a Weston McKennie interception. Idrissa Touré levelled in the 77th minute and Gatti turned a cross into his own net three minutes from time. Fans booed Luciano Spalletti's side off in their last home game of 2026.",
    "facts": [
-    "Hoffenheim 3–1 Bayern Munich",
-    "Bayern: 4th, 26 points",
-    "Dortmund top on 30 points"
-   ]
+    "Juventus 1–2 Monza",
+    "Juventus: 7th, 24 points",
+    "Lazio lead on 39 points"
+   ],
+   "source": "OneFootball",
+   "url": "https://onefootball.com/en/news/juventus-lose-1-2-to-monza-seventh-in-serie-a-on-24-points-43962621",
+   "time": "Tue 15 Dec"
   },
   {
-   "sport": "sri-lanka",
-   "title": "Sri Lanka chase down 341 to go 1–0 up against India",
-   "summary": "Kusal Mendis (123) and Paven Rathnayake (119) shared a 243-run stand as Sri Lanka won the first ODI with seven overs to spare. The second ODI is on Wednesday.",
-   "source": "Match data",
-   "url": "",
-   "time": "Sun 13 Dec",
-   "body": "India posted 340 after centuries from Virat Kohli (136) and Rohit Sharma (116), and Asitha Fernando took four wickets. Sri Lanka lost both openers early, then Kusal Mendis and Paven Rathnayake added 243 for the third wicket to swing the game. Dasun Shanaka and Janith Liyanage finished it off with 47 balls left. The teams meet again on Wednesday in the second of three ODIs.",
+   "sport": "ufc",
+   "title": "Lopes knocks out Oliveira in 58 seconds",
+   "summary": "Diego Lopes took the BMF title from Charles Oliveira with a first-round knockout in the UFC 335 main event in Las Vegas.",
+   "body": "Lopes, moving up from featherweight, dropped Oliveira with a left hook less than a minute into the fight. It was his first win at lightweight and puts him in the conversation for bigger fights at 155 pounds. On the same card, Alex Pereira knocked out Sergei Pavlovich in the second round.",
    "facts": [
-    "India 340 all out (49.5 overs)",
-    "Sri Lanka 345/4 (42.1 overs)",
-    "Mendis 123 (95), Rathnayake 119 (87)",
-    "Asitha Fernando 4/72"
-   ]
-  },
-  {
-   "sport": "nfl",
-   "title": "Lions safety Chuck Clark banned for one game",
-   "summary": "Detroit's Chuck Clark was suspended without pay after being ejected during the win over the Titans.",
-   "source": "Observer-Reporter",
-   "url": "https://www.observer-reporter.com/uncategorized/2026/dec/14/sports-briefs-12-15",
-   "time": "Today",
-   "body": "Detroit's Chuck Clark will miss one game without pay after being sent off during the Lions' 31–24 win over the Titans.",
-   "facts": [
-    "Lions 31–24 Titans",
-    "Next: Lions at Vikings, Mon 21 Dec, 6:50 AM"
-   ]
-  },
-  {
-   "sport": "nhl",
-   "title": "Sabres come back to beat the Senators in overtime",
-   "summary": "Konsta Helenius scored late in overtime to give Buffalo a 4–3 win in Ottawa.",
-   "source": "Observer-Reporter",
-   "url": "https://www.observer-reporter.com/uncategorized/2026/dec/14/sports-briefs-12-15",
-   "time": "Today",
-   "body": "Buffalo fought back to win 4–3 in Ottawa, with Konsta Helenius scoring the winner late in overtime.",
-   "facts": [
-    "Senators 3–4 Sabres (OT)",
-    "Next: Sabres host the Flames, Wed 16 Dec, 5:30 AM"
-   ]
+    "Lopes def. Oliveira, KO round 1 (0:58)",
+    "Pereira def. Pavlovich, KO round 2",
+    "UFC's final event of 2026"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira",
+   "time": "Sun 13 Dec"
   },
   {
    "sport": "sri-lanka",
-   "title": "Sri Lanka women bowled out for 192 by Australia",
-   "summary": "Australia need 193 to win the first women's ODI. Sri Lanka were all out in their innings this morning.",
+   "title": "Sri Lanka chase 341 to beat India",
+   "summary": "Centuries from Kusal Mendis and Paven Rathnayake gave Sri Lanka a six-wicket win in the first ODI, after hundreds from Virat Kohli and Rohit Sharma.",
+   "body": "India made 340 with Kohli scoring 136 and Rohit 116, while Asitha Fernando took four wickets. Mendis and Rathnayake then took control of the chase with a big third-wicket stand. Sri Lanka got home with more than seven overs to spare, and the second ODI is on Wednesday.",
+   "facts": [
+    "India 340 all out, Sri Lanka 345/4",
+    "Mendis 123, Rathnayake 119",
+    "2nd ODI: Wed 16 Dec, 2:00 PM"
+   ],
    "source": "Match data",
    "url": "",
-   "time": "Today",
-   "body": "Sri Lanka batted first in the opening match of the women's ODI series and were all out for 192. Australia start their chase after the innings break. Two more ODIs follow on Friday and Sunday.",
-   "facts": [
-    "Sri Lanka 192 all out",
-    "Australia need 193 to win",
-    "2nd ODI: Fri 18 Dec, 10:00 AM"
-   ]
-  },
-  {
-   "sport": "nfl",
-   "title": "Josh Allen's late run sinks the Packers",
-   "summary": "Allen scored from a yard out with 24 seconds left as Buffalo won 40–37 after trailing 23–7 in the second quarter.",
-   "source": "Match data",
-   "url": "",
-   "time": "Mon 14 Dec",
-   "body": "Green Bay raced into a 23–7 lead in the second quarter, but Buffalo kept coming back. Josh Allen threw four touchdowns, and his one-yard run with 24 seconds left won the game 40–37.",
-   "facts": [
-    "Bills 40–37 Packers",
-    "Allen: 28/34, 256 yards, 4 TD",
-    "James Cook: 96 rushing yards"
-   ]
+   "time": "Sun 13 Dec"
   }
  ]
 }
