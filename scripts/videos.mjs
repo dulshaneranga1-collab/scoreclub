@@ -39,6 +39,8 @@ async function channelId(sport) {
   }
   return null;
 }
+// Skip clips whose titles are clearly not in English.
+const NONEN = /\b(sintesi|todos|goles|resumen|jornada|journ[ée]e|meilleur|zapping|festival de|r[ée]sum[ée]|tutti i gol|partita|gli|della|dello|mejores|jugadas|giornata|buts|semaine|temporada|partido|spieltag|tore|alle tore|zusammenfassung)\b|[àâçéèêëîïôûù]{1}\w*\s\w*[àâçéèêëîïôûù]/i;
 const HL = /highlight|extended|recap|all goals|race highlights|full fight|knockout|best of|\bv\b|\bvs\.?\b/i;
 const items = [];
 for (const sport of Object.keys(CH)) {
@@ -52,7 +54,7 @@ for (const sport of Object.keys(CH)) {
       title: dec((e.match(/<title>([^<]*)<\/title>/) || [])[1] || ''),
       published: (e.match(/<published>([^<]+)<\/published>/) || [])[1],
       shorts: /\/shorts\//.test(e),
-    })).filter(v => v.id && v.title && !v.shorts && !/#shorts?\b/i.test(v.title));
+    })).filter(v => v.id && v.title && !v.shorts && !/#shorts?\b/i.test(v.title) && !NONEN.test(v.title));
     const fresh = entries.filter(v => now - new Date(v.published) < 21 * 864e5);
     const ranked = [...fresh.filter(v => HL.test(v.title)), ...fresh.filter(v => !HL.test(v.title))].slice(0, 8);
     ranked.forEach(v => items.push({ sport, ...v, channel: chName }));
