@@ -519,6 +519,8 @@ header.hero.rfade .wrap>*{animation:rfade .45s ease}
 .vtop{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#0d1528}
 .vframe{position:relative;aspect-ratio:16/9;background:#000}.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vt2{font-size:22px;margin:4px 0 6px}.vmeta2{color:var(--mute);font-size:14px;margin:0}.vmeta2 a{color:var(--cyan)}
+
+.vnote{font-size:12.5px;color:var(--mute);margin:6px 0 0}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -753,7 +755,7 @@ function openVideo(id){const v=V.find(x=>x.id===id);if(!v)return;lastFocus=docum
  const more=V.filter(x=>x.sport===v.sport&&x.id!==id).slice(0,6);
  $('panel').innerHTML=`<div class="vtop"><span class="sb2">${esc(vSport(v)||'Video')}</span><button class="x" id="cls" aria-label="Close video">×</button></div>
  <div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
- <div class="pb"><h2 id="pTitle" class="vt2">${esc(v.title)}</h2><p class="vmeta2">${esc(v.channel)} · ${esc(ago(v.published))} · <a href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener">Watch on YouTube ›</a></p>${more.length?`<h4>More ${esc(vSport(v))} videos</h4><div class="vrow sm">${more.map(vCard).join('')}</div>`:''}</div>`;
+ <div class="pb"><h2 id="pTitle" class="vt2">${esc(v.title)}</h2><p class="vmeta2">${esc(v.channel)} · ${esc(ago(v.published))} · <a href="https://www.youtube.com/watch?v=${esc(id)}" target="_blank" rel="noopener">Watch on YouTube ›</a></p><p class="vnote">Some leagues limit their clips to certain countries. If this one won't play, it may still open on YouTube.</p>${more.length?`<h4>More ${esc(vSport(v))} videos</h4><div class="vrow sm">${more.map(vCard).join('')}</div>`:''}</div>`;
  $('ov').classList.add('on');document.body.style.overflow='hidden';$('panel').scrollTop=0;$('cls').focus({preventScroll:true})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b){e.preventDefault();openVideo(b.dataset.v)}});
 function showVideos(){document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.k==='videos'?'page':'false'));
