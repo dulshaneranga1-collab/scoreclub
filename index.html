@@ -332,6 +332,17 @@ footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;pad
 .lvc .ln2{display:flex;justify-content:space-between;gap:8px;font-weight:600;margin-top:4px}.lvc .ln2 span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lvc .ln2 b{font-family:"Barlow Condensed";font-size:18px;color:var(--acc);white-space:nowrap}
 .lvc .st{display:block;font-size:12px;color:var(--live);font-weight:700;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.bd.crest{background:transparent;border-radius:0;object-fit:contain;padding:1px}
+.card .ln .num{font-size:21px;text-align:right;line-height:1.1;white-space:nowrap}
+.card .ln .num small{display:block;margin:1px 0 2px;text-align:right;font:600 12px Inter,sans-serif;font-style:normal;color:var(--mute);letter-spacing:0}
+.card .ln .tmn{min-width:0}
+@media(max-width:560px){.fx .bd.crest,.fxr .bd.crest{display:inline-block;width:22px;height:22px}}
+
+.card .ln{align-items:flex-start}.card .ln .tmn{padding-top:2px}
+.cols .rg{grid-template-columns:minmax(0,1fr)}
+.nm{overflow-wrap:normal;word-break:normal}
+@media(max-width:560px){.nm{overflow-wrap:break-word}}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -390,7 +401,7 @@ const order=(sp,g)=>sp.kind==='us'?[['a',g.a,g.as],['h',g.h,g.hs]]:[['h',g.h,g.h
 function win(g){if(g.w)return g.w;if(typeof g.hs==='number'&&g.hs!==g.as)return g.hs>g.as?'h':'a';return''}
 
 function crCard(g,i,live){const w=win(g);return `<button class="card${live?' live':''}${wm(g.h,g.a)}" data-g="${i}"><div class="tour">${esc(g.comp)} · ${esc(g.t)}<span class="more">Details ›</span></div>
- ${[['h',g.h,g.hs],['a',g.a,g.as]].map(([k,n,s])=>`<div class="ln${w&&w!==k?' l':''}"><span class="tmn">${bd(n)}${esc(n)}</span><span class="num">${esc(s)}</span></div>`).join('')}
+ ${[['h',g.h,g.hs],['a',g.a,g.as]].map(([k,n,s])=>`<div class="ln${w&&w!==k?' l':''}"><span class="tmn">${bd(n)}${esc(n)}</span><span class="num">${esc(s).replace(/\(([\d.]+)\)/g,'<small>$1 ov</small>').replace(/ &amp; /g,'<br>&amp; ')}</span></div>`).join('')}
  ${g.note?`<div class="rs">${esc(g.note)}</div>`:''}</button>`}
 function fightCard(g,i){const w=win(g);return `<button class="card" data-g="${i}"><div class="tour">${esc(g.comp)} · ${esc(g.t)}<span class="more">Details ›</span></div>
  <div class="ln${w==='a'?' l':''}"><span>${esc(g.h)}</span></div><div class="ln${w==='h'?' l':''}"><span>${esc(g.a)}</span></div><div class="rs">${esc(g.note)}</div></button>`}
@@ -413,7 +424,9 @@ const ico=(k,c)=>IC[SI[k]]?`<svg class="${c||'ti'}" viewBox="0 0 24 24" width="1
 const fimg=(f,c)=>`<img class="${c||'fl'}" src="${f}.svg" alt="" aria-hidden="true">`;
 const flu=n=>FLAG[n]?`url('${FLAG[n]}.svg')`:'';
 function wm(a,b){const fa=flu(a),fb=flu(b);return fa||fb?` flg" style="--fa:${fa||'none'};--fb:${fb||'none'}`:''}
-function bd(n){if(FLAG[n])return '';let x=0;for(const c of String(n))x=(x*31+c.charCodeAt(0))%360;const ini=String(n).split(/\s+/).filter(Boolean).map(w=>w[0]).join('').slice(0,2).toUpperCase();return `<i class="bd" style="background:hsl(${x} 55% 32%)" aria-hidden="true">${esc(ini)}</i>`}
+let CR={},CRK=[];function setCrests(c){CR={};Object.entries(c||{}).forEach(([k,v])=>{if(/^https:\/\//.test(v))CR[nmz(k)]=v});CRK=Object.keys(CR)}
+function crestOf(n){const k=nmz(n);if(!k)return'';if(CR[k])return CR[k];const m=CRK.find(x=>x.length>3&&(x.includes(k)||k.includes(x)));return m?CR[m]:''}
+function bd(n){if(FLAG[n])return '';const cu=crestOf(n);if(cu)return `<img class="bd crest" src="${esc(cu)}" alt="" aria-hidden="true" width="30" height="30" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`;let x=0;for(const c of String(n))x=(x*31+c.charCodeAt(0))%360;const ini=String(n).split(/\s+/).filter(Boolean).map(w=>w[0]).join('').slice(0,2).toUpperCase();return `<i class="bd" style="background:hsl(${x} 55% 32%)" aria-hidden="true">${esc(ini)}</i>`}
 function feat(sp,g,i){const[x,y]=order(sp,g),w=win(g);return `<button class="feat" data-g="${i}" style="background-image:linear-gradient(90deg,rgba(11,17,32,.92),rgba(11,17,32,.55)),url('${esc(imgOf(sp.key))}')"><span class="ft">${g.id&&D.details[g.id]?'Match of the round · full stats inside':'Featured result'} · ${esc(g.t)}</span><span class="fr"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="fs">${esc(x[2])}<em>–</em>${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></span><span class="fgo">Open match centre ›</span></button>`}
 function fixtures(sp,arr){if(!arr||!arr.length)return'';const days=[];arr.forEach(g=>{const d=String(g.t).split(',')[0];let b=days.find(x=>x.d===d);if(!b){b={d,g:[]};days.push(b)}b.g.push(g)});
  return `<section class="band"><h3>Coming up</h3>${days.map(b=>`<div class="day"><span class="dp">${esc(b.d)}</span><div class="dl">${b.g.map(g=>{const i=reg(g,sp,'Coming up'),[x,y]=order(sp,g);return `<button class="fxr" data-g="${i}"><span class="tt">${esc((String(g.t).split(', ')[1])||'')}</span><span class="tm">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm">${bd(y[1])}<span class="nm">${esc(y[1])}</span></span>${g.tag?`<span class="tg">${esc(g.tag)}</span>`:''}</button>`}).join('')}</div></div>`).join('')}</section>`}
@@ -529,7 +542,7 @@ const sigOf=(d,n,fe,L)=>[d.updated,n.updated,(fe.items||[]).length,(fe.items||[]
 const nmz=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\b(fc|afc|cf|sc|ac|club)\b/g,'').replace(/[^a-z]/g,'');
 const same=(x,y)=>{x=nmz(x);y=nmz(y);return !!x&&!!y&&(x===y||x.includes(y)||y.includes(x)||x.slice(0,5)===y.slice(0,5))};
 const pairIn=(g,arr)=>(arr||[]).some(r=>same(r.h,g.h)&&same(r.a,g.a));
-function applyLive(d,L){if(!L||!L.updated||!(Date.now()-Date.parse(L.updated)<90*60000))return;
+function applyLive(d,L){if(L&&L.crests)setCrests(L.crests);if(!L||!L.updated||!(Date.now()-Date.parse(L.updated)<90*60000))return;
  if(L.fcomps&&L.football){d.sports.forEach(s=>{if(!L.fcomps.includes(s.key))return;const mine=L.football.filter(g=>g.key===s.key);
   s.live=mine.filter(g=>g.st==='live').map(g=>({...g,isLive:1}));
   mine.filter(g=>g.st==='done'&&!pairIn(g,s.results)).forEach(g=>{(s.results=s.results||[]).unshift({h:g.h,a:g.a,hs:g.hs,as:g.as,t:'Full time · today'})});

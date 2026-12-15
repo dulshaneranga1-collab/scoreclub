@@ -30,6 +30,17 @@ if (FD) {
       return [{ key, st: live ? 'live' : 'done', h: m.homeTeam?.shortName || m.homeTeam?.name, a: m.awayTeam?.shortName || m.awayTeam?.name,
         hs: ft.home ?? 0, as: ft.away ?? 0, t: m.status === 'PAUSED' ? 'Half-time' : live ? 'LIVE' : 'Full time', utc: m.utcDate }];
     });
+    const crests = { ...(prev.crests || {}) };
+    const addCrest = (t, url) => { if (!url) return; for (const n of [t?.shortName, t?.name]) if (n) crests[n] = url; };
+    (j.matches || []).forEach(m => { addCrest(m.homeTeam, m.homeTeam?.crest); addCrest(m.awayTeam, m.awayTeam?.crest); });
+    if (!prev.crestsAt || now - new Date(prev.crestsAt) > 24 * 3600e3) {
+      for (const code of Object.keys(COMPS)) {
+        try { const t = await getJSON(`https://api.football-data.org/v4/competitions/${code}/teams`, { 'X-Auth-Token': FD });
+          (t.teams || []).forEach(x => addCrest(x, x.crest)); } catch (e) { console.log('Crests skipped for', code, e.message); }
+      }
+      out.crestsAt = now.toISOString();
+    }
+    out.crests = crests;
     out.fcomps = Object.values(COMPS);
     out.footballAt = now.toISOString();
   } catch (e) { console.log('Football skipped:', e.message); }
@@ -53,6 +64,9 @@ if (CD && (!prev.cricketAt || now - new Date(prev.cricketAt) >= 14.5 * 60e3)) {
       if (!/test/i.test(m.matchType || '')) for (const [x, y] of [[h, a], [a, h]]) if (out[x].length > 1 && !out[y].length) out[y].push(out[x].pop());
       return { hs: out[h].map(fmt).join(' & '), as: out[a].map(fmt).join(' & ') };
     };
+    const crests = { ...(out.crests || prev.crests || {}) };
+    (j.data || []).forEach(m => (m.teamInfo || []).forEach(t => { if (t.img && !/icon512/.test(t.img) && t.name) crests[t.name] = t.img; }));
+    out.crests = crests;
     out.cricket = (j.data || []).flatMap(m => {
       const live = m.matchStarted && !m.matchEnded;
       const done = m.matchEnded && m.dateTimeGMT && recent(m.dateTimeGMT + 'Z', 30);
@@ -66,7 +80,7 @@ if (CD && (!prev.cricketAt || now - new Date(prev.cricketAt) >= 14.5 * 60e3)) {
 }
 
 // Only rewrite the file when scores changed, or every 30 minutes as a heartbeat.
-const body = o => JSON.stringify({ football: o.football || [], cricket: o.cricket || [] });
+const body = o => JSON.stringify({ football: o.football || [], cricket: o.cricket || [], crests: o.crests || {} });
 const changed = body(out) !== body(prev);
 const stale = !prev.updated || now - new Date(prev.updated) > 30 * 60e3;
 if (changed || stale) {
