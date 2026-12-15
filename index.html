@@ -265,7 +265,7 @@ footer.site .links a:hover{color:var(--acc)}
 footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;padding-bottom:22px;color:#8e9bb8;font-size:13px;display:block}
 </style>
 <main class="wrap" id="main"></main>
-<footer class="site"><div class="wrap"><div><img src="logo-white.png" alt="ScoreClub" width="293" height="55" style="height:55px;width:auto;display:block"><p class="tag">Scores, fixtures, tables and stories from sport around the world.</p></div><div class="links"><a href="#features">Features</a><a href="#news">News</a><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a></div></div><div class="wrap base" id="foot"></div></footer>
+<footer class="site"><div class="wrap"><div><img src="logo-white.png" alt="ScoreClub" width="293" height="55" style="height:55px;width:auto;display:block"><p class="tag">Scores, fixtures, tables and stories from sport around the world.</p></div><div class="links"><a href="#features">Features</a><a href="#news">News</a><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a></div></div></footer>
 
 <style>
 #ov{position:fixed;inset:0;z-index:20;background:rgba(5,8,16,.72);display:none;align-items:flex-end;justify-content:center;padding:0}
@@ -473,7 +473,6 @@ function render(data){
    const m={key:'cricket',name:'Cricket',kind:'cricket',watch:'cricketAll',img:a.img,live:[...(a.live||[]),...(b.live||[])],results:[...(a.results||[]),...(b.results||[])],upcoming:[...(a.upcoming||[])]};
    D.sports=[m,...D.sports.filter(s=>s!==a&&s!==b)]}}
  $('tabs').innerHTML='<a href="#news" data-k="news">'+ico('news')+'News</a><a href="#features" data-k="features">'+ico('features')+'Features</a>'+D.sports.map(s=>`<a href="#${esc(s.key)}" data-k="${esc(s.key)}">${ico(s.key)}${esc(s.name)}</a>`).join('');
- $('foot').textContent='Updated '+sh(D.updated)+' · Times shown in your time zone · Photos from Unsplash';
  route();fillAds();
 }
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
