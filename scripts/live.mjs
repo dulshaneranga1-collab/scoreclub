@@ -40,15 +40,26 @@ if (CD && (!prev.cricketAt || now - new Date(prev.cricketAt) >= 14.5 * 60e3)) {
   try {
     const j = await getJSON(`https://api.cricapi.com/v1/currentMatches?apikey=${encodeURIComponent(CD)}&offset=0`);
     if (j.status !== 'success') throw new Error(j.reason || j.status);
-    const inn = (m, team) => (m.score || []).filter(s => String(s.inning || '').toLowerCase().startsWith(String(team).toLowerCase()))
-      .map(s => `${s.r}/${s.w}${s.o != null ? ` (${s.o})` : ''}`).join(' & ');
+    const fmt = s => `${s.r}/${s.w}${s.o != null ? ` (${s.o})` : ''}`;
+    // Give each innings to the team named in it; in one-innings games (T20/ODI) each side bats once.
+    const split = m => {
+      const [h, a] = m.teams || [], out = { [h]: [], [a]: [] };
+      const lc = x => String(x || '').toLowerCase();
+      (m.score || []).forEach((s, i) => {
+        const t = lc(s.inning), hit = [h, a].filter(n => t.startsWith(lc(n)));
+        const who = hit.length === 1 ? hit[0] : hit.length > 1 ? hit.sort((x, y) => y.length - x.length)[0] : (i % 2 ? a : h);
+        out[who].push(s);
+      });
+      if (!/test/i.test(m.matchType || '')) for (const [x, y] of [[h, a], [a, h]]) if (out[x].length > 1 && !out[y].length) out[y].push(out[x].pop());
+      return { hs: out[h].map(fmt).join(' & '), as: out[a].map(fmt).join(' & ') };
+    };
     out.cricket = (j.data || []).flatMap(m => {
       const live = m.matchStarted && !m.matchEnded;
       const done = m.matchEnded && m.dateTimeGMT && recent(m.dateTimeGMT + 'Z', 30);
       if (!live && !done) return [];
       const [h, a] = m.teams || [];
       const parts = String(m.name || '').split(',').map(s => s.trim());
-      return [{ st: live ? 'live' : 'done', comp: parts.slice(1, 3).join(' · ') || String(m.matchType || '').toUpperCase(), h, a, hs: inn(m, h), as: inn(m, a), note: m.status, t: live ? 'LIVE' : 'Result' }];
+      return [{ st: live ? 'live' : 'done', comp: parts.slice(1, 3).join(' · ') || String(m.matchType || '').toUpperCase(), h, a, ...split(m), note: m.status, t: live ? 'LIVE' : 'Result' }];
     });
     out.cricketAt = now.toISOString();
   } catch (e) { console.log('Cricket skipped:', e.message); }
