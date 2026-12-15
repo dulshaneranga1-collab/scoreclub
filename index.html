@@ -323,6 +323,15 @@ footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;pad
  .fxr .tt{font-size:12px;line-height:1.2}.fxr .bd{display:none}.fxr .tm{font-size:14px}
  .stories .hd{display:block}.stories .hd>*:not(h2){display:block;margin-top:4px}
 }
+
+.rc.live{border-top-color:var(--live)}.rc.live .when{color:var(--live);font-weight:700;letter-spacing:.3px}
+.lvstrip{margin-top:22px}.lvrow{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.lvc{flex:0 0 min(240px,78%);scroll-snap-align:start;display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-top:3px solid var(--live);border-radius:12px;padding:10px 12px}
+.lvc:hover,.lvc:focus-visible{border-color:var(--acc);outline:none}
+.lvc .lt{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lvc .ln2{display:flex;justify-content:space-between;gap:8px;font-weight:600;margin-top:4px}.lvc .ln2 span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lvc .ln2 b{font-family:"Barlow Condensed";font-size:18px;color:var(--acc);white-space:nowrap}
+.lvc .st{display:block;font-size:12px;color:var(--live);font-weight:700;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -364,12 +373,15 @@ const ALT={'sri-lanka':'p-cball.jpg','cricket':'p-cricket.jpg','nfl':'p-nflball.
 function pickImgs(){const seen={};(N.items||[]).forEach(n=>{n._img=seen[n.sport]&&ALT[n.sport]?ALT[n.sport]:imgOf(n.sport);seen[n.sport]=1})}
 function story(n,cls){const inner=cls==='story'?`<img src="${esc(n._img||imgOf(n.sport))}" alt="" aria-hidden="true" loading="lazy" decoding="async"><div><b>${esc(n.title)}</b><small>${esc(sportOf(n.sport).name||'')} · ${esc(n.time)} · ${esc(n.source)}</small></div>`:`<b>${esc(n.title)}</b><p>${esc(n.summary)}</p><small>${esc(n.time)} · ${esc(n.source)}${n.url?' · Read more ›':''}</small>`;
  return `<button class="${cls}" data-n="${(N.items||[]).indexOf(n)}">${inner}</button>`}
+function liveStrip(){const L=[];D.sports.forEach(s=>(s.live||[]).forEach(g=>L.push([s,g])));if(!L.length)return'';
+ const sc=v=>v===''||v==null?'':esc(v);
+ return `<section class="lvstrip" aria-label="Live now"><h3><span class="dot"></span>Live now</h3><div class="lvrow">${L.slice(0,20).map(([s,g])=>`<a class="lvc" href="#${esc(SK(s.key))}"><span class="lt">${esc(s.name)}${g.comp?' · '+esc(g.comp):''}</span><span class="ln2"><span>${esc(g.h)}</span><b>${sc(g.hs)}</b></span><span class="ln2"><span>${esc(g.a)}</span><b>${sc(g.as)}</b></span><span class="st">${esc(g.note||g.t||'Live')}</span></a>`).join('')}</div></section>`}
 function showNews(){
  document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.k==='news'?'page':'false'));
  const it=N.items||[],nm=k=>sportOf(k).name||'';
  const btns=n=>`<div class="nb"><button class="rd" data-n="${it.indexOf(n)}">Read story ›</button><a class="vid" href="${esc(yt(n))}" target="_blank" rel="noopener"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Watch highlights</a></div>`;
  const card=(n,lead)=>`<article class="nc${lead?' lead':''}"><div class="ni" data-n="${it.indexOf(n)}" role="button" tabindex="0" aria-label="Open story"><img src="${esc(n._img||imgOf(n.sport))}" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>${esc(nm(n.sport))}</span></div><div class="nt"><small>${esc(n.time)} · ${esc(n.source)}</small><h3><button class="lnk" data-n="${it.indexOf(n)}">${esc(n.title)}</button></h3><p>${esc(n.summary)}</p>${btns(n)}</div></article>`;
- const fe=(FE.items||[]).slice(0,3);$('main').innerHTML=(fe.length?`<h3 class="sec">Features</h3><div class="fg">${fe.map(f=>fcard(f)).join('')}</div>`:'')+`<div class="head"><img src="p-news.jpg" alt="" aria-hidden="true"><h2>Sports news</h2><span style="color:#fff;font-size:14px">${esc(N.updated?'Updated '+sh(N.updated):'')}</span></div>${it.length?card(it[0],1)+`<div class="ng">${it.slice(1).map((n,j)=>card(n)+(j===3?`<div class="adf">${ad('feed')}</div>`:'')).join('')}</div>`:'<p class="empty">No stories yet.</p>'}`;
+ const fe=(FE.items||[]).slice(0,3);$('main').innerHTML=liveStrip()+(fe.length?`<h3 class="sec">Features</h3><div class="fg">${fe.map(f=>fcard(f)).join('')}</div>`:'')+`<div class="head"><img src="p-news.jpg" alt="" aria-hidden="true"><h2>Sports news</h2><span style="color:#fff;font-size:14px">${esc(N.updated?'Updated '+sh(N.updated):'')}</span></div>${it.length?card(it[0],1)+`<div class="ng">${it.slice(1).map((n,j)=>card(n)+(j===3?`<div class="adf">${ad('feed')}</div>`:'')).join('')}</div>`:'<p class="empty">No stories yet.</p>'}`;
 }
 function renderNews(){$('adTop').innerHTML=ad('top');$('srow').innerHTML=(N.items||[]).map(n=>story(n,'story')).join('');$('nUp').innerHTML=(N.updated?esc('Updated '+sh(N.updated))+' · ':'')+'<a href="#news">All news ›</a>'}
 
@@ -405,7 +417,7 @@ function bd(n){if(FLAG[n])return '';let x=0;for(const c of String(n))x=(x*31+c.c
 function feat(sp,g,i){const[x,y]=order(sp,g),w=win(g);return `<button class="feat" data-g="${i}" style="background-image:linear-gradient(90deg,rgba(11,17,32,.92),rgba(11,17,32,.55)),url('${esc(imgOf(sp.key))}')"><span class="ft">${g.id&&D.details[g.id]?'Match of the round · full stats inside':'Featured result'} · ${esc(g.t)}</span><span class="fr"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="fs">${esc(x[2])}<em>–</em>${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></span><span class="fgo">Open match centre ›</span></button>`}
 function fixtures(sp,arr){if(!arr||!arr.length)return'';const days=[];arr.forEach(g=>{const d=String(g.t).split(',')[0];let b=days.find(x=>x.d===d);if(!b){b={d,g:[]};days.push(b)}b.g.push(g)});
  return `<section class="band"><h3>Coming up</h3>${days.map(b=>`<div class="day"><span class="dp">${esc(b.d)}</span><div class="dl">${b.g.map(g=>{const i=reg(g,sp,'Coming up'),[x,y]=order(sp,g);return `<button class="fxr" data-g="${i}"><span class="tt">${esc((String(g.t).split(', ')[1])||'')}</span><span class="tm">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm">${bd(y[1])}<span class="nm">${esc(y[1])}</span></span>${g.tag?`<span class="tg">${esc(g.tag)}</span>`:''}</button>`}).join('')}</div></div>`).join('')}</section>`}
-function resCard(sp,g,i){const w=win(g),[x,y]=order(sp,g);return `<button class="card rc" data-g="${i}">${g.tag?`<div class="tour">${esc(g.tag)}</div>`:''}<div class="fx"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="sc">${esc(x[2])} – ${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></div><div class="when">${esc(g.t)}${g.id&&D.details[g.id]?' · full stats':''}</div></button>`}
+function resCard(sp,g,i){const w=g.isLive?'':win(g),[x,y]=order(sp,g);return `<button class="card rc${g.isLive?' live':''}" data-g="${i}">${g.tag?`<div class="tour">${esc(g.tag)}</div>`:''}<div class="fx"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="sc">${esc(x[2])} – ${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></div><div class="when">${esc(g.t)}${g.id&&D.details[g.id]?' · full stats':''}</div></button>`}
 function upCard(sp,g,i){const[x,y]=order(sp,g);return `<button class="card${wm(x[1],y[1])}" data-g="${i}">${g.comp||g.tag?`<div class="tour">${esc(g.comp||g.tag)}</div>`:''}<div class="fx"><span class="tm">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm r"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></div><div class="when">${esc(g.t)}</div></button>`}
 
 function table(t){const z=[];let n=1;const tot=t.rows.length;
@@ -430,7 +442,8 @@ function showSport(key){
  else{const R=sp.results||[],F=R.find(g=>g.id&&D.details[g.id])||R[0],rest=R.filter(g=>g!==F);
   const top=F?feat(sp,F,reg(F,sp,'Latest results')):'';
   const res=rest.length?`<h3>Latest results</h3><div class="rg">${rest.map(g=>resCard(sp,g,reg(g,sp,'Latest results'))).join('')}</div>`:'';
-  body=top+ad('sport')+(sp.table?`<div class="cols"><div>${res}</div><div><h3>Table</h3>${table(sp.table)}</div></div>`:res)+fixtures(sp,sp.upcoming)}
+  const lv=sp.live&&sp.live.length?`<h3><span class="dot"></span>Live now</h3><div class="rg">${sp.live.map(g=>resCard(sp,g,reg(g,sp,'Live'))).join('')}</div>`:'';
+  body=lv+top+ad('sport')+(sp.table?`<div class="cols"><div>${res}</div><div><h3>Table</h3>${table(sp.table)}</div></div>`:res)+fixtures(sp,sp.upcoming)}
  const NS=(N.items||[]).filter(n=>SK(n.sport)===sp.key);
  if(NS.length)body=`<h3>Latest news</h3><div class="news">${NS.map(n=>story(n,'nw')).join('')}</div>`+body;
  const chips=[];if(sp.table)chips.push(['Leader',sp.table.rows[0][0]+' · '+sp.table.rows[0][4]+' pts']);if(sp.kind==='f1'&&sp.drivers)chips.push(['Champion',sp.drivers[0][0]]);if(sp.results&&sp.results.length)chips.push(['Results',sp.results.length+(sp.results.length===1?' game':' games')]);if(sp.upcoming&&sp.upcoming[0])chips.push(['Next',sp.upcoming[0].t]);if(sp.live&&sp.live.length)chips.push(['Live now',sp.live.length+(sp.live.length===1?' game':' games')]);
@@ -510,11 +523,23 @@ document.addEventListener('click',e=>{const s=e.target.closest('[data-n]');if(s)
  if(e.target.id==='ov'||e.target.id==='cls')close()});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches&&e.target.matches('.ni[data-n]')){openStory(+e.target.dataset.n);return}if(e.key==='Escape'&&$('ov').classList.contains('on'))close()});
 window.addEventListener('hashchange',()=>{if(D){if($('ov').classList.contains('on'))close();route();window.scrollTo({top:$('tabs').offsetTop})}});
-const load=()=>Promise.all([fetch('data.json',{cache:'no-store'}).then(r=>r.json()),fetch('news.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({items:[]})),fetch('features.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({items:[]}))]);
+const load=()=>Promise.all([fetch('data.json',{cache:'no-store'}).then(r=>r.json()),fetch('news.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({items:[]})),fetch('features.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({items:[]})),fetch('live.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]);
 let sig='',pending=null;
-const sigOf=(d,n,fe)=>[d.updated,n.updated,(fe.items||[]).length,(fe.items||[])[0]&&fe.items[0].slug].join('|');
-function apply([d,n,fe]){sig=sigOf(d,n,fe||{items:[]});localize(d);localize(n);localize(fe);N=n;FE=fe||{items:[]};D=d;G=[];pickImgs();render(d);renderNews()}
-function poll(){if(document.hidden)return;load().then(r=>{const s=sigOf(r[0],r[1],r[2]||{items:[]});if(s===sig)return;
+const sigOf=(d,n,fe,L)=>[d.updated,n.updated,(fe.items||[]).length,(fe.items||[])[0]&&fe.items[0].slug,L&&L.updated].join('|');
+const nmz=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\b(fc|afc|cf|sc|ac|club)\b/g,'').replace(/[^a-z]/g,'');
+const same=(x,y)=>{x=nmz(x);y=nmz(y);return !!x&&!!y&&(x===y||x.includes(y)||y.includes(x)||x.slice(0,5)===y.slice(0,5))};
+const pairIn=(g,arr)=>(arr||[]).some(r=>same(r.h,g.h)&&same(r.a,g.a));
+function applyLive(d,L){if(!L||!L.updated||!(Date.now()-Date.parse(L.updated)<90*60000))return;
+ if(L.fcomps&&L.football){d.sports.forEach(s=>{if(!L.fcomps.includes(s.key))return;const mine=L.football.filter(g=>g.key===s.key);
+  s.live=mine.filter(g=>g.st==='live').map(g=>({...g,isLive:1}));
+  mine.filter(g=>g.st==='done'&&!pairIn(g,s.results)).forEach(g=>{(s.results=s.results||[]).unshift({h:g.h,a:g.a,hs:g.hs,as:g.as,t:'Full time · today'})});
+  s.upcoming=(s.upcoming||[]).filter(u=>!pairIn(u,mine))})}
+ if(L.cricket){const c=d.sports.find(s=>s.key==='cricket'),sl=d.sports.find(s=>s.key==='sri-lanka');if(!c)return;
+  c.live=L.cricket.filter(g=>g.st==='live').map(g=>({...g,isLive:1}));if(sl)sl.live=[];
+  L.cricket.filter(g=>g.st==='done'&&!pairIn(g,c.results)&&!(sl&&pairIn(g,sl.results))).forEach(g=>{(c.results=c.results||[]).unshift({comp:g.comp,h:g.h,a:g.a,hs:g.hs,as:g.as,note:g.note,t:'Today'})});
+  [c,sl].forEach(s=>{if(s)s.upcoming=(s.upcoming||[]).filter(u=>!pairIn(u,L.cricket))})}}
+function apply([d,n,fe,L]){sig=sigOf(d,n,fe||{items:[]},L);localize(d);localize(n);localize(fe);applyLive(d,L);N=n;FE=fe||{items:[]};D=d;G=[];pickImgs();render(d);renderNews()}
+function poll(){if(document.hidden)return;load().then(r=>{const s=sigOf(r[0],r[1],r[2]||{items:[]},r[3]);if(s===sig)return;
  if($('ov').classList.contains('on')){pending=r;return}const y=window.scrollY;apply(r);window.scrollTo(0,y);flash()}).catch(()=>{})}
 function flash(){const t=$('live');if(!t)return;t.textContent='Updated just now';t.classList.add('new');setTimeout(()=>{t.classList.remove('new');t.textContent='Live · checks every minute'},4000)}
 setInterval(poll,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()});
