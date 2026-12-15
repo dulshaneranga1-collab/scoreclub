@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:58:13.008Z",
+ "updated": "2026-12-15T20:18:47.257Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "nfl",
+   "id": "flKrtEswDKM",
+   "title": "3 Shots to Get Past an NFL All-Pro Undetected | NFL R2EZ powered by Verizon",
+   "published": "2026-12-15T20:00:15+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
   {
    "sport": "nfl",
    "id": "_dEDh5hd_Mg",
@@ -173,6 +181,14 @@
   },
   {
    "sport": "nba",
+   "id": "_Kkxdj0Rhu8",
+   "title": "Top 10 Plays of the Night | December 14, 2026",
+   "published": "2026-12-15T06:22:54+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
    "id": "8rRlcIpNPyQ",
    "title": "EXTENDED: NETS at PISTONS | FULL GAME HIGHLIGHTS | December 14, 2026",
    "published": "2026-12-15T06:18:51+00:00",
@@ -220,14 +236,6 @@
    "channel": "NHL"
   },
   {
-   "sport": "nba",
-   "id": "c2tB-88kGOI",
-   "title": "HAWKS at SUNS | FULL GAME HIGHLIGHTS | December 14, 2026",
-   "published": "2026-12-15T04:49:15+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
    "sport": "nfl",
    "id": "wndN5ZtF7KE",
    "title": "Top 15 Plays of Week 14! | 2026 NFL Season",
@@ -264,14 +272,6 @@
    "id": "9AvFMZGhgZ8",
    "title": "Trevor Lawrence Every Throw & Run | Week 14",
    "published": "2026-12-15T04:23:21+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "VnEKovTHO78",
-   "title": "BIG MAN PICK!! 🚨 Cameron Heyward with the hands!",
-   "published": "2026-12-15T04:11:39+00:00",
    "shorts": false,
    "channel": "NFL"
   },

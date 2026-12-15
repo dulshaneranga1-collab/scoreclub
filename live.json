@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-15T18:58:08.768Z",
+ "footballAt": "2026-12-15T20:18:44.172Z",
  "cricket": [
   {
    "st": "done",
@@ -49,90 +49,10 @@
    "as": "78/8 (20)",
    "note": "India Women U19 won by 104 runs",
    "t": "Result"
-  },
-  {
-   "st": "done",
-   "comp": "3rd T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "115/8 (20)",
-   "as": "118/6 (20)",
-   "note": "Mali won by 3 runs",
-   "t": "Result"
-  },
-  {
-   "st": "done",
-   "comp": "20th Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "United Arab Emirates",
-   "a": "Kuwait",
-   "hs": "205/10 (49.4)",
-   "as": "208/3 (29.3)",
-   "note": "Kuwait won by 7 wkts",
-   "t": "Result"
-  },
-  {
-   "st": "done",
-   "comp": "19th Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Uganda",
-   "a": "Italy",
-   "hs": "269/8 (50)",
-   "as": "271/6 (48.1)",
-   "note": "Italy won by 4 wkts",
-   "t": "Result"
-  },
-  {
-   "st": "done",
-   "comp": "81st Match · Group A",
-   "h": "Rajasthani Yodhas",
-   "a": "Kerala Kathakali Kings XI",
-   "hs": "76/9 (9)",
-   "as": "41/10 (8.1)",
-   "note": "Rajasthani Yodhas won by 35 runs",
-   "t": "Result"
-  },
-  {
-   "st": "done",
-   "comp": "80th Match · Group A",
-   "h": "Vidarbha Kesari",
-   "a": "Mumbai Royals",
-   "hs": "50/9 (9)",
-   "as": "93/9 (9)",
-   "note": "Mumbai Royals won by 43 runs",
-   "t": "Result"
-  },
-  {
-   "st": "done",
-   "comp": "79th Match · Group A",
-   "h": "Rajasthani Yodhas",
-   "a": "Kadhamba Kings Goa",
-   "hs": "76/6 (9)",
-   "as": "78/2 (7.2)",
-   "note": "Kadhamba Kings Goa won by 8 wkts",
-   "t": "Result"
-  },
-  {
-   "st": "done",
-   "comp": "78th Match · Group A",
-   "h": "Karunada Gaja Pade",
-   "a": "Uttara Raptors",
-   "hs": "82/7 (9)",
-   "as": "96/8 (9)",
-   "note": "Uttara Raptors won by 14 runs",
-   "t": "Result"
-  },
-  {
-   "st": "live",
-   "comp": "4th Match · Womens Victoria T20I Series",
-   "h": "Uganda Women",
-   "a": "Rwanda Women",
-   "hs": "90/5 (18.4)",
-   "as": "",
-   "note": "Uganda Women opt to bat",
-   "t": "LIVE"
   }
  ],
- "cricketAt": "2026-12-15T18:58:08.768Z",
- "updated": "2026-12-15T18:58:08.768Z",
+ "cricketAt": "2026-12-15T20:18:44.172Z",
+ "updated": "2026-12-15T20:18:44.172Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
