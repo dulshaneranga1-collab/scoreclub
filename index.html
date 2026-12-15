@@ -380,6 +380,21 @@ footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;pad
 .gwrap{margin:2px 0 14px}#gBtn{min-height:44px;display:flex;justify-content:flex-start}
 .orl{display:flex;align-items:center;gap:12px;color:var(--mute);font-size:13px;margin:16px 0 6px}.orl::before,.orl::after{content:"";flex:1;height:1px;background:var(--line)}
 .signup.in{background:#141d33;color:#fff;border:1px solid var(--line)}
+
+.lim:not(.open)>.xh,.lim:not(.open) .fxr.xh{display:none!important}
+.seemore{display:block;margin:12px auto 0;height:40px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.seemore:hover,.seemore:focus-visible{border-color:var(--acc);color:var(--acc);outline:none}
+.seemore.on-band{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#fff}
+.card.cc{display:flex;flex-direction:column;gap:6px}
+.card .tour{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:4px}
+.card .tour .tl{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card .tour .more{flex:none;display:inline;margin:0}
+.card.cc .ln{align-items:center;padding:3px 0}.card.cc .ln .tmn{padding-top:0}
+.card.cc .rs{margin-top:auto;padding-top:6px}
+.bd.flagb{border-radius:50%;object-fit:cover;background:#fff;border:1px solid rgba(255,255,255,.25)}
+.card.flg::before,.card.flg::after{opacity:.12}
+#gBtn{color-scheme:light;background:transparent;border-radius:999px;overflow:hidden;width:max-content;max-width:100%}
+#gBtn iframe{color-scheme:light}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -439,10 +454,13 @@ function reg(g,sp,st){g.sp=sp;g.st=st;G.push(g);return G.length-1}
 const order=(sp,g)=>sp.kind==='us'?[['a',g.a,g.as],['h',g.h,g.hs]]:[['h',g.h,g.hs],['a',g.a,g.as]];
 function win(g){if(g.w)return g.w;if(typeof g.hs==='number'&&g.hs!==g.as)return g.hs>g.as?'h':'a';return''}
 
-function crCard(g,i,live){const w=win(g);return `<button class="card${live?' live':''}${wm(g.h,g.a)}" data-g="${i}"><div class="tour">${esc(g.comp)} · ${esc(g.t)}<span class="more">Details ›</span></div>
+function hideX(html,x){return x?html.replace(/class="/,'class="xh '):html}
+function lim(html,n,k,what){return n>k?html+`<button type="button" class="seemore" aria-expanded="false" data-more="${n-k} more ${esc(String(what).toLowerCase())}">See ${n-k} more ${esc(String(what).toLowerCase())}</button>`:html}
+document.addEventListener('click',e=>{const b=e.target.closest('.seemore');if(!b)return;const box=b.previousElementSibling,open=!box.classList.contains('open');box.classList.toggle('open',open);b.setAttribute('aria-expanded',open);b.textContent=open?'See less':'See '+b.dataset.more;if(!open)box.scrollIntoView({block:'nearest'})});
+function crCard(g,i,live){const w=win(g);return `<button class="card cc${live?' live':''}${wm(g.h,g.a)}" data-g="${i}"><div class="tour"><span class="tl" title="${esc(g.comp)} · ${esc(g.t)}">${esc(g.comp)} · ${esc(g.t)}</span><span class="more">Details ›</span></div>
  ${[['h',g.h,g.hs],['a',g.a,g.as]].map(([k,n,s])=>`<div class="ln${w&&w!==k?' l':''}"><span class="tmn">${bd(n)}${esc(n)}</span><span class="num">${esc(s).replace(/\(([\d.]+)\)/g,'<small>$1 ov</small>').replace(/ &amp; /g,'<br>&amp; ')}</span></div>`).join('')}
  ${g.note?`<div class="rs">${esc(g.note)}</div>`:''}</button>`}
-function fightCard(g,i){const w=win(g);return `<button class="card" data-g="${i}"><div class="tour">${esc(g.comp)} · ${esc(g.t)}<span class="more">Details ›</span></div>
+function fightCard(g,i){const w=win(g);return `<button class="card cc" data-g="${i}"><div class="tour"><span class="tl" title="${esc(g.comp)} · ${esc(g.t)}">${esc(g.comp)} · ${esc(g.t)}</span><span class="more">Details ›</span></div>
  <div class="ln${w==='a'?' l':''}"><span>${esc(g.h)}</span></div><div class="ln${w==='h'?' l':''}"><span>${esc(g.a)}</span></div><div class="rs">${esc(g.note)}</div></button>`}
 const FLAG={'Sri Lanka':'sri-lanka','India':'india','Australia':'australia','New Zealand':'new-zealand','Bangladesh':'bangladesh','Pakistan':'pakistan','Uganda':'uganda','Italy':'italy','UAE':'uae','United Arab Emirates':'uae','Kuwait':'kuwait'};
 const LF={'premier-league':['england'],'champions-league':['europe'],'la-liga':['spain'],'serie-a':['italy'],'bundesliga':['germany'],'ligue-1':['france'],'nba':['usa'],'nfl':['usa'],'nhl':['usa','canada']};
@@ -465,10 +483,10 @@ const flu=n=>FLAG[n]?`url('${FLAG[n]}.svg')`:'';
 function wm(a,b){const fa=flu(a),fb=flu(b);return fa||fb?` flg" style="--fa:${fa||'none'};--fb:${fb||'none'}`:''}
 let CR={},CRK=[];function setCrests(c){CR={};Object.entries(c||{}).forEach(([k,v])=>{if(/^https:\/\//.test(v))CR[nmz(k)]=v});CRK=Object.keys(CR)}
 function crestOf(n){const k=nmz(n);if(!k)return'';if(CR[k])return CR[k];const m=CRK.find(x=>x.length>3&&(x.includes(k)||k.includes(x)));return m?CR[m]:''}
-function bd(n){if(FLAG[n])return '';const cu=crestOf(n);if(cu)return `<img class="bd crest" src="${esc(cu)}" alt="" aria-hidden="true" width="30" height="30" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`;let x=0;for(const c of String(n))x=(x*31+c.charCodeAt(0))%360;const ini=String(n).split(/\s+/).filter(Boolean).map(w=>w[0]).join('').slice(0,2).toUpperCase();return `<i class="bd" style="background:hsl(${x} 55% 32%)" aria-hidden="true">${esc(ini)}</i>`}
+function bd(n){if(FLAG[n]){const u=flu(n).slice(5,-2);return `<img class="bd flagb" src="${esc(u)}" alt="" aria-hidden="true" width="30" height="30" loading="lazy">`}const cu=crestOf(n);if(cu)return `<img class="bd crest" src="${esc(cu)}" alt="" aria-hidden="true" width="30" height="30" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`;let x=0;for(const c of String(n))x=(x*31+c.charCodeAt(0))%360;const ini=String(n).split(/\s+/).filter(Boolean).map(w=>w[0]).join('').slice(0,2).toUpperCase();return `<i class="bd" style="background:hsl(${x} 55% 32%)" aria-hidden="true">${esc(ini)}</i>`}
 function feat(sp,g,i){const[x,y]=order(sp,g),w=win(g);return `<button class="feat" data-g="${i}" style="background-image:linear-gradient(90deg,rgba(11,17,32,.92),rgba(11,17,32,.55)),url('${esc(imgOf(sp.key))}')"><span class="ft">${g.id&&D.details[g.id]?'Match of the round · full stats inside':'Featured result'} · ${esc(g.t)}</span><span class="fr"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="fs">${esc(x[2])}<em>–</em>${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></span><span class="fgo">Open match centre ›</span></button>`}
 function fixtures(sp,arr){if(!arr||!arr.length)return'';const days=[];arr.forEach(g=>{const d=String(g.t).split(',')[0];let b=days.find(x=>x.d===d);if(!b){b={d,g:[]};days.push(b)}b.g.push(g)});
- return `<section class="band"><h3>Coming up</h3>${days.map(b=>`<div class="day"><span class="dp">${esc(b.d)}</span><div class="dl">${b.g.map(g=>{const i=reg(g,sp,'Coming up'),[x,y]=order(sp,g);return `<button class="fxr" data-g="${i}"><span class="tt">${esc((String(g.t).split(', ')[1])||'')}</span><span class="tm">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm">${bd(y[1])}<span class="nm">${esc(y[1])}</span></span>${g.tag?`<span class="tg">${esc(g.tag)}</span>`:''}</button>`}).join('')}</div></div>`).join('')}</section>`}
+ let rn=0;const LIM=8,tot=arr.length;return `<section class="band"><h3>Coming up</h3><div class="lim">${days.map((b,di)=>`<div class="day${rn>=LIM?' xh':''}"><span class="dp">${esc(b.d)}</span><div class="dl">${b.g.map(g=>{const i=reg(g,sp,'Coming up'),[x,y]=order(sp,g);return `<button class="fxr${rn++>=LIM?' xh':''}" data-g="${i}"><span class="tt">${esc((String(g.t).split(', ')[1])||'')}</span><span class="tm">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm">${bd(y[1])}<span class="nm">${esc(y[1])}</span></span>${g.tag?`<span class="tg">${esc(g.tag)}</span>`:''}</button>`}).join('')}</div></div>`).join('')}</div>${tot>LIM?`<button type="button" class="seemore on-band" aria-expanded="false" data-more="${tot-LIM} more games">See ${tot-LIM} more games</button>`:''}</section>`}
 function resCard(sp,g,i){const w=g.isLive?'':win(g),[x,y]=order(sp,g);return `<button class="card rc${g.isLive?' live':''}" data-g="${i}">${g.tag?`<div class="tour">${esc(g.tag)}</div>`:''}<div class="fx"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="sc">${esc(x[2])} – ${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></div><div class="when">${esc(g.t)}${g.id&&D.details[g.id]?' · full stats':''}</div></button>`}
 function upCard(sp,g,i){const[x,y]=order(sp,g);return `<button class="card${wm(x[1],y[1])}" data-g="${i}">${g.comp||g.tag?`<div class="tour">${esc(g.comp||g.tag)}</div>`:''}<div class="fx"><span class="tm">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm r"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></div><div class="when">${esc(g.t)}</div></button>`}
 
@@ -481,7 +499,7 @@ function showSport(key){
  cur=D.sports.find(s=>s.key===key)||D.sports[0];
  document.querySelectorAll('#tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.k===cur.key?'page':'false'));
  const sp=cur,W=D.watch[sp.watch]||[];
- const block=(title,arr,fn,live)=>arr&&arr.length?`<h3>${live?'<span class="dot"></span>':''}${title}</h3><div class="${sp.kind==='football'||sp.kind==='us'?'list':'grid'}">${arr.map(g=>fn(g,reg(g,sp,title))).join('')}</div>`:'';
+ const block=(title,arr,fn,live)=>arr&&arr.length?`<h3>${live?'<span class="dot"></span>':''}${title}</h3>`+lim(`<div class="${sp.kind==='football'||sp.kind==='us'?'list':'grid'} lim">${arr.map((g,k)=>hideX(fn(g,reg(g,sp,title)),k>=(sp.kind==='football'||sp.kind==='us'?6:8))).join('')}</div>`,arr.length,sp.kind==='football'||sp.kind==='us'?6:8,title):'';
  let body;
  if(sp.kind==='cricket'&&sp.sl){const a=sp.sl,b=sp.oc;body=`<h3 class="sec">Sri Lanka</h3>`+block('Live · Sri Lanka',a.live,(g,i)=>crCard(g,i,1),1)+block('Results · Sri Lanka',a.results,(g,i)=>crCard(g,i))+block('Coming up · Sri Lanka',a.upcoming,(g,i)=>upCard(sp,g,i))+`<h3 class="sec">Around the world</h3>`+block('Live',b.live,(g,i)=>crCard(g,i,1),1)+block('Results',b.results,(g,i)=>crCard(g,i))+block('Coming up',b.upcoming,(g,i)=>upCard(sp,g,i))}
  else if(sp.kind==='cricket') body=block('Live',sp.live,(g,i)=>crCard(g,i,1),1)+block('Results',sp.results,(g,i)=>crCard(g,i))+block('Coming up',sp.upcoming,(g,i)=>upCard(sp,g,i));
@@ -493,7 +511,7 @@ function showSport(key){
  else if(sp.kind==='fight') body=block('Latest event',sp.results,(g,i)=>fightCard(g,i))+(sp.upcoming.length?'':'<h3>Coming up</h3><p class="empty">The next card will show here once it is scheduled.</p>');
  else{const R=sp.results||[],F=R.find(g=>g.id&&D.details[g.id])||R[0],rest=R.filter(g=>g!==F);
   const top=F?feat(sp,F,reg(F,sp,'Latest results')):'';
-  const res=rest.length?`<h3>Latest results</h3><div class="rg">${rest.map(g=>resCard(sp,g,reg(g,sp,'Latest results'))).join('')}</div>`:'';
+  const res=rest.length?`<h3>Latest results</h3>`+lim(`<div class="rg lim">${rest.map((g,k)=>hideX(resCard(sp,g,reg(g,sp,'Latest results')),k>=6)).join('')}</div>`,rest.length,6,'results'):'';
   const lv=sp.live&&sp.live.length?`<h3><span class="dot"></span>Live now</h3><div class="rg">${sp.live.map(g=>resCard(sp,g,reg(g,sp,'Live'))).join('')}</div>`:'';
   body=lv+top+ad('sport')+(sp.table?`<div class="cols"><div>${res}</div><div><h3>Table</h3>${table(sp.table)}</div></div>`:res)+fixtures(sp,sp.upcoming)}
  const NS=(N.items||[]).filter(n=>SK(n.sport)===sp.key);
