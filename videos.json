@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:12:49.682Z",
+ "updated": "2026-12-15T17:48:09.768Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -52,6 +52,46 @@
  },
  "items": [
   {
+   "sport": "nhl",
+   "id": "qq4pHQGQZXo",
+   "title": "Best NHL Goals of Week 11",
+   "published": "2026-12-15T17:29:27+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nba",
+   "id": "QsbmkXRDWro",
+   "title": "NBA on Fire - 2026/27 - Episode 8",
+   "published": "2026-12-15T17:05:38+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "champions-league",
+   "id": "fJR1ThiEWpY",
+   "title": "Can Kevin De Bruyne Recognise These ICONIC Champions League Goals?",
+   "published": "2026-12-15T17:00:29+00:00",
+   "shorts": false,
+   "channel": "UEFA"
+  },
+  {
+   "sport": "serie-a",
+   "id": "MrSnLE1V7SE",
+   "title": "INTER-TORINO 3-3 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+   "published": "2026-12-15T17:00:28+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "ufc",
+   "id": "yaN-VEwk6Ug",
+   "title": "UFC HIGHLIGHTS TO WATCH WHEN YOU ARE BORED 🥱",
+   "published": "2026-12-15T16:18:30+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
+  {
    "sport": "nba",
    "id": "KCHgNYmXVqo",
    "title": "NBA's TOP Performances of Week 8 | 2026-27 Season",
@@ -96,6 +136,14 @@
    "id": "uTJi9_sFTZ8",
    "title": "Varela, McTominay, Alajbegovic & MORE! | The Best Goals of November | Serie A 2026/27",
    "published": "2026-12-15T12:00:05+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
+   "id": "ygW1ZQFh_50",
+   "title": "🦅 GOAL SERIE A | Zaccagni DECIDES the DERBY! | Goal Collection | Round 15 | Serie A 2026/27",
+   "published": "2026-12-15T10:00:12+00:00",
    "shorts": false,
    "channel": "Serie A"
   },
@@ -160,14 +208,6 @@
    "id": "c2tB-88kGOI",
    "title": "HAWKS at SUNS | FULL GAME HIGHLIGHTS | December 14, 2026",
    "published": "2026-12-15T04:49:15+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "bMEBRLfAhIA",
-   "title": "TIMBERWOLVES at JAZZ | FULL GAME HIGHLIGHTS | December 14, 2026",
-   "published": "2026-12-15T04:36:28+00:00",
    "shorts": false,
    "channel": "NBA"
   },
