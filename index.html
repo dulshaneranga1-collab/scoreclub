@@ -731,7 +731,7 @@ function showSport(key){
 function bars(st){return `<div class="bars">${st.map(([l,h,a])=>{const n=x=>typeof x==='number'?x:NaN,hh=n(h),aa=n(a),ok=!isNaN(hh)&&!isNaN(aa)&&hh+aa>0;
  return `<div class="bar"><div class="lb"><b>${esc(h)}</b><span>${esc(l)}</span><b>${esc(a)}</b></div>${ok?`<div class="tr"><i style="width:${hh/(hh+aa)*100}%"></i><i style="width:${aa/(hh+aa)*100}%"></i></div>`:''}</div>`}).join('')}</div>`}
 
-function open(i){
+function openGame(i){
  const g=G[i],sp=g.sp,d=(g.id&&D.details[g.id])||null,W=D.watch[sp.watch]||[];
  const wl=`<h4>Where to watch</h4>${W.length?`<div class="wl">${W.map(w=>`<a href="${esc(w.url)}" target="_blank" rel="noopener"><b>${esc(w.label)} ›</b><span>${esc(w.note)}</span></a>`).join('')}</div>`:'<p class="note">No verified broadcaster found for this competition yet.</p>'}</div>`;
  if(g.isRace){lastFocus=document.activeElement;
@@ -767,7 +767,7 @@ function openStory(i){const n=(N.items||[])[i];if(!n)return;const sp=sportOf(n.s
  <div class="nb" style="margin-top:20px"><a class="vid" href="${esc(yt(n))}" target="_blank" rel="noopener"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Watch highlights</a><a href="#${esc(SK(n.sport))}" id="toSport">${esc(sp.name||'Sport')} scores ›</a>${n.url?`<a href="${esc(n.url)}" target="_blank" rel="noopener">Original story at ${esc(n.source)} ›</a>`:''}</div>
  ${(()=>{const more=(N.items||[]).filter(m=>m!==n).slice(0,3);return more.length?`<h4>More stories</h4><div class="ms">${more.map(m=>`<button data-n="${N.items.indexOf(m)}"><img src="${esc(m._img||imgOf(m.sport))}" alt="" aria-hidden="true"><b>${esc(m.title)}</b></button>`).join('')}</div>`:''})()}</div>`;
  $('panel').insertAdjacentHTML('beforeend',ad('story')?`<div class="pb">${ad('story')}</div>`:'');$('ov').classList.add('on');document.body.style.overflow='hidden';$('panel').scrollTop=0;$('cls').focus();fillAds()}
-function close(){$('panel').classList.remove('supw');if($('panel').classList.contains('vidp')){$('panel').classList.remove('vidp');$('panel').innerHTML=''}if(pending){const r=pending;pending=null;setTimeout(()=>{const y=window.scrollY;apply(r);window.scrollTo(0,y);flash()},0)}$('ov').classList.remove('on');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+function closePanel(){$('panel').classList.remove('supw');if($('panel').classList.contains('vidp')){$('panel').classList.remove('vidp');$('panel').innerHTML=''}if(pending){const r=pending;pending=null;setTimeout(()=>{const y=window.scrollY;apply(r);window.scrollTo(0,y);flash()},0)}$('ov').classList.remove('on');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
 
 function heroGlobal(){const hero=document.querySelector('header.hero');hero.style.backgroundImage='';$('hEye').textContent='Latest headline';$('hBoard').hidden=false;$('hNext').hidden=false;$('hBoard').classList.remove('sm');
  $('hHead').textContent=D.headline;$('hSub').textContent=D.sub;$('hStamp').textContent='Updated '+sh(D.updated);
@@ -910,7 +910,7 @@ function runSearch(q){const box=$('qres'),inp=$('q');const qq=nmq(q);if(!qq){box
  box.hidden=false;inp.setAttribute('aria-expanded','true');$('qcount').textContent=total?total+' results':'No results'}
 function closeSearch(clear){const box=$('qres');box.hidden=true;$('q').setAttribute('aria-expanded','false');if(clear)$('q').value=''}
 function pickSI(i){const o=QIX&&QIX[i];if(!o)return;closeSearch(true);
- if(o.g){open(reg(o.g,o.sp,o.lab));return}
+ if(o.g){openGame(reg(o.g,o.sp,o.lab));return}
  if(o.n!==undefined){openStory(o.n);return}
  if(o.vid){openVideo(o.vid);return}
  if(o.href){if(location.hash===o.href)route();else location.hash=o.href;setTimeout(()=>window.scrollTo({top:$('tabs').offsetTop}),60)}}
@@ -942,12 +942,12 @@ async function onGoogle(resp){const f=$('suForm'),err=$('suErr');if(!f)return;er
  $('gWrap').hidden=true;const b=$('suGo');b.disabled=true;b.textContent='Signing you up…';
  try{await fetch(SIGNUP_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({credential:resp.credential,sports,page:location.href})});
   setUser({name:info.given_name||info.name||'',email:info.email||''});
-  f.hidden=true;const d=$('suDone');d.hidden=false;d.innerHTML=`<h3>You're on the list${info.given_name?', '+esc(info.given_name):''}</h3><p>We'll send ScoreClub updates to <b>${esc(info.email||'your Google email')}</b>.</p><button type="button" class="fgo2">Done</button>`;d.querySelector('button').addEventListener('click',close)}
+  f.hidden=true;const d=$('suDone');d.hidden=false;d.innerHTML=`<h3>You're on the list${info.given_name?', '+esc(info.given_name):''}</h3><p>We'll send ScoreClub updates to <b>${esc(info.email||'your Google email')}</b>.</p><button type="button" class="fgo2">Done</button>`;d.querySelector('button').addEventListener('click',closePanel)}
  catch(_){b.disabled=false;b.textContent='Join ScoreClub';$('gWrap').hidden=false;err.textContent="We couldn't reach the sign-up service. Check your connection and try again."}}
 function openAccount(){const u=getUser();lastFocus=document.activeElement;$('panel').classList.add('supw');
  $('panel').innerHTML=`<div class="sh su"><div class="top"><span class="sb2">ScoreClub</span><button class="x" id="cls" aria-label="Close">×</button></div><h2 id="pTitle">You're signed up</h2><div class="meta">Updates go to ${esc(u.email||'your email')}.</div></div><div class="pb"><p>To stop updates or delete your details, email <a href="mailto:scoreclubhelp@gmail.com" style="color:var(--cyan)">scoreclubhelp@gmail.com</a>.</p><button type="button" class="fgo2" id="soBtn">Sign out on this device</button></div>`;
  $('ov').classList.add('on');document.body.style.overflow='hidden';$('cls').focus();
- $('soBtn').addEventListener('click',()=>{setUser(null);try{google.accounts.id.disableAutoSelect()}catch(_){}close()})}
+ $('soBtn').addEventListener('click',()=>{setUser(null);try{google.accounts.id.disableAutoSelect()}catch(_){}closePanel()})}
 function openSignup(mode){if(getUser()){openAccount();return}if(!$('ov').classList.contains('on'))lastFocus=document.activeElement;const join=mode!=='signin';$('panel').classList.add('supw');
  const gOk=GOOGLE_CLIENT_ID&&location.protocol==='https:';
  $('panel').innerHTML=`<div class="sx"><div class="sxh"><div><h2 id="pTitle">${join?'Join ScoreClub':'Welcome back'}</h2><p>${join?'Big results, live-match alerts and a weekly round-up. Free, and you can leave any time.':'Sign in to pick up your scores and alerts.'}</p></div><button class="x" id="cls" aria-label="Close">×</button></div>
@@ -967,7 +967,7 @@ function openSignup(mode){if(getUser()){openAccount();return}if(!$('ov').classLi
  $('suForm').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,em=f.email.value.trim(),nm=f.name?f.name.value.trim():'',err=$('suErr');err.textContent='';
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){err.textContent='Please enter a valid email address, like name@example.com.';f.email.focus();return}
   if(f.website.value)return;
-  const done=msg=>{f.hidden=true;$('gWrap').hidden=true;const d=$('suDone');d.hidden=false;d.innerHTML=msg;d.querySelector('button')&&d.querySelector('button').addEventListener('click',close)};
+  const done=msg=>{f.hidden=true;$('gWrap').hidden=true;const d=$('suDone');d.hidden=false;d.innerHTML=msg;d.querySelector('button')&&d.querySelector('button').addEventListener('click',closePanel)};
   const b=$('suGo'),lbl=b.textContent;b.disabled=true;b.textContent=join?'Joining…':'Signing in…';
   try{if(SIGNUP_URL)await fetch(SIGNUP_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({email:em,name:nm,sports:'',page:location.href})});
    setUser({name:nm,email:em});done(join?`<h3>Welcome to ScoreClub${nm?', '+esc(nm.split(' ')[0]):''}</h3><p>We'll send updates to <b>${esc(em)}</b>.</p><button type="button" class="fgo2">Done</button>`:`<h3>You're signed in</h3><p>Signed in as <b>${esc(em)}</b>.</p><button type="button" class="fgo2">Done</button>`)}
@@ -975,10 +975,10 @@ function openSignup(mode){if(getUser()){openAccount();return}if(!$('ov').classLi
 document.addEventListener('click',e=>{const m=e.target.closest('[data-sumode]');if(m)openSignup(m.dataset.sumode)});
 function route(){const k=location.hash.slice(1);if(D){const sk=SK(k),isS=D.sports.some(s=>s.key===sk);setHero(isS?sk:null);isS?stopRot():startRot()}if(k!=='features'&&!k.startsWith('f-'))setLd(null);if(PAGES[k]){showPage(k);return}if(k==='videos'&&V.length){showVideos();return}if(k==='features'){showFeatures();return}if(k.startsWith('f-')){showFeature(k.slice(2));return}if(k==='news'){showNews();fillAds();return}showSport(D.sports.some(s=>s.key===SK(k))?SK(k):D.sports[0].key)}
 
-document.addEventListener('click',e=>{const s=e.target.closest('[data-n]');if(s){openStory(+s.dataset.n);return}if(e.target.id==='toSport'){close()}const c=e.target.closest('[data-g]');if(c){open(+c.dataset.g);return}
- if(e.target.id==='ov'||e.target.id==='cls')close()});
-document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches&&e.target.matches('.ni[data-n]')){openStory(+e.target.dataset.n);return}if(e.key==='Escape'&&$('ov').classList.contains('on'))close()});
-window.addEventListener('hashchange',()=>{if(D){if($('ov').classList.contains('on'))close();route();window.scrollTo({top:$('tabs').offsetTop})}});
+document.addEventListener('click',e=>{const s=e.target.closest('[data-n]');if(s){openStory(+s.dataset.n);return}if(e.target.id==='toSport'){closePanel()}const c=e.target.closest('[data-g]');if(c){openGame(+c.dataset.g);return}
+ if(e.target.id==='ov'||e.target.id==='cls')closePanel()});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches&&e.target.matches('.ni[data-n]')){openStory(+e.target.dataset.n);return}if(e.key==='Escape'&&$('ov').classList.contains('on'))closePanel()});
+window.addEventListener('hashchange',()=>{if(D){if($('ov').classList.contains('on'))closePanel();route();window.scrollTo({top:$('tabs').offsetTop})}});
 const load=()=>Promise.all([fetch('data.json',{cache:'no-store'}).then(r=>r.json()),fetch('news.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({items:[]})),fetch('features.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({items:[]})),fetch('live.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null),fetch('videos.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]);
 let sig='',pending=null;
 const sigOf=(d,n,fe,L,Vv)=>[d.updated,n.updated,(fe.items||[]).length,(fe.items||[])[0]&&fe.items[0].slug,L&&L.updated,Vv&&Vv.updated].join('|');
