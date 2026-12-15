@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:48:09.768Z",
+ "updated": "2026-12-15T18:58:13.008Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,22 @@
   }
  },
  "items": [
+  {
+   "sport": "nfl",
+   "id": "_dEDh5hd_Mg",
+   "title": "GAME OF THE WEEK! Buffalo Bills vs. Green Bay Packers FULL GAME | NFL 2026 Season Week 14",
+   "published": "2026-12-15T18:18:09+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
+   "sport": "nfl",
+   "id": "vuUyuKl7mL0",
+   "title": "Best Of Week 14 Station!",
+   "published": "2026-12-15T17:52:49+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
   {
    "sport": "nhl",
    "id": "qq4pHQGQZXo",
@@ -260,14 +276,6 @@
    "channel": "NFL"
   },
   {
-   "sport": "nfl",
-   "id": "XehDra1HL5E",
-   "title": "Travis took a dive and came up with a dime 💎",
-   "published": "2026-12-15T04:09:24+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
    "sport": "nhl",
    "id": "LTBNZsj0mfU",
    "title": "Oilers vs. Canadiens | NHL Highlights | Dec 14, 2026",
@@ -282,14 +290,6 @@
    "published": "2026-12-15T03:21:34+00:00",
    "shorts": false,
    "channel": "NHL"
-  },
-  {
-   "sport": "nfl",
-   "id": "ZV4y-krRaBg",
-   "title": "IT'S TUTEN'S TURN!! Jaguars keep their foot on the gas!",
-   "published": "2026-12-15T02:43:55+00:00",
-   "shorts": false,
-   "channel": "NFL"
   },
   {
    "sport": "la-liga",
@@ -370,14 +370,6 @@
    "published": "2026-12-14T00:44:37+00:00",
    "shorts": false,
    "channel": "Premier League"
-  },
-  {
-   "sport": "ligue-1",
-   "id": "XO5Vxp8F4P8",
-   "title": "OLYMPIQUE LYONNAIS - OLYMPIQUE DE MARSEILLE (1-2) | Week 14 - Ligue 1 McDonald's 26/27",
-   "published": "2026-12-13T23:21:18+00:00",
-   "shorts": false,
-   "channel": "Ligue 1 McDonald’s"
   },
   {
    "sport": "bundesliga",

@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-15T17:48:07.236Z",
+ "footballAt": "2026-12-15T18:58:08.768Z",
  "cricket": [
   {
    "st": "done",
@@ -49,10 +49,90 @@
    "as": "78/8 (20)",
    "note": "India Women U19 won by 104 runs",
    "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "3rd T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "115/8 (20)",
+   "as": "118/6 (20)",
+   "note": "Mali won by 3 runs",
+   "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "20th Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "United Arab Emirates",
+   "a": "Kuwait",
+   "hs": "205/10 (49.4)",
+   "as": "208/3 (29.3)",
+   "note": "Kuwait won by 7 wkts",
+   "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "19th Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Uganda",
+   "a": "Italy",
+   "hs": "269/8 (50)",
+   "as": "271/6 (48.1)",
+   "note": "Italy won by 4 wkts",
+   "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "81st Match · Group A",
+   "h": "Rajasthani Yodhas",
+   "a": "Kerala Kathakali Kings XI",
+   "hs": "76/9 (9)",
+   "as": "41/10 (8.1)",
+   "note": "Rajasthani Yodhas won by 35 runs",
+   "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "80th Match · Group A",
+   "h": "Vidarbha Kesari",
+   "a": "Mumbai Royals",
+   "hs": "50/9 (9)",
+   "as": "93/9 (9)",
+   "note": "Mumbai Royals won by 43 runs",
+   "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "79th Match · Group A",
+   "h": "Rajasthani Yodhas",
+   "a": "Kadhamba Kings Goa",
+   "hs": "76/6 (9)",
+   "as": "78/2 (7.2)",
+   "note": "Kadhamba Kings Goa won by 8 wkts",
+   "t": "Result"
+  },
+  {
+   "st": "done",
+   "comp": "78th Match · Group A",
+   "h": "Karunada Gaja Pade",
+   "a": "Uttara Raptors",
+   "hs": "82/7 (9)",
+   "as": "96/8 (9)",
+   "note": "Uttara Raptors won by 14 runs",
+   "t": "Result"
+  },
+  {
+   "st": "live",
+   "comp": "4th Match · Womens Victoria T20I Series",
+   "h": "Uganda Women",
+   "a": "Rwanda Women",
+   "hs": "90/5 (18.4)",
+   "as": "",
+   "note": "Uganda Women opt to bat",
+   "t": "LIVE"
   }
  ],
- "cricketAt": "2026-12-15T17:48:07.236Z",
- "updated": "2026-12-15T17:48:07.236Z",
+ "cricketAt": "2026-12-15T18:58:08.768Z",
+ "updated": "2026-12-15T18:58:08.768Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
@@ -308,6 +388,22 @@
   "Bangladesh Women U19": "https://g.cricapi.com/iapi/4186-638101640087652963.png?w=48",
   "Nepal Women U19": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48",
   "Sri Lanka Women U19": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48",
-  "United Arab Emirates Women U19": "https://g.cricapi.com/iapi/4192-638101638882923044.webp?w=48"
+  "United Arab Emirates Women U19": "https://g.cricapi.com/iapi/4192-638101638882923044.webp?w=48",
+  "Kuwait": "https://g.cricapi.com/iapi/621-637864920257551899.webp?w=48",
+  "United Arab Emirates": "https://g.cricapi.com/iapi/92-637877081068315608.webp?w=48",
+  "Italy": "https://g.cricapi.com/iapi/617-637877089742553367.webp?w=48",
+  "Uganda": "https://g.cricapi.com/iapi/664-637877086718333803.webp?w=48",
+  "Canada": "https://g.cricapi.com/iapi/14-637877085850526611.webp?w=48",
+  "Namibia": "https://g.cricapi.com/iapi/53-637877082656229722.webp?w=48",
+  "Jersey": "https://g.cricapi.com/iapi/619-637877088641021958.webp?w=48",
+  "Nepal": "https://g.cricapi.com/iapi/54-637877084789981539.webp?w=48",
+  "Pakistan Women": "https://g.cricapi.com/iapi/67-637877074931980375.webp?w=48",
+  "West Indies Women": "https://g.cricapi.com/iapi/102-637877078650138806.webp?w=48",
+  "Rwanda Women": "https://g.cricapi.com/iapi/4218-638101636238742992.webp?w=48",
+  "Uganda Women": "https://g.cricapi.com/iapi/1135-637877086844153505.webp?w=48",
+  "Bangladesh": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48",
+  "South Africa": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48",
+  "Abu Dhabi Knight Riders": "https://g.cricapi.com/iapi/4145-638110225298133133.webp?w=48",
+  "Desert Vipers": "https://g.cricapi.com/iapi/4212-638109569038938002.webp?w=48"
  }
 }
