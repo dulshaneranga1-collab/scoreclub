@@ -313,6 +313,16 @@ footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;pad
 .wl a:hover{border-color:var(--pitch)}
 .note{font-size:14px;color:var(--mute);background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:12px 14px}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 7px}}
+
+.tm{min-width:0}.nm{min-width:0;overflow-wrap:break-word;hyphens:auto;line-height:1.15}
+.stories .hd{flex-wrap:wrap}.stories h2{white-space:nowrap}
+@media(max-width:560px){
+ .fx{gap:6px}.fx .tm{gap:6px;font-size:15px}.fx .sc{font-size:22px;padding:2px 8px}.fx .bd{display:none}
+ .feat{padding:20px 18px;min-height:0}.fr{gap:8px}.fr .tm{font-size:19px}.fs{font-size:36px}.fs em{margin:0 4px}
+ .band{padding:4px 14px 16px}.fxr{grid-template-columns:48px minmax(0,1fr) 18px minmax(0,1fr);gap:6px;padding:8px 10px}
+ .fxr .tt{font-size:12px;line-height:1.2}.fxr .bd{display:none}.fxr .tm{font-size:14px}
+ .stories .hd{display:block}.stories .hd>*:not(h2){display:block;margin-top:4px}
+}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -392,11 +402,11 @@ const fimg=(f,c)=>`<img class="${c||'fl'}" src="${f}.svg" alt="" aria-hidden="tr
 const flu=n=>FLAG[n]?`url('${FLAG[n]}.svg')`:'';
 function wm(a,b){const fa=flu(a),fb=flu(b);return fa||fb?` flg" style="--fa:${fa||'none'};--fb:${fb||'none'}`:''}
 function bd(n){if(FLAG[n])return '';let x=0;for(const c of String(n))x=(x*31+c.charCodeAt(0))%360;const ini=String(n).split(/\s+/).filter(Boolean).map(w=>w[0]).join('').slice(0,2).toUpperCase();return `<i class="bd" style="background:hsl(${x} 55% 32%)" aria-hidden="true">${esc(ini)}</i>`}
-function feat(sp,g,i){const[x,y]=order(sp,g),w=win(g);return `<button class="feat" data-g="${i}" style="background-image:linear-gradient(90deg,rgba(11,17,32,.92),rgba(11,17,32,.55)),url('${esc(imgOf(sp.key))}')"><span class="ft">${g.id&&D.details[g.id]?'Match of the round · full stats inside':'Featured result'} · ${esc(g.t)}</span><span class="fr"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}${esc(x[1])}</span><span class="fs">${esc(x[2])}<em>–</em>${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}">${esc(y[1])}${bd(y[1])}</span></span><span class="fgo">Open match centre ›</span></button>`}
+function feat(sp,g,i){const[x,y]=order(sp,g),w=win(g);return `<button class="feat" data-g="${i}" style="background-image:linear-gradient(90deg,rgba(11,17,32,.92),rgba(11,17,32,.55)),url('${esc(imgOf(sp.key))}')"><span class="ft">${g.id&&D.details[g.id]?'Match of the round · full stats inside':'Featured result'} · ${esc(g.t)}</span><span class="fr"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="fs">${esc(x[2])}<em>–</em>${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></span><span class="fgo">Open match centre ›</span></button>`}
 function fixtures(sp,arr){if(!arr||!arr.length)return'';const days=[];arr.forEach(g=>{const d=String(g.t).split(',')[0];let b=days.find(x=>x.d===d);if(!b){b={d,g:[]};days.push(b)}b.g.push(g)});
- return `<section class="band"><h3>Coming up</h3>${days.map(b=>`<div class="day"><span class="dp">${esc(b.d)}</span><div class="dl">${b.g.map(g=>{const i=reg(g,sp,'Coming up'),[x,y]=order(sp,g);return `<button class="fxr" data-g="${i}"><span class="tt">${esc((String(g.t).split(', ')[1])||'')}</span><span class="tm">${bd(x[1])}${esc(x[1])}</span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm">${bd(y[1])}${esc(y[1])}</span>${g.tag?`<span class="tg">${esc(g.tag)}</span>`:''}</button>`}).join('')}</div></div>`).join('')}</section>`}
-function resCard(sp,g,i){const w=win(g),[x,y]=order(sp,g);return `<button class="card rc" data-g="${i}">${g.tag?`<div class="tour">${esc(g.tag)}</div>`:''}<div class="fx"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}${esc(x[1])}</span><span class="sc">${esc(x[2])} – ${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}">${esc(y[1])}${bd(y[1])}</span></div><div class="when">${esc(g.t)}${g.id&&D.details[g.id]?' · full stats':''}</div></button>`}
-function upCard(sp,g,i){const[x,y]=order(sp,g);return `<button class="card${wm(x[1],y[1])}" data-g="${i}">${g.comp||g.tag?`<div class="tour">${esc(g.comp||g.tag)}</div>`:''}<div class="fx"><span class="tm">${bd(x[1])}${esc(x[1])}</span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm r">${esc(y[1])}${bd(y[1])}</span></div><div class="when">${esc(g.t)}</div></button>`}
+ return `<section class="band"><h3>Coming up</h3>${days.map(b=>`<div class="day"><span class="dp">${esc(b.d)}</span><div class="dl">${b.g.map(g=>{const i=reg(g,sp,'Coming up'),[x,y]=order(sp,g);return `<button class="fxr" data-g="${i}"><span class="tt">${esc((String(g.t).split(', ')[1])||'')}</span><span class="tm">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm">${bd(y[1])}<span class="nm">${esc(y[1])}</span></span>${g.tag?`<span class="tg">${esc(g.tag)}</span>`:''}</button>`}).join('')}</div></div>`).join('')}</section>`}
+function resCard(sp,g,i){const w=win(g),[x,y]=order(sp,g);return `<button class="card rc" data-g="${i}">${g.tag?`<div class="tour">${esc(g.tag)}</div>`:''}<div class="fx"><span class="tm ${w&&w!==x[0]?'l':''}">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="sc">${esc(x[2])} – ${esc(y[2])}</span><span class="tm r ${w&&w!==y[0]?'l':''}"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></div><div class="when">${esc(g.t)}${g.id&&D.details[g.id]?' · full stats':''}</div></button>`}
+function upCard(sp,g,i){const[x,y]=order(sp,g);return `<button class="card${wm(x[1],y[1])}" data-g="${i}">${g.comp||g.tag?`<div class="tour">${esc(g.comp||g.tag)}</div>`:''}<div class="fx"><span class="tm">${bd(x[1])}<span class="nm">${esc(x[1])}</span></span><span class="vs">${sp.kind==='us'?'at':'v'}</span><span class="tm r"><span class="nm">${esc(y[1])}</span>${bd(y[1])}</span></div><div class="when">${esc(g.t)}</div></button>`}
 
 function table(t){const z=[];let n=1;const tot=t.rows.length;
  const cls=r=>{const[top,...rest]=t.zones;if(r<=top[0])return top[1];if(t.zones.length===3&&r<=top[0]+t.zones[1][0])return 'mid';const b=t.zones[t.zones.length-1];return r>tot-b[0]?'bot':''};
