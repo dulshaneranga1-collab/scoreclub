@@ -521,6 +521,8 @@ header.hero.rfade .wrap>*{animation:rfade .45s ease}
 .vt2{font-size:22px;margin:4px 0 6px}.vmeta2{color:var(--mute);font-size:14px;margin:0}.vmeta2 a{color:var(--cyan)}
 
 .vnote{font-size:12.5px;color:var(--mute);margin:6px 0 0}
+
+.tks{font-weight:800;font-variant-numeric:tabular-nums;margin:0 4px}.tkd{margin:0 5px;opacity:.7}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -572,9 +574,9 @@ function showNews(){
  const it=N.items||[],nm=k=>sportOf(k).name||'';
  const btns=n=>`<div class="nb"><button class="rd" data-n="${it.indexOf(n)}">Read story ›</button><a class="vid" href="${esc(yt(n))}" target="_blank" rel="noopener"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Watch highlights</a></div>`;
  const card=(n,lead)=>`<article class="nc${lead?' lead':''}"><div class="ni" data-n="${it.indexOf(n)}" role="button" tabindex="0" aria-label="Open story"><img src="${esc(n._img||imgOf(n.sport))}" alt="" aria-hidden="true" loading="lazy" decoding="async"><span>${esc(nm(n.sport))}</span></div><div class="nt"><small>${esc(n.time)} · ${esc(n.source)}</small><h3><button class="lnk" data-n="${it.indexOf(n)}">${esc(n.title)}</button></h3><p>${esc(n.summary)}</p>${btns(n)}</div></article>`;
- const fe=(FE.items||[]).slice(0,3);$('main').innerHTML=liveStrip()+vRow(V.slice(0,10),'Latest videos',1)+(fe.length?`<h3 class="sec">Features</h3><div class="fg">${fe.map(f=>fcard(f)).join('')}</div>`:'')+`<div class="head"><img src="p-news.jpg" alt="" aria-hidden="true"><h2>Sports news</h2><span style="color:#fff;font-size:14px">${esc(N.updated?'Updated '+sh(N.updated):'')}</span></div>${it.length?card(it[0],1)+`<div class="ng">${it.slice(1).map((n,j)=>card(n)+(j===3?`<div class="adf">${ad('feed')}</div>`:'')).join('')}</div>`:'<p class="empty">No stories yet.</p>'}`;
+ const fe=(FE.items||[]).slice(0,3);$('main').innerHTML=liveStrip()+vRow(V.slice(0,10),'Latest videos',1)+(fe.length?`<h3 class="sec">Features</h3><div class="fg">${fe.map(f=>fcard(f)).join('')}</div>`:'')+`<div class="head"><img src="p-news.jpg" alt="" aria-hidden="true"><h2>Sports news</h2></div>${it.length?card(it[0],1)+`<div class="ng">${it.slice(1).map((n,j)=>card(n)+(j===3?`<div class="adf">${ad('feed')}</div>`:'')).join('')}</div>`:'<p class="empty">No stories yet.</p>'}`;
 }
-function renderNews(){$('adTop').innerHTML=ad('top');$('srow').innerHTML=(N.items||[]).map(n=>story(n,'story')).join('');$('nUp').innerHTML=(N.updated?esc('Updated '+sh(N.updated))+' · ':'')+'<a href="#news">All news ›</a>'}
+function renderNews(){$('adTop').innerHTML=ad('top');$('srow').innerHTML=(N.items||[]).map(n=>story(n,'story')).join('');$('nUp').innerHTML='<a href="#news">All news ›</a>'}
 
 function reg(g,sp,st){g.sp=sp;g.st=st;G.push(g);return G.length-1}
 const order=(sp,g)=>sp.kind==='us'?[['a',g.a,g.as],['h',g.h,g.hs]]:[['h',g.h,g.hs],['a',g.a,g.as]];
@@ -723,14 +725,16 @@ const cd=ts=>ts?`<em class="cd" data-ts="${ts}">${cdText(ts)}</em>`:'';
 setInterval(()=>document.querySelectorAll('.cd[data-ts]').forEach(e=>{e.textContent=cdText(+e.dataset.ts)}),30000);
 
 /* ---------- score ticker ---------- */
+const tkScore=(h,hs,as,a)=>`${esc(h)} <span class="tks">${esc(hs)}<span class="tkd">–</span>${esc(as)}</span> ${esc(a)}`;
+function tkCricket(g){const m=String(g.note).match(/^(.+?) won by (.+)$/i);if(m){const w=m[1].trim(),l=w===g.h?g.a:w===g.a?g.h:'';if(l)return `${w} beat ${l} by ${m[2]}`}return `${g.h} v ${g.a} · ${g.note}`}
 function buildTicker(){const T=[],tk=$('ticker');
  D.sports.forEach(s=>{const short=s.key==='premier-league'?'EPL':s.key==='champions-league'?'UCL':s.name;
-  (s.live||[]).forEach(g=>T.push([1,s,`${g.h} ${g.hs??''}–${g.as??''} ${g.a}`]));
-  if(s.kind==='f1'&&s.race)T.push([0,s,`${s.race.rows[0][0]} wins ${String(s.race.name).split(' · ')[0]}`]);
-  else if(s.kind==='fight'){const g=(s.results||[])[0];if(g)T.push([0,s,`${win(g)==='a'?g.a:g.h} def. ${win(g)==='a'?g.h:g.a}`])}
-  else (s.results||[]).slice(0,s.kind==='cricket'?4:3).forEach(g=>T.push([0,s,s.kind==='cricket'&&g.note?`${g.h} v ${g.a} · ${g.note}`:`${g.h} ${g.hs}–${g.as} ${g.a}`]))});
+  (s.live||[]).forEach(g=>T.push([1,s,tkScore(g.h,g.hs??'',g.as??'',g.a)]));
+  if(s.kind==='f1'&&s.race)T.push([0,s,esc(`${s.race.rows[0][0]} wins ${String(s.race.name).split(' · ')[0]}`)]);
+  else if(s.kind==='fight'){const g=(s.results||[])[0];if(g)T.push([0,s,esc(`${win(g)==='a'?g.a:g.h} def. ${win(g)==='a'?g.h:g.a}`)])}
+  else (s.results||[]).slice(0,s.kind==='cricket'?4:3).forEach(g=>T.push([0,s,s.kind==='cricket'&&g.note?esc(tkCricket(g)):tkScore(g.h,g.hs,g.as,g.a)]))});
  T.sort((a,b)=>b[0]-a[0]);if(!T.length){tk.hidden=true;return}
- const one=T.map(([lv,s,t])=>`<a class="tk${lv?' lv':''}" href="#${esc(SK(s.key))}">${lv?'<i>LIVE</i>':''}<b>${esc(s.key==='premier-league'?'EPL':s.key==='champions-league'?'UCL':s.name)}</b>${esc(t)}</a>`).join('');
+ const one=T.map(([lv,s,t])=>`<a class="tk${lv?' lv':''}" href="#${esc(SK(s.key))}">${lv?'<i>LIVE</i>':''}<b>${esc(s.key==='premier-league'?'EPL':s.key==='champions-league'?'UCL':s.name)}</b>${t}</a>`).join('');
  $('tkT').innerHTML=one+`<span aria-hidden="true" class="tk-dup">${one.replace(/<a /g,'<a tabindex="-1" ')}</span>`;
  $('tkT').style.setProperty('--dur',Math.max(30,T.length*4.5)+'s');tk.hidden=false}
 
