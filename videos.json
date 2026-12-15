@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:18:47.257Z",
+ "updated": "2026-12-15T21:35:53.996Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "nfl",
+   "id": "jAmHRqC3bd0",
+   "title": "NFL Power Rankings Week 15: Browns crack Top 10, Chiefs plummet",
+   "published": "2026-12-15T21:00:12+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
   {
    "sport": "nfl",
    "id": "flKrtEswDKM",
@@ -264,14 +272,6 @@
    "id": "6G8pZ_RmFJI",
    "title": "Pittsburgh Steelers vs Jacksonville Jaguars Game Highlights | 2026 NFL Season Week 14",
    "published": "2026-12-15T04:24:02+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "9AvFMZGhgZ8",
-   "title": "Trevor Lawrence Every Throw & Run | Week 14",
-   "published": "2026-12-15T04:23:21+00:00",
    "shorts": false,
    "channel": "NFL"
   },
