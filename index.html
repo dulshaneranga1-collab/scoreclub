@@ -111,7 +111,7 @@ nav a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .story small{display:block;margin-top:8px;font-size:12px;color:#8e9bb8}
 a.story:hover{border-color:var(--acc)}
 </style>
-<section class="stories" aria-label="Top stories"><div class="wrap"><div class="hd"><h2>Top stories</h2><span><b id="live" class="lv">Live · checks every minute</b> <span id="nUp"></span></span></div><div class="srow" id="srow"></div></div></section>
+<section class="stories" aria-label="Top stories"><div class="wrap"><div class="hd"><h2>Top stories</h2><span><b id="live" class="lv">Live</b> <span id="nUp"></span></span></div><div class="srow" id="srow"></div></div></section>
 <div class="wrap" id="adTop"></div>
 <nav aria-label="Sports"><div class="wrap scroll" id="tabs"></div></nav>
 
@@ -997,7 +997,7 @@ function applyLive(d,L){if(L&&L.crests)setCrests(L.crests);if(!L||!L.updated||!(
 function apply([d,n,fe,L,Vv]){sig=sigOf(d,n,fe||{items:[]},L,Vv);V=(Vv&&Vv.items)||[];stampTs(d);localize(d);localize(n);localize(fe);applyLive(d,L);N=n;FE=fe||{items:[]};D=d;QIX=null;G=[];pickImgs();render(d);renderNews()}
 function poll(){if(document.hidden)return;load().then(r=>{const s=sigOf(r[0],r[1],r[2]||{items:[]},r[3],r[4]);if(s===sig)return;
  if($('ov').classList.contains('on')){pending=r;return}const y=window.scrollY;apply(r);window.scrollTo(0,y);flash()}).catch(()=>{})}
-function flash(){const t=$('live');if(!t)return;t.textContent='Updated just now';t.classList.add('new');setTimeout(()=>{t.classList.remove('new');t.textContent='Live · checks every minute'},4000)}
+function flash(){const t=$('live');if(!t)return;t.textContent='Updated just now';t.classList.add('new');setTimeout(()=>{t.classList.remove('new');t.textContent='Live'},4000)}
 setInterval(poll,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()});
 load().then(apply).catch(()=>{$('hHead').textContent='Scores could not load. Try reopening the page.'});
 /* ---------- installable app ---------- */
