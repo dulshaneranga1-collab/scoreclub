@@ -18,6 +18,7 @@
 <link rel="icon" type="image/png" href="favicon-64.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <meta name="theme-color" content="#0B1120">
+<link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ScoreClub"><meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -274,7 +275,7 @@ footer.site .links a:hover{color:var(--acc)}
 footer.site .base{border-top:1px solid rgba(255,255,255,.1);padding-top:14px;padding-bottom:22px;color:#8e9bb8;font-size:13px;display:block}
 </style>
 <main class="wrap" id="main"></main>
-<footer class="site"><div class="wrap"><div><img src="logo-white.png" alt="ScoreClub" width="293" height="55" style="height:55px;width:auto;display:block"><p class="tag">Scores, fixtures, tables and stories from sport around the world.</p></div><div class="links"><a href="#features">Features</a><a href="#news">News</a><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a></div></div></footer>
+<footer class="site"><div class="wrap"><div><img src="logo-white.png" alt="ScoreClub" width="293" height="55" style="height:55px;width:auto;display:block"><p class="tag">Scores, fixtures, tables and stories from sport around the world.</p></div><div class="getapp"><img src="icon-192.png" alt="" width="52" height="52"><div><b>Get the ScoreClub app</b><span>Scores and highlights on your home screen.</span><div class="gabtn"><button type="button" class="inst" data-install>Install the app</button><span class="gp" title="The Android app is on its way"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 3.5v17l14-8.5z" fill="currentColor"/></svg><span><small>Coming soon on</small>Google Play</span></span></div></div></div><div class="links"><a href="#features">Features</a><a href="#news">News</a><a href="#about">About</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a></div></div></footer>
 
 <style>
 #ov{position:fixed;inset:0;z-index:20;background:rgba(5,8,16,.72);display:none;align-items:flex-end;justify-content:center;padding:0}
@@ -523,6 +524,24 @@ header.hero.rfade .wrap>*{animation:rfade .45s ease}
 .vnote{font-size:12.5px;color:var(--mute);margin:6px 0 0}
 
 .tks{font-weight:800;font-variant-numeric:tabular-nums;margin:0 4px}.tkd{margin:0 5px;opacity:.7}
+
+.getapp{display:flex;gap:14px;align-items:flex-start;max-width:420px}.getapp>img{border-radius:12px;flex:none}
+.getapp b{display:block;color:#fff;font-size:15px}.getapp>div>span{display:block;color:#8e9bb8;margin-top:2px}
+.gabtn{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;align-items:center}
+.inst{background:var(--acc);color:#0B1120;border:0;border-radius:999px;padding:9px 16px;font:700 14px Inter,sans-serif;cursor:pointer;min-height:40px}
+.inst:hover{filter:brightness(1.08)}.inst:focus-visible,.abx:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.gp{display:inline-flex;align-items:center;gap:8px;border:1px solid #3a4766;border-radius:10px;padding:5px 12px 5px 9px;color:#fff;font-weight:700;font-size:14px;line-height:1.1;background:#0f1729}
+.gp svg{color:var(--acc)}.gp small{display:block;font-weight:500;font-size:10.5px;color:#9aa7c0;text-transform:uppercase;letter-spacing:.04em}
+.appbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;gap:10px;background:#141d33;border:1px solid var(--line);border-radius:14px;padding:9px 8px 9px 10px;box-shadow:0 10px 30px rgba(0,0,0,.5);animation:abIn .35s ease-out}
+.appbar[hidden]{display:none}.appbar>img{border-radius:9px;flex:none}.abt{flex:1;min-width:0}.abt b{display:block;font-size:14px;color:#fff}.abt span{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.appbar .inst{padding:8px 14px}.abx{background:none;border:0;color:var(--mute);font-size:22px;width:36px;height:36px;cursor:pointer;border-radius:50%;flex:none}
+@keyframes abIn{from{transform:translateY(20px);opacity:0}}
+@media (min-width:761px){.appbar{display:none!important}}
+@media (prefers-reduced-motion:reduce){.appbar{animation:none}}
+@media (display-mode:standalone){.appbar,.getapp .inst{display:none!important}}
+.ahs{margin:0;padding-left:20px}.ahs li{margin:6px 0}.ahh{font-weight:700;color:#fff;margin:14px 0 4px}
+body:has(#ov.on) .appbar{display:none!important}
+@media (max-width:760px){body:has(.appbar:not([hidden])){padding-bottom:78px}}
 </style>
 <div id="ov" role="dialog" aria-modal="true" aria-labelledby="pTitle"><div id="panel"></div></div>
 
@@ -930,7 +949,27 @@ function poll(){if(document.hidden)return;load().then(r=>{const s=sigOf(r[0],r[1
 function flash(){const t=$('live');if(!t)return;t.textContent='Updated just now';t.classList.add('new');setTimeout(()=>{t.classList.remove('new');t.textContent='Live · checks every minute'},4000)}
 setInterval(poll,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll()});
 load().then(apply).catch(()=>{$('hHead').textContent='Scores could not load. Try reopening the page.'});
+/* ---------- installable app ---------- */
+let instEvt=null;const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEvt=e});
+addEventListener('appinstalled',()=>{instEvt=null;hideAppBar()});
+function hideAppBar(){const b=$('appBar');if(b)b.hidden=true}
+function maybeAppBar(){if(standalone())return;try{const v=+(localStorage.getItem('sc_appbar')||0);if(v>Date.now())return}catch(_){}$('appBar').hidden=false}
+function installApp(){if(instEvt){const e=instEvt;e.prompt();e.userChoice.then(r=>{if(r.outcome==='accepted')hideAppBar()}).finally(()=>{instEvt=null});return}openAppHelp()}
+function openAppHelp(){lastFocus=document.activeElement;
+ const ios=`<p class="ahh">iPhone or iPad</p><ol class="ahs"><li>Open scoreclub.xyz in Safari.</li><li>Tap the Share button.</li><li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol>`,
+  and=`<p class="ahh">Android</p><ol class="ahs"><li>Open scoreclub.xyz in Chrome.</li><li>Tap the ⋮ menu.</li><li>Tap <b>Install app</b> or <b>Add to Home screen</b>.</li></ol>`,
+  pc=`<p class="ahh">Computer</p><ol class="ahs"><li>In Chrome or Edge, click the install icon at the right of the address bar.</li></ol>`;
+ $('panel').innerHTML=`<div class="sh"><div class="top"><span class="sb2">ScoreClub app</span><button class="x" id="cls" aria-label="Close">×</button></div><h2 id="pTitle">Install ScoreClub</h2><div class="meta">It's free, opens full screen and takes almost no space.</div></div><div class="pb">${isIOS?ios+and:and+ios}${pc}<p class="ahh">Google Play</p><p style="margin:0">The ScoreClub Android app is coming soon on Google Play.</p></div>`;
+ $('ov').classList.add('on');document.body.style.overflow='hidden';$('cls').focus()}
+document.addEventListener('click',e=>{if(e.target.closest('[data-install]'))installApp();else if(e.target.closest('#abX')){hideAppBar();try{localStorage.setItem('sc_appbar',Date.now()+7*864e5)}catch(_){}}});
+setTimeout(maybeAppBar,4000);
+if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+
 }
+
 </script>
+<div class="appbar" id="appBar" hidden role="region" aria-label="Get the app"><img src="icon-192.png" alt="" width="40" height="40"><div class="abt"><b>ScoreClub app</b><span>Free · Google Play coming soon</span></div><button type="button" class="inst" data-install>Install</button><button type="button" class="abx" id="abX" aria-label="Close app banner">×</button></div>
 </body>
 </html>

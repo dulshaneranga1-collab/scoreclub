@@ -1,0 +1,23 @@
+{
+  "name": "ScoreClub · Live scores and sports news",
+  "short_name": "ScoreClub",
+  "description": "Live scores, fixtures, tables, highlights and news from sport around the world.",
+  "id": "/",
+  "start_url": "/?source=app#news",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "categories": ["sports", "news"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Videos", "url": "/?source=app#videos", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Cricket", "url": "/?source=app#cricket", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Premier League", "url": "/?source=app#premier-league", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}
+  ]
+}
