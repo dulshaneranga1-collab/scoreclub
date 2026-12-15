@@ -1,0 +1,28 @@
+# ScoreClub
+
+> ScoreClub (https://scoreclub.xyz) is a free, global sports site with live scores, results, fixtures, league tables, standings, official video highlights and hourly sports news. It covers international and franchise cricket, Formula 1, the Premier League, UEFA Champions League, La Liga, Serie A, Bundesliga, Ligue 1, NBA, NFL, NHL and UFC. Times are shown in each visitor's own time zone.
+
+## Main sections
+
+- [Sports news](https://scoreclub.xyz/#news): the latest stories across all sports, refreshed every hour
+- [Video highlights](https://scoreclub.xyz/#videos): official highlight clips from each league's own channel
+- [Features](https://scoreclub.xyz/#features): previews, reviews and longer reads
+- [Cricket](https://scoreclub.xyz/#cricket): live scores, results and fixtures for international and franchise cricket
+- [Formula 1](https://scoreclub.xyz/#f1): race results, driver and constructor standings
+- [Premier League](https://scoreclub.xyz/#premier-league): results, fixtures and the league table
+- [Champions League](https://scoreclub.xyz/#champions-league): results, fixtures and the league phase table
+- [La Liga](https://scoreclub.xyz/#la-liga), [Serie A](https://scoreclub.xyz/#serie-a), [Bundesliga](https://scoreclub.xyz/#bundesliga), [Ligue 1](https://scoreclub.xyz/#ligue-1): results, fixtures and tables
+- [NBA](https://scoreclub.xyz/#nba), [NFL](https://scoreclub.xyz/#nfl), [NHL](https://scoreclub.xyz/#nhl): scores and conference standings
+- [UFC](https://scoreclub.xyz/#ufc): fight cards and results
+
+## Data files (updated automatically)
+
+- [Scores, tables and standings](https://scoreclub.xyz/data.json)
+- [News](https://scoreclub.xyz/news.json)
+- [Live scores](https://scoreclub.xyz/live.json)
+- [Video highlights](https://scoreclub.xyz/videos.json)
+
+## About
+
+- [About](https://scoreclub.xyz/#about)
+- [Contact](https://scoreclub.xyz/#contact): scoreclubhelp@gmail.com
