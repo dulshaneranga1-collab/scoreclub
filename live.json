@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T08:25:01.028Z",
+ "footballAt": "2026-12-16T08:44:55.056Z",
  "cricket": [
   {
    "st": "done",
@@ -35,9 +35,9 @@
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Services",
    "a": "Hyderabad",
-   "hs": "10/0 (5)",
+   "hs": "39/2 (10)",
    "as": "358/7 (50)",
-   "note": "Services need 349 runs",
+   "note": "Services need 320 runs",
    "t": "LIVE"
   },
   {
@@ -45,9 +45,9 @@
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Gujarat",
    "a": "Saurashtra",
-   "hs": "20/1 (6)",
+   "hs": "54/1 (10)",
    "as": "286/9 (50)",
-   "note": "Gujarat need 267 runs",
+   "note": "Gujarat need 233 runs",
    "t": "LIVE"
   },
   {
@@ -56,8 +56,8 @@
    "h": "Jammu and Kashmir",
    "a": "Mumbai",
    "hs": "209/9 (46.3)",
-   "as": "49/1 (7)",
-   "note": "Mumbai need 161 runs",
+   "as": "88/2 (12)",
+   "note": "Mumbai need 122 runs",
    "t": "LIVE"
   },
   {
@@ -65,9 +65,9 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Baroda",
    "a": "Bihar",
-   "hs": "71/2 (11)",
+   "hs": "141/3 (18.5)",
    "as": "183/10 (40.3)",
-   "note": "Baroda need 113 runs",
+   "note": "Baroda need 43 runs",
    "t": "LIVE"
   },
   {
@@ -75,9 +75,9 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Madhya Pradesh",
    "a": "Vidarbha",
-   "hs": "19/0 (5)",
+   "hs": "42/1 (10)",
    "as": "277/9 (50)",
-   "note": "Madhya Pradesh need 259 runs",
+   "note": "Madhya Pradesh need 236 runs",
    "t": "LIVE"
   },
   {
@@ -85,9 +85,9 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Uttarakhand",
    "a": "Tamil Nadu",
-   "hs": "15/2 (4)",
+   "hs": "52/2 (10)",
    "as": "332/7 (50)",
-   "note": "Uttarakhand need 318 runs",
+   "note": "Uttarakhand need 281 runs",
    "t": "LIVE"
   },
   {
@@ -115,9 +115,9 @@
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Punjab",
    "a": "Delhi",
-   "hs": "31/1 (2)",
+   "hs": "81/2 (9)",
    "as": "325/9 (50)",
-   "note": "Punjab need 295 runs",
+   "note": "Punjab need 245 runs",
    "t": "LIVE"
   },
   {
@@ -125,9 +125,9 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Assam",
    "a": "Odisha",
-   "hs": "39/0 (7)",
+   "hs": "74/1 (14)",
    "as": "317/6 (50)",
-   "note": "Assam need 279 runs",
+   "note": "Assam need 244 runs",
    "t": "LIVE"
   },
   {
@@ -136,8 +136,8 @@
    "h": "Uttar Pradesh",
    "a": "Kerala",
    "hs": "171/10 (40.2)",
-   "as": "52/3 (16)",
-   "note": "Kerala need 120 runs",
+   "as": "59/3 (18.5)",
+   "note": "Kerala need 113 runs",
    "t": "LIVE"
   },
   {
@@ -146,8 +146,8 @@
    "h": "Tripura",
    "a": "Puducherry",
    "hs": "313/6 (50)",
-   "as": "40/1 (9)",
-   "note": "Puducherry need 274 runs",
+   "as": "70/2 (12.2)",
+   "note": "Puducherry need 244 runs",
    "t": "LIVE"
   },
   {
@@ -155,9 +155,9 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Karnataka",
    "a": "Bengal",
-   "hs": "50/1 (9.4)",
+   "hs": "60/2 (12.5)",
    "as": "355/7 (50)",
-   "note": "Karnataka need 306 runs",
+   "note": "Karnataka need 296 runs",
    "t": "LIVE"
   },
   {
@@ -166,8 +166,8 @@
    "h": "Maharashtra",
    "a": "Rajasthan",
    "hs": "338/6 (50)",
-   "as": "31/1 (5)",
-   "note": "Rajasthan need 308 runs",
+   "as": "48/3 (10)",
+   "note": "Rajasthan need 291 runs",
    "t": "LIVE"
   },
   {
@@ -175,9 +175,9 @@
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Goa",
    "a": "Chhattisgarh",
-   "hs": "27/1 (5)",
+   "hs": "33/1 (7)",
    "as": "247/10 (47.3)",
-   "note": "Goa need 221 runs",
+   "note": "Goa need 215 runs",
    "t": "LIVE"
   },
   {
@@ -186,13 +186,13 @@
    "h": "Himachal Pradesh",
    "a": "Chandigarh",
    "hs": "242/10 (49)",
-   "as": "26/0 (4)",
-   "note": "Chandigarh need 217 runs",
+   "as": "37/2 (5.4)",
+   "note": "Chandigarh need 206 runs",
    "t": "LIVE"
   }
  ],
- "cricketAt": "2026-12-16T08:25:01.028Z",
- "updated": "2026-12-16T08:25:01.028Z",
+ "cricketAt": "2026-12-16T08:44:55.056Z",
+ "updated": "2026-12-16T08:44:55.056Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
