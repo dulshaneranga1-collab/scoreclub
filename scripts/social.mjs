@@ -189,6 +189,7 @@ async function photo(k, seed) {
       const c = ok[h % ok.length], m = c.i.extmetadata;
       state.used = [c.t, ...state.used].slice(0, 300);
       const by = strip(m.Artist?.value).slice(0, 60) || 'Wikimedia Commons';
+      console.log('Photo:', c.t, '|', m.LicenseShortName.value);
       return { url: c.i.thumburl || c.i.url, credit: `${by} · ${m.LicenseShortName.value}`, caption: `📷 ${by}, ${m.LicenseShortName.value}, via Wikimedia Commons` };
     } catch (e) { console.log('Photo search failed:', e.message); }
   }
