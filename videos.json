@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:49:30.034Z",
+ "updated": "2026-12-16T15:59:53.544Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,30 @@
   }
  },
  "items": [
+  {
+   "sport": "bundesliga",
+   "id": "Ov0KE9pH-3A",
+   "title": "LIVE 🔴 RB Leipzig vs. Borussia Dortmund | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-16T15:46:23+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "0e7FWbbF81A",
+   "title": "LIVE 🔴 FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-16T15:44:05+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "serie-a",
+   "id": "7_NMC0ayOBw",
+   "title": "Skoruspki Saves FOUR PENALTIES | Full Uncut Shootout | Coppa Italia Frecciarossa 2026/27",
+   "published": "2026-12-16T15:00:14+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
   {
    "sport": "la-liga",
    "id": "MY996J5MxAk",
@@ -244,14 +268,6 @@
    "channel": "NFL"
   },
   {
-   "sport": "nba",
-   "id": "QsbmkXRDWro",
-   "title": "NBA on Fire - 2026/27 - Episode 8",
-   "published": "2026-12-15T17:05:38+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
    "sport": "champions-league",
    "id": "fJR1ThiEWpY",
    "title": "Can Kevin De Bruyne Recognise These ICONIC Champions League Goals?",
@@ -308,14 +324,6 @@
    "channel": "Premier League"
   },
   {
-   "sport": "serie-a",
-   "id": "uTJi9_sFTZ8",
-   "title": "Varela, McTominay, Alajbegovic & MORE! | The Best Goals of November | Serie A 2026/27",
-   "published": "2026-12-15T12:00:05+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
    "sport": "nfl",
    "id": "wndN5ZtF7KE",
    "title": "Top 15 Plays of Week 14! | 2026 NFL Season",
@@ -328,14 +336,6 @@
    "id": "8SRNAdyjhgs",
    "title": "Every Team's Best Play of Week 14 | 2026 NFL Season",
    "published": "2026-12-15T04:33:45+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "EzwCoYWxtj4",
-   "title": "Every Touchdown of Week 14 | 2026 NFL Season",
-   "published": "2026-12-15T04:33:19+00:00",
    "shorts": false,
    "channel": "NFL"
   },
@@ -432,22 +432,6 @@
    "id": "Udhc-UZuxr0",
    "title": "Frankfurt Fights Back! | BORUSSIA M'GLADBACH - EINTRACHT FRANKFURT | Highlights | MD 13 – Bundesliga",
    "published": "2026-12-13T23:00:09+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "0byKlahtybw",
-   "title": "Hoffenheim Ends Bayern's Unbeaten Run! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 – Bundesliga",
-   "published": "2026-12-13T23:00:08+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "EvCqlYwclRk",
-   "title": "Set-piece Madness! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 – Bundesliga",
-   "published": "2026-12-13T23:00:06+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
