@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T13:21:41.828Z",
+ "footballAt": "2026-12-16T13:41:13.425Z",
  "cricket": [
   {
    "st": "done",
@@ -28,16 +28,6 @@
    "hs": "182/3 (20)",
    "as": "166/10 (19.4)",
    "note": "Bahrain won by 16 runs",
-   "t": "Result"
-  },
-  {
-   "st": "done",
-   "comp": "2nd Match · Bhutan T20I Tri-Series",
-   "h": "Bhutan",
-   "a": "Bahrain",
-   "hs": "125/7 (20)",
-   "as": "168/4 (20)",
-   "note": "Bahrain won by 43 runs",
    "t": "Result"
   },
   {
@@ -201,8 +191,8 @@
    "t": "Result"
   }
  ],
- "cricketAt": "2026-12-16T13:21:41.828Z",
- "updated": "2026-12-16T13:21:41.828Z",
+ "cricketAt": "2026-12-16T13:41:13.425Z",
+ "updated": "2026-12-16T13:41:13.425Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
