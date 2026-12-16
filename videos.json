@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:18:33.443Z",
+ "updated": "2026-12-16T18:27:27.155Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -52,12 +52,44 @@
  },
  "items": [
   {
+   "sport": "serie-a",
+   "id": "nzVahz9VC6U",
+   "title": "TOP SAVES 🧤 From the Serie A Round 15 | 2026/27",
+   "published": "2026-12-16T18:00:14+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "nfl",
+   "id": "lldXsp8ia1o",
+   "title": "Full Week 15 Power Rankings Show! | 2026 Season",
+   "published": "2026-12-16T17:57:30+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
+   "sport": "f1",
+   "id": "qh_ThKx5EZE",
+   "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
+   "published": "2026-12-16T17:30:32+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
+  {
    "sport": "nba",
    "id": "G_4AszRg4rA",
    "title": "NBA Rooks Episode 2: “Dinner With The Acuffs\"",
    "published": "2026-12-16T17:00:26+00:00",
    "shorts": false,
    "channel": "NBA"
+  },
+  {
+   "sport": "la-liga",
+   "id": "kEMNn-S332o",
+   "title": "OYARZABAL lo hace TODO en la REAL SOCIEDAD",
+   "published": "2026-12-16T17:00:24+00:00",
+   "shorts": false,
+   "channel": "LALIGA EA SPORTS"
   },
   {
    "sport": "ligue-1",
@@ -106,14 +138,6 @@
    "published": "2026-12-16T14:18:42+00:00",
    "shorts": false,
    "channel": "LALIGA EA SPORTS"
-  },
-  {
-   "sport": "serie-a",
-   "id": "YEN8oHe5ggQ",
-   "title": "🤯 MONZA’S EPIC COMEBACK | The 10 Minutes of the Comeback UNCUT | Serie A ENILIVE 2026/27",
-   "published": "2026-12-16T14:00:21+00:00",
-   "shorts": false,
-   "channel": "Serie A"
   },
   {
    "sport": "bundesliga",
@@ -268,14 +292,6 @@
    "channel": "NHL"
   },
   {
-   "sport": "nhl",
-   "id": "h7msO6jiWM4",
-   "title": "Kraken vs. Predators | NHL Highlights | Dec 15, 2026",
-   "published": "2026-12-16T03:59:05+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "serie-a",
    "id": "UpEhDpSThio",
    "title": "Passano I Felsinei Ai Rigori | BOLOGNA-PALERMO | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
@@ -386,22 +402,6 @@
    "published": "2026-12-15T14:00:18+00:00",
    "shorts": false,
    "channel": "Premier League"
-  },
-  {
-   "sport": "nfl",
-   "id": "wndN5ZtF7KE",
-   "title": "Top 15 Plays of Week 14! | 2026 NFL Season",
-   "published": "2026-12-15T04:34:25+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "8SRNAdyjhgs",
-   "title": "Every Team's Best Play of Week 14 | 2026 NFL Season",
-   "published": "2026-12-15T04:33:45+00:00",
-   "shorts": false,
-   "channel": "NFL"
   },
   {
    "sport": "f1",
@@ -536,14 +536,6 @@
    "id": "jVLBTdbMxzs",
    "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
    "published": "2026-12-12T17:00:08+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "f1",
-   "id": "8nMB5cFFooU",
-   "title": "LIVE: 2026 FIA Awards",
-   "published": "2026-12-12T14:15:04+00:00",
    "shorts": false,
    "channel": "FORMULA 1"
   },
