@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:26:46.673Z",
+ "updated": "2026-12-16T11:36:15.501Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,22 @@
   }
  },
  "items": [
+  {
+   "sport": "serie-a",
+   "id": "jiHi9H3rRZ0",
+   "title": "TOP GOALS ⚽️ From Serie A Round 15 | 2026/27",
+   "published": "2026-12-16T11:00:25+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "premier-league",
+   "id": "vqIV75vENHA",
+   "title": "Liverpool Win The Title In Style! | Liverpool v Tottenham Hotspur 2024/25",
+   "published": "2026-12-16T11:00:17+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
   {
    "sport": "nba",
    "id": "c7hNG3kjfdQ",
@@ -324,14 +340,6 @@
    "channel": "LALIGA EA SPORTS"
   },
   {
-   "sport": "serie-a",
-   "id": "irTuvFKMtnk",
-   "title": "Absolute Scenes in Turin | JUVENTUS-MONZA | HIGHLIGHTS | Serie A 2026/27",
-   "published": "2026-12-14T22:21:03+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
    "sport": "f1",
    "id": "7WNQ7gfnv6E",
    "title": "Fred Vasseur Departs Ferrari | All Nine Victories As Team Principal",
@@ -538,14 +546,6 @@
    "published": "2026-12-12T14:15:04+00:00",
    "shorts": false,
    "channel": "FORMULA 1"
-  },
-  {
-   "sport": "premier-league",
-   "id": "Qmo0FjgXP6Q",
-   "title": "FPL Deadline Countdown | Last-Minute Advice | GW15",
-   "published": "2026-12-12T12:35:41+00:00",
-   "shorts": false,
-   "channel": "Premier League"
   },
   {
    "sport": "cricket",
