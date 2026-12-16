@@ -1,8 +1,12 @@
 {
- "seen": {},
+ "seen": {
+  "pre:cricket:India|Sri Lanka:2026-12-16": 1797406550125
+ },
  "day": "2026-12-16",
- "count": 0,
+ "count": 1,
  "used": [
+  "File:Panorama Ahmedabad Stadium.jpg",
   "File:Eden Gardens, Kolkata street view.jpg"
- ]
+ ],
+ "fail": {}
 }
