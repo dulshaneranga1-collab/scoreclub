@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T09:44:48.609Z",
+ "footballAt": "2026-12-16T10:02:15.834Z",
  "cricket": [
   {
    "st": "done",
@@ -35,20 +35,20 @@
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Gujarat",
    "a": "Saurashtra",
-   "hs": "98/2 (19)",
+   "hs": "131/3 (23)",
    "as": "286/9 (50)",
-   "note": "Gujarat need 189 runs",
+   "note": "Gujarat need 156 runs",
    "t": "LIVE"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Jammu and Kashmir",
    "a": "Mumbai",
-   "hs": "209/9 (46.3)",
-   "as": "157/3 (21)",
-   "note": "Mumbai need 53 runs",
-   "t": "LIVE"
+   "hs": "209/10 (46.3)",
+   "as": "200/3 (26.4)",
+   "note": "Mumbai need 10 runs",
+   "t": "Result"
   },
   {
    "st": "done",
@@ -96,7 +96,7 @@
    "h": "Haryana",
    "a": "Jharkhand",
    "hs": "192/10 (42.5)",
-   "as": "98/1 (22.2)",
+   "as": "4/1 (1.5)",
    "note": "Jharkhand need 95 runs",
    "t": "LIVE"
   },
@@ -105,9 +105,9 @@
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Punjab",
    "a": "Delhi",
-   "hs": "144/2 (22)",
+   "hs": "175/2 (27)",
    "as": "325/9 (50)",
-   "note": "Punjab need 182 runs",
+   "note": "Punjab need 151 runs",
    "t": "LIVE"
   },
   {
@@ -115,9 +115,9 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Assam",
    "a": "Odisha",
-   "hs": "126/1 (23.1)",
+   "hs": "155/2 (29)",
    "as": "317/6 (50)",
-   "note": "Assam need 192 runs",
+   "note": "Assam need 163 runs",
    "t": "LIVE"
   },
   {
@@ -126,8 +126,8 @@
    "h": "Uttar Pradesh",
    "a": "Kerala",
    "hs": "171/10 (40.2)",
-   "as": "108/5 (32.5)",
-   "note": "Kerala need 64 runs",
+   "as": "109/5 (33.3)",
+   "note": "Kerala need 63 runs",
    "t": "LIVE"
   },
   {
@@ -136,8 +136,8 @@
    "h": "Tripura",
    "a": "Puducherry",
    "hs": "313/6 (50)",
-   "as": "134/3 (26)",
-   "note": "Puducherry need 180 runs",
+   "as": "155/4 (28.5)",
+   "note": "Puducherry need 159 runs",
    "t": "LIVE"
   },
   {
@@ -145,9 +145,9 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Karnataka",
    "a": "Bengal",
-   "hs": "132/4 (26)",
+   "hs": "167/4 (30.1)",
    "as": "355/7 (50)",
-   "note": "Karnataka need 224 runs",
+   "note": "Karnataka need 189 runs",
    "t": "LIVE"
   },
   {
@@ -181,8 +181,8 @@
    "t": "LIVE"
   }
  ],
- "cricketAt": "2026-12-16T09:44:48.609Z",
- "updated": "2026-12-16T09:44:48.609Z",
+ "cricketAt": "2026-12-16T10:02:15.834Z",
+ "updated": "2026-12-16T10:02:15.834Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
