@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:07:44.372Z",
+ "updated": "2026-12-16T01:21:41.875Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "nfl",
+   "id": "ubYLWyxtzMs",
+   "title": "Week 15 Preview + Kurt Warner Joins | NFL Report",
+   "published": "2026-12-16T00:44:54+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
   {
    "sport": "serie-a",
    "id": "UpEhDpSThio",
@@ -280,14 +288,6 @@
    "id": "EzwCoYWxtj4",
    "title": "Every Touchdown of Week 14 | 2026 NFL Season",
    "published": "2026-12-15T04:33:19+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "6G8pZ_RmFJI",
-   "title": "Pittsburgh Steelers vs Jacksonville Jaguars Game Highlights | 2026 NFL Season Week 14",
-   "published": "2026-12-15T04:24:02+00:00",
    "shorts": false,
    "channel": "NFL"
   },
