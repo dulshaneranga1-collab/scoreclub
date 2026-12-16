@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:52:55.413Z",
+ "updated": "2026-12-16T00:07:44.372Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,22 @@
   }
  },
  "items": [
+  {
+   "sport": "serie-a",
+   "id": "UpEhDpSThio",
+   "title": "Passano I Felsinei Ai Rigori | BOLOGNA-PALERMO | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
+   "published": "2026-12-15T23:05:47+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
+   "id": "Rybb4RlxDT0",
+   "title": "Bologna Through On Penalties! | BOLOGNA-PALERMO | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
+   "published": "2026-12-15T22:48:54+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
   {
    "sport": "nfl",
    "id": "jAmHRqC3bd0",
@@ -338,14 +354,6 @@
    "published": "2026-12-14T14:15:35+00:00",
    "shorts": false,
    "channel": "FORMULA 1"
-  },
-  {
-   "sport": "serie-a",
-   "id": "swENCxI3d58",
-   "title": "LAZIO-ROMA 2-1 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
-   "published": "2026-12-14T14:00:27+00:00",
-   "shorts": false,
-   "channel": "Serie A"
   },
   {
    "sport": "f1",
