@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:18:33.453Z",
+ "updated": "2026-12-16T03:41:56.088Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,54 @@
   }
  },
  "items": [
+  {
+   "sport": "nhl",
+   "id": "N7aT2VOD1LI",
+   "title": "Lightning vs. Penguins | NHL Highlights | Dec 15, 2026",
+   "published": "2026-12-16T03:14:43+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nhl",
+   "id": "Lx7hQRLJaG0",
+   "title": "Flames vs. Sabres | NHL Highlights | Dec 15, 2026",
+   "published": "2026-12-16T03:13:12+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nhl",
+   "id": "woWYbzVd0PU",
+   "title": "Panthers vs. Bruins | NHL Highlights | Dec 15, 2026",
+   "published": "2026-12-16T03:10:55+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nhl",
+   "id": "jZTfhYa37CM",
+   "title": "Flames' Buzzer Beater forces OT where Tage Thompson ends it for Sabres!",
+   "published": "2026-12-16T03:09:57+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nhl",
+   "id": "ZOcDwm_8AOY",
+   "title": "Rangers vs. Devils | NHL Highlights | Dec 15, 2026",
+   "published": "2026-12-16T02:48:58+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nhl",
+   "id": "8EUNh2JwT5U",
+   "title": "Hurricanes vs. Blue Jackets | NHL Highlights | Dec 15, 2026",
+   "published": "2026-12-16T02:47:07+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
   {
    "sport": "serie-a",
    "id": "UpEhDpSThio",
@@ -228,46 +276,6 @@
    "channel": "NBA"
   },
   {
-   "sport": "nba",
-   "id": "OXC-sOcZkY4",
-   "title": "EXTENDED: WARRIORS at GRIZZLIES | FULL GAME HIGHLIGHTS | December 14, 2026",
-   "published": "2026-12-15T06:17:30+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nhl",
-   "id": "qsQ-AYFPs0M",
-   "title": "Canucks vs. Sharks | NHL Highlights | Dec 14, 2026",
-   "published": "2026-12-15T06:06:02+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nba",
-   "id": "yN6PbL0JWu0",
-   "title": "Devin Booker Sets the Suns’ All-Time Record for Field Goals Made!  | December 14, 2026",
-   "published": "2026-12-15T05:58:44+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "QuIw5d8OJRg",
-   "title": "Austin Reaves GOES OFF for 31 PTS & 10 AST vs Pelicans | December 14, 2026",
-   "published": "2026-12-15T05:55:07+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nhl",
-   "id": "3QARoOlPbj4",
-   "title": "Mammoth vs. Avalanche | NHL Highlights | Dec 14, 2026",
-   "published": "2026-12-15T05:06:33+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nfl",
    "id": "wndN5ZtF7KE",
    "title": "Top 15 Plays of Week 14! | 2026 NFL Season",
@@ -290,22 +298,6 @@
    "published": "2026-12-15T04:33:19+00:00",
    "shorts": false,
    "channel": "NFL"
-  },
-  {
-   "sport": "nhl",
-   "id": "LTBNZsj0mfU",
-   "title": "Oilers vs. Canadiens | NHL Highlights | Dec 14, 2026",
-   "published": "2026-12-15T03:29:59+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "FVUtpoBWaPc",
-   "title": "Panthers vs. Flyers | NHL Highlights | Dec 14, 2026",
-   "published": "2026-12-15T03:21:34+00:00",
-   "shorts": false,
-   "channel": "NHL"
   },
   {
    "sport": "la-liga",
