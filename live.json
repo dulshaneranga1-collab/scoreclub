@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T11:41:11.909Z",
+ "footballAt": "2026-12-16T12:11:38.271Z",
  "cricket": [
   {
    "st": "live",
@@ -85,9 +85,9 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Uttarakhand",
    "a": "Tamil Nadu",
-   "hs": "263/7 (46.3)",
+   "hs": "288/8 (49.4)",
    "as": "332/7 (50)",
-   "note": "Uttarakhand need 70 runs in 21 balls",
+   "note": "Uttarakhand need 45 runs in 2 balls",
    "t": "LIVE"
   },
   {
@@ -111,14 +111,14 @@
    "t": "Result"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Punjab",
    "a": "Delhi",
-   "hs": "272/5 (42)",
+   "hs": "329/5 (48.4)",
    "as": "325/9 (50)",
-   "note": "Punjab need 54 runs in 48 balls",
-   "t": "LIVE"
+   "note": "Punjab won by 5 wkts",
+   "t": "Result"
   },
   {
    "st": "done",
@@ -151,14 +151,14 @@
    "t": "Result"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Karnataka",
    "a": "Bengal",
    "hs": "348/8 (49)",
    "as": "355/7 (50)",
-   "note": "Karnataka need 8 runs in 6 balls",
-   "t": "LIVE"
+   "note": "Karnataka won by 1 run (VJD method)",
+   "t": "Result"
   },
   {
    "st": "done",
@@ -191,8 +191,8 @@
    "t": "Result"
   }
  ],
- "cricketAt": "2026-12-16T11:41:11.909Z",
- "updated": "2026-12-16T11:41:11.909Z",
+ "cricketAt": "2026-12-16T12:11:38.271Z",
+ "updated": "2026-12-16T12:11:38.271Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
