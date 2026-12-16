@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T08:44:55.056Z",
+ "footballAt": "2026-12-16T09:05:10.766Z",
  "cricket": [
   {
    "st": "done",
@@ -35,9 +35,9 @@
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Services",
    "a": "Hyderabad",
-   "hs": "39/2 (10)",
+   "hs": "45/4 (14)",
    "as": "358/7 (50)",
-   "note": "Services need 320 runs",
+   "note": "Services need 314 runs",
    "t": "LIVE"
   },
   {
@@ -45,9 +45,9 @@
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Gujarat",
    "a": "Saurashtra",
-   "hs": "54/1 (10)",
+   "hs": "70/2 (13.1)",
    "as": "286/9 (50)",
-   "note": "Gujarat need 233 runs",
+   "note": "Gujarat need 217 runs",
    "t": "LIVE"
   },
   {
@@ -65,9 +65,9 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Baroda",
    "a": "Bihar",
-   "hs": "141/3 (18.5)",
+   "hs": "178/4 (23)",
    "as": "183/10 (40.3)",
-   "note": "Baroda need 43 runs",
+   "note": "Baroda need 6 runs",
    "t": "LIVE"
   },
   {
@@ -115,9 +115,9 @@
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Punjab",
    "a": "Delhi",
-   "hs": "81/2 (9)",
+   "hs": "99/2 (14)",
    "as": "325/9 (50)",
-   "note": "Punjab need 245 runs",
+   "note": "Punjab need 227 runs",
    "t": "LIVE"
   },
   {
@@ -125,9 +125,9 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Assam",
    "a": "Odisha",
-   "hs": "74/1 (14)",
+   "hs": "83/1 (17)",
    "as": "317/6 (50)",
-   "note": "Assam need 244 runs",
+   "note": "Assam need 235 runs",
    "t": "LIVE"
   },
   {
@@ -155,9 +155,9 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Karnataka",
    "a": "Bengal",
-   "hs": "60/2 (12.5)",
+   "hs": "77/3 (17)",
    "as": "355/7 (50)",
-   "note": "Karnataka need 296 runs",
+   "note": "Karnataka need 279 runs",
    "t": "LIVE"
   },
   {
@@ -186,13 +186,13 @@
    "h": "Himachal Pradesh",
    "a": "Chandigarh",
    "hs": "242/10 (49)",
-   "as": "37/2 (5.4)",
-   "note": "Chandigarh need 206 runs",
+   "as": "79/2 (15)",
+   "note": "Chandigarh need 164 runs",
    "t": "LIVE"
   }
  ],
- "cricketAt": "2026-12-16T08:44:55.056Z",
- "updated": "2026-12-16T08:44:55.056Z",
+ "cricketAt": "2026-12-16T09:05:10.766Z",
+ "updated": "2026-12-16T09:05:10.766Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
