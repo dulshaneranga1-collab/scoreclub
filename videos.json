@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:59:53.544Z",
+ "updated": "2026-12-16T17:18:33.443Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -52,6 +52,30 @@
  },
  "items": [
   {
+   "sport": "nba",
+   "id": "G_4AszRg4rA",
+   "title": "NBA Rooks Episode 2: “Dinner With The Acuffs\"",
+   "published": "2026-12-16T17:00:26+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "ligue-1",
+   "id": "nAsgn17DTrU",
+   "title": "INTENSITÉ, EXIGENCE, TRAVAIL : DANS LA MÉTHODE VALÉRIEN ISMAËL | INSIDE EXCLUSIF",
+   "published": "2026-12-16T16:00:39+00:00",
+   "shorts": false,
+   "channel": "Ligue 1 McDonald’s"
+  },
+  {
+   "sport": "serie-a",
+   "id": "gB3U9A7Zcig",
+   "title": "CHÉ ADAMS' SCREAMER Against Inter! 🤯 | Every Angle | Serie A ENILIVE 2026/27",
+   "published": "2026-12-16T16:00:08+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
    "sport": "bundesliga",
    "id": "Ov0KE9pH-3A",
    "title": "LIVE 🔴 RB Leipzig vs. Borussia Dortmund | Matchday 14 - Bundesliga 2026/27",
@@ -92,12 +116,52 @@
    "channel": "Serie A"
   },
   {
-   "sport": "serie-a",
-   "id": "jiHi9H3rRZ0",
-   "title": "TOP GOALS ⚽️ From Serie A Round 15 | 2026/27",
-   "published": "2026-12-16T11:00:25+00:00",
+   "sport": "bundesliga",
+   "id": "FihSRn7Vw3w",
+   "title": "LIVE 🔴 SV Darmstadt 98 vs. SpVgg Greuther Fürth | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:29+00:00",
    "shorts": false,
-   "channel": "Serie A"
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "cOJnFcp9JZA",
+   "title": "LIVE 🔴 Hannover 96 vs. 1. FC Kaiserslautern | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:27+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "lwkonC8-0Ec",
+   "title": "LIVE 🔴 1. FC Heidenheim 1846 vs. Eintracht Braunschweig | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:24+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "6Y7x8VibxlY",
+   "title": "LIVE 🔴 VfL Bochum 1848 vs. 1. FC Magdeburg | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:21+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "HB0yuAbBXCk",
+   "title": "LIVE 🔴 Karlsruher SC vs. SG Dynamo Dresden | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:19+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "UHNCqZe2Gj8",
+   "title": "LIVE 🔴 FC St. Pauli vs. Hertha BSC | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:16+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
   },
   {
    "sport": "premier-league",
@@ -386,54 +450,6 @@
    "published": "2026-12-14T00:44:37+00:00",
    "shorts": false,
    "channel": "Premier League"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "nbFpyigAoxY",
-   "title": "Elversberg win BIG again! | SC PADERBORN - SV ELVERSBERG | Highlights | Matchday 13 – Bundesliga",
-   "published": "2026-12-13T23:00:34+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "HD28xBK8mGs",
-   "title": "Two Goals In TWO MINUTES | HAMBURGER SV - SCHALKE 04 | Highlights | Matchday 13 – Bundesliga 2026/27",
-   "published": "2026-12-13T23:00:28+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "DdXBz6ev0Jo",
-   "title": "Crucial Win Against 10 Men! | VFB STUTTGART - UNION BERLIN | Highlights | Matchday 13 – Bundesliga",
-   "published": "2026-12-13T23:00:19+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "jgGjM1gYg5I",
-   "title": "Moore Scores TWICE! | 1. FC KÖLN - RB LEIPZIG | Highlights | Matchday 13 – Bundesliga 2026/27",
-   "published": "2026-12-13T23:00:18+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "EsIPLYDUkKg",
-   "title": "ALL HIGHLIGHTS | BUNDESLIGA | MATCHDAY 13",
-   "published": "2026-12-13T23:00:16+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "Udhc-UZuxr0",
-   "title": "Frankfurt Fights Back! | BORUSSIA M'GLADBACH - EINTRACHT FRANKFURT | Highlights | MD 13 – Bundesliga",
-   "published": "2026-12-13T23:00:09+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
   },
   {
    "sport": "f1",
