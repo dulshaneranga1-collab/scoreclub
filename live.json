@@ -8,16 +8,16 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T11:21:14.419Z",
+ "footballAt": "2026-12-16T11:41:11.909Z",
  "cricket": [
   {
    "st": "live",
    "comp": "3rd Match · Bhutan T20I Tri-Series",
    "h": "Bahrain",
    "a": "Maldives",
-   "hs": "61/0 (7)",
+   "hs": "182/3 (20)",
    "as": "",
-   "note": "Maldives opt to bowl",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -31,24 +31,24 @@
    "t": "Result"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Services",
    "a": "Hyderabad",
-   "hs": "207/9 (48)",
+   "hs": "210/10 (49)",
    "as": "358/7 (50)",
-   "note": "Services need 152 runs in 12 balls",
-   "t": "LIVE"
+   "note": "Hyderabad won by 148 runs",
+   "t": "Result"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Gujarat",
    "a": "Saurashtra",
    "hs": "290/7 (44.1)",
    "as": "286/9 (50)",
    "note": "Gujarat won by 3 wkts",
-   "t": "LIVE"
+   "t": "Result"
   },
   {
    "st": "done",
@@ -85,20 +85,20 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Uttarakhand",
    "a": "Tamil Nadu",
-   "hs": "232/7 (44)",
+   "hs": "263/7 (46.3)",
    "as": "332/7 (50)",
-   "note": "Uttarakhand need 101 runs in 36 balls",
+   "note": "Uttarakhand need 70 runs in 21 balls",
    "t": "LIVE"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Railways",
    "a": "Andhra",
    "hs": "282/8 (50)",
-   "as": "244/3 (43)",
-   "note": "Andhra need 39 runs in 42 balls",
-   "t": "LIVE"
+   "as": "285/4 (48)",
+   "note": "Andhra won by 6 wkts",
+   "t": "Result"
   },
   {
    "st": "done",
@@ -121,14 +121,14 @@
    "t": "LIVE"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Assam",
    "a": "Odisha",
    "hs": "321/6 (49.1)",
    "as": "317/6 (50)",
    "note": "Assam won by 4 wkts",
-   "t": "LIVE"
+   "t": "Result"
   },
   {
    "st": "done",
@@ -155,44 +155,44 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Karnataka",
    "a": "Bengal",
-   "hs": "329/5 (46)",
+   "hs": "348/8 (49)",
    "as": "355/7 (50)",
-   "note": "Karnataka need 27 runs in 24 balls",
+   "note": "Karnataka need 8 runs in 6 balls",
    "t": "LIVE"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Maharashtra",
    "a": "Rajasthan",
    "hs": "338/6 (50)",
-   "as": "257/9 (48.3)",
-   "note": "Rajasthan need 82 runs in 9 balls",
-   "t": "LIVE"
+   "as": "257/10 (48.4)",
+   "note": "Maharashtra won by 81 runs",
+   "t": "Result"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Goa",
    "a": "Chhattisgarh",
-   "hs": "213/9 (48.2)",
+   "hs": "220/10 (49.2)",
    "as": "247/10 (47.3)",
-   "note": "Goa need 35 runs in 10 balls",
-   "t": "LIVE"
+   "note": "Chhattisgarh won by 27 runs",
+   "t": "Result"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Himachal Pradesh",
    "a": "Chandigarh",
    "hs": "242/10 (49)",
-   "as": "204/5 (38)",
-   "note": "Chandigarh need 39 runs in 72 balls",
-   "t": "LIVE"
+   "as": "238/5 (43)",
+   "note": "Himachal Pradesh won by 4 runs",
+   "t": "Result"
   }
  ],
- "cricketAt": "2026-12-16T11:21:14.419Z",
- "updated": "2026-12-16T11:21:14.419Z",
+ "cricketAt": "2026-12-16T11:41:11.909Z",
+ "updated": "2026-12-16T11:41:11.909Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
