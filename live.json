@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T14:00:48.760Z",
+ "footballAt": "2026-12-16T14:34:45.490Z",
  "cricket": [
   {
    "st": "done",
@@ -191,8 +191,8 @@
    "t": "Result"
   }
  ],
- "cricketAt": "2026-12-16T14:00:48.760Z",
- "updated": "2026-12-16T14:00:48.760Z",
+ "cricketAt": "2026-12-16T14:34:45.490Z",
+ "updated": "2026-12-16T14:34:45.490Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
