@@ -121,6 +121,18 @@ for (const m of L.cricket || []) {
       h: team('cricket', bat, { score: s.score, overs: s.overs }), a: team('cricket', bowl, { score: 'Yet to bat' }), note: `${bowl} need <b>${tgt} to win</b>. Can ${bat} defend it?` },
       `🏏 Innings break: ${bat} post ${s.score}${s.overs ? ` in ${s.overs}` : ''}.\n${bowl} need ${tgt} to win. Can ${bat} defend it?\n\nFollow the chase live on scoreclub.xyz\n\n${tagFor('cricket', bat, bowl)}`);
   }
+  // Missed the break (runs can be ~45 min apart): still post the target early in the chase.
+  if (m.st === 'live' && H && A && !/&/.test(`${m.hs}${m.as}`)) {
+    const mx = maxOv(m.comp), oh = parseFloat(H.overs) || 0, oa = parseFloat(A.overs) || 0;
+    const [bat, bs, chase, cs2, co] = oh >= oa ? [m.h, H, m.a, A, oa] : [m.a, A, m.h, H, oh];
+    const first = +bs.score.split('/')[0], [bw] = [+bs.score.split('/')[1]], fo = Math.max(oh, oa);
+    if (mx && co > 0 && co <= mx * 0.25 && (bw >= 10 || fo >= mx)) {
+      const tgt = first + 1, key = `brk:cricket:${id}`;
+      add(key, pr, { kind: 'brk', breakLabel: 'THE CHASE IS ON', bg: pick('cricket', key), head: `Target <span>${tgt}</span>`, comp: m.comp,
+        h: team('cricket', bat, { score: bs.score, overs: bs.overs }), a: team('cricket', chase, { score: cs2.score, overs: cs2.overs }), note: `${chase} chasing <b>${tgt}</b>. Can ${bat} defend it?` },
+        `🏏 ${bat} posted ${bs.score}. ${chase} need ${tgt} to win and the chase is under way (${cs2.score}${cs2.overs ? `, ${cs2.overs}` : ''}).\n\nFollow it live on scoreclub.xyz\n\n${tagFor('cricket', bat, chase)}`);
+    }
+  }
   if (m.st === 'done' && m.note) {
     const key = `ft:cricket:${id}`, win = (m.note.match(/^(.+?) won\b/) || [])[1];
     add(key, pr, { kind: 'ft', bg: pick('cricket', key), head: win ? `${win} <span>win!</span>` : 'Full <span>time</span>', comp: m.comp,
