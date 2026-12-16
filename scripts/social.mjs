@@ -1,0 +1,217 @@
+// ScoreClub social poster: pre-match hype, innings break / half-time, and results,
+// drawn with social/post.html and posted to the Facebook Page and Instagram.
+// Needs the GitHub secret META_PAGE_TOKEN (a Page access token). Without it, nothing is posted.
+// DRY_RUN=1 renders the images into social/out/ without posting.
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { execSync } from 'node:child_process';
+import { resolve } from 'node:path';
+
+const GRAPH = 'https://graph.facebook.com/v25.0';
+const TOKEN = process.env.META_PAGE_TOKEN || '';
+const DRY = !!process.env.DRY_RUN;
+const DAILY_CAP = 30;               // well under Instagram's limit of API posts per 24 hours
+const STATE = 'social/state.json';
+const TZ = 5.5 * 3600e3;            // the site's data writes times in Colombo time
+const now = +process.env.NOW_MS || Date.now();
+
+const D = JSON.parse(readFileSync('data.json', 'utf8'));
+const L = existsSync('live.json') ? JSON.parse(readFileSync('live.json', 'utf8')) : {};
+const firstRun = !existsSync(STATE);
+const state = firstRun ? { seen: {}, day: '', count: 0 } : JSON.parse(readFileSync(STATE, 'utf8'));
+const today = new Date(now + TZ).toISOString().slice(0, 10);
+if (state.day !== today) { state.day = today; state.count = 0; }
+// forget keys older than 4 days
+for (const [k, t] of Object.entries(state.seen)) if (now - t > 4 * 864e5) delete state.seen[k];
+
+const sport = k => (D.sports || []).find(s => s.key === k) || {};
+const lc = s => String(s || '').toLowerCase();
+const has = (list, n) => list.some(x => lc(n).includes(x));
+let LOGO = {};
+try { const m = readFileSync('index.html', 'utf8').match(/const LOGO=(\{.*?\}\});/s); if (m) LOGO = new Function('return ' + m[1])(); } catch {}
+
+// "Wed 16 Dec, 2:00 PM", "Today, 11:30 PM", "Tomorrow, 1:00 AM" (Colombo time) -> UTC ms
+const MON = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
+function when(t, ref = D.updated) {
+  const m = String(t || '').match(/(?:(Today|Tomorrow)|\w{3} (\d{1,2}) (\w{3}))(?:,\s*(\d{1,2}):(\d{2})\s*(AM|PM))?/);
+  if (!m) return null;
+  const r = new Date(new Date(ref || now).getTime() + TZ);
+  let y = r.getUTCFullYear(), mo = r.getUTCMonth(), d = r.getUTCDate();
+  if (m[1] === 'Tomorrow') d++;
+  if (!m[1]) { d = +m[2]; mo = MON[m[3]]; if (mo < r.getUTCMonth() - 6) y++; if (mo > r.getUTCMonth() + 6) y--; }
+  const h = m[4] ? (+m[4] % 12) + (m[6] === 'PM' ? 12 : 0) : 12;
+  return Date.UTC(y, mo, d, h, m[5] ? +m[5] : 0) - TZ;
+}
+
+// ---- which games count as big ----
+const NATIONS = ['sri lanka', 'india', 'australia', 'england', 'pakistan', 'south africa', 'new zealand', 'west indies', 'afghanistan', 'bangladesh'];
+const LEAGUES = /indian premier league|\bipl\b|big bash|\bbbl\b|pakistan super league|\bpsl\b|sa20|ilt20|the hundred|lanka premier league|\blpl\b|caribbean premier league|\bcpl\b|world cup|champions trophy/i;
+const nation = n => NATIONS.includes(lc(n).trim());
+function bigCricket(m) {
+  const all = `${m.h} ${m.a} ${m.comp}`;
+  if (/sri lanka/i.test(`${m.h} ${m.a}`) && !/women|under-?19|u19|\b a\b/i.test(all)) return 1;    // Sri Lanka men
+  if (/women|under-?19|u19/i.test(all) && !/world cup/i.test(m.comp)) return 0;
+  if (nation(m.h) && nation(m.a)) return 2;
+  return LEAGUES.test(m.comp) ? 3 : 0;
+}
+const CLUBS = ['arsenal', 'chelsea', 'liverpool', 'man city', 'manchester city', 'man united', 'manchester united', 'tottenham', 'spurs', 'newcastle', 'aston villa',
+  'real madrid', 'barça', 'barcelona', 'atlético', 'atletico', 'atleti', 'bayern', 'dortmund', 'leverkusen', 'psg', 'paris saint', 'inter', 'milan', 'juventus', 'napoli', 'benfica', 'porto'];
+const bigFootball = (key, h, a) => (key === 'premier-league' || key === 'champions-league') && (has(CLUBS, h) || has(CLUBS, a));
+function topOf(key, name, n) {
+  for (const g of sport(key).standings?.groups || []) {
+    const i = g.rows.findIndex(r => lc(r[0]).endsWith(lc(name)));
+    if (i > -1) return i < n;
+  }
+  return false;
+}
+const bigUS = (key, g) => key === 'nfl' ? !!g.tag : (topOf(key, g.h, 5) && topOf(key, g.a, 5));
+
+// ---- helpers for the drawing ----
+const BG = { cricket: ['p-cricket.jpg', 'p-cricket2.jpg', 'p-cball.jpg'], 'premier-league': ['p-pl.jpg'], 'champions-league': ['p-ucl.jpg'],
+  nba: ['p-nba.jpg'], nfl: ['p-nfl.jpg', 'p-nflball.jpg'], nhl: ['p-nhl.jpg'], f1: ['p-f1.jpg', 'p-f1b.jpg'] };
+const pick = (k, seed) => { const a = BG[k] || ['p-hero.jpg']; let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0; return '../' + a[h % a.length]; };
+const crest = (k, n) => (k === 'nba' || k === 'nfl' || k === 'nhl') ? LOGO[k]?.[n] : (L.crests || {})[n];
+const team = (k, n, extra = {}) => ({ name: n, ...(k !== 'cricket' && crest(k, n) ? { logo: crest(k, n) } : {}), ...extra });
+const cs = s => { const m = String(s || '').match(/^(\d+\/\d+|\d+)(?:\s*\(([\d.]+)\))?/); return m ? { score: m[1], overs: m[2] ? `${m[2]} overs` : '' } : null; };
+const TAGS = { cricket: '#Cricket #CricketLive', 'premier-league': '#PremierLeague #PL #Football', 'champions-league': '#UCL #ChampionsLeague #Football',
+  nba: '#NBA #Basketball', nfl: '#NFL #Football', nhl: '#NHL #Hockey', f1: '#F1 #Formula1' };
+const tagFor = (k, ...names) => [TAGS[k], ...names.map(n => '#' + String(n).replace(/[^A-Za-z0-9]/g, ''))].join(' ') + ' #ScoreClub';
+const mins = ms => { const m = Math.max(5, Math.round(ms / 60e3 / 5) * 5); return m >= 60 ? '1 hour' : `${m} min`; };
+
+const events = [];
+const add = (key, prio, p, caption) => { if (!state.seen[key]) events.push({ key, prio, p, caption }); };
+const PRE = 75 * 60e3;
+
+// ---- pre-match from the schedule ----
+for (const k of ['sri-lanka', 'cricket']) for (const g of sport(k).upcoming || []) {
+  const t = when(g.t), pr = bigCricket(g); if (!t || !pr) continue;
+  const left = t - now; if (left <= 0 || left > PRE) continue;
+  const key = `pre:cricket:${[g.h, g.a].sort().join('|')}:${new Date(t).toISOString().slice(0, 10)}`;
+  add(key, pr, { kind: 'pre', bg: pick('cricket', key), head: `Game on in <span>${mins(left)}</span>`, comp: g.comp, h: team('cricket', g.h), a: team('cricket', g.a), note: 'Who are you backing? Drop your prediction 👇' },
+    `🏏 ${g.h} v ${g.a} starts in ${mins(left)}!\n${g.comp}\n\nWho are you backing? Drop your prediction below 👇\nLive scores on scoreclub.xyz\n\n${tagFor('cricket', g.h, g.a)}`);
+}
+for (const k of ['premier-league', 'champions-league', 'nba', 'nfl', 'nhl']) for (const g of sport(k).upcoming || []) {
+  const t = when(g.t); if (!t) continue;
+  const left = t - now; if (left <= 0 || left > PRE) continue;
+  const big = k.includes('-') ? bigFootball(k, g.h, g.a) : bigUS(k, g); if (!big) continue;
+  const name = sport(k).name || k, key = `pre:${k}:${g.h}|${g.a}:${new Date(t).toISOString().slice(0, 10)}`;
+  const icon = { nba: '🏀', nfl: '🏈', nhl: '🏒' }[k] || '⚽';
+  add(key, k.includes('-') ? 4 : 6, { kind: 'pre', bg: pick(k, key), head: `${k === 'nfl' || k === 'nba' || k === 'nhl' ? 'Tip-off' : 'Kick-off'} in <span>${mins(left)}</span>`.replace('Tip-off', k === 'nba' ? 'Tip-off' : k === 'nhl' ? 'Puck drop' : 'Kick-off'), comp: g.tag ? `${name} · ${g.tag}` : name, h: team(k, g.h), a: team(k, g.a), note: 'Who wins this one? Tell us below 👇' },
+    `${icon} ${g.h} v ${g.a} in ${mins(left)}!\n${g.tag || name}\n\nWho wins this one? Tell us below 👇\nLive on scoreclub.xyz\n\n${tagFor(k, g.h, g.a)}`);
+}
+{ const f = sport('f1'), nx = f.next, t = nx && when(nx.t); if (t && t - now > 0 && t - now <= PRE) {
+  const race = String(nx.name).split('·')[0].trim(), key = `pre:f1:${race}:${new Date(t).getUTCFullYear()}`;
+  add(key, 2, { kind: 'pre', preLabel: 'RACE DAY', bg: pick('f1', key), head: `Lights out in <span>${mins(t - now)}</span>`, comp: nx.name, note: 'Who takes the win? Drop your podium 👇' },
+    `🏎️ Lights out in ${mins(t - now)}: the ${race}!\n\nWho takes the win? Drop your podium below 👇\nLive results on scoreclub.xyz\n\n${tagFor('f1', race)}`);
+} }
+
+// ---- live: innings break, half-time, results ----
+const maxOv = c => /t20|hundred/i.test(c) ? 20 : /odi|one-day|50/i.test(c) ? 50 : 0;
+for (const m of L.cricket || []) {
+  const pr = bigCricket(m); if (!pr || /test|first-class|4-day/i.test(m.comp)) continue;
+  const id = `${[m.h, m.a].sort().join('|')}:${today}`;
+  const H = cs(m.hs), A = cs(m.as);
+  if (m.st === 'live' && (!!H !== !!A || /innings break/i.test(m.note))) {
+    const [bat, bowl, s] = H && !A ? [m.h, m.a, H] : [m.a, m.h, A]; if (!s) continue;
+    const [r, w] = s.score.split('/').map(Number), ov = parseFloat(s.overs) || 0, mx = maxOv(m.comp);
+    if (!(w >= 10 || (mx && ov >= mx) || /innings break/i.test(m.note))) continue;
+    const tgt = r + 1, key = `brk:cricket:${id}`;
+    add(key, pr, { kind: 'brk', bg: pick('cricket', key), head: `Target <span>${tgt}</span>`, comp: m.comp,
+      h: team('cricket', bat, { score: s.score, overs: s.overs }), a: team('cricket', bowl, { score: 'Yet to bat' }), note: `${bowl} need <b>${tgt} to win</b>. Can ${bat} defend it?` },
+      `🏏 Innings break: ${bat} post ${s.score}${s.overs ? ` in ${s.overs}` : ''}.\n${bowl} need ${tgt} to win. Can ${bat} defend it?\n\nFollow the chase live on scoreclub.xyz\n\n${tagFor('cricket', bat, bowl)}`);
+  }
+  if (m.st === 'done' && m.note) {
+    const key = `ft:cricket:${id}`, win = (m.note.match(/^(.+?) won\b/) || [])[1];
+    add(key, pr, { kind: 'ft', bg: pick('cricket', key), head: win ? `${win} <span>win!</span>` : 'Full <span>time</span>', comp: m.comp,
+      h: team('cricket', m.h, H || {}), a: team('cricket', m.a, A || {}), hw: win ? win === m.h : undefined, aw: win ? win === m.a : undefined, note: m.note.replace(/by (.+)$/, 'by <b>$1</b>') },
+      `🏏 ${m.note}!\n${m.h} ${m.hs || ''} · ${m.a} ${m.as || ''}\n${m.comp}\n\nFull scorecard on scoreclub.xyz\n\n${tagFor('cricket', m.h, m.a)}`);
+  }
+}
+for (const m of L.football || []) {
+  if (!bigFootball(m.key, m.h, m.a)) continue;
+  const name = sport(m.key).name || m.key, id = `${m.key}:${m.h}|${m.a}:${String(m.utc).slice(0, 10)}`;
+  const H = team(m.key, m.h, { score: String(m.hs) }), A = team(m.key, m.a, { score: String(m.as) });
+  if (m.t === 'Half-time') {
+    const key = `brk:${id}`;
+    add(key, 4, { kind: 'brk', breakLabel: 'HALF-TIME', bg: pick(m.key, key), head: `${m.hs}–${m.as} at <span>the break</span>`, comp: name, h: H, a: A, note: m.hs === m.as ? 'All to play for in the second half.' : `${m.hs > m.as ? m.h : m.a} lead at the break.` },
+      `⚽ HT: ${m.h} ${m.hs}–${m.as} ${m.a}\n${name}\n\nSecond half coming up. Live on scoreclub.xyz\n\n${tagFor(m.key, m.h, m.a)}`);
+  }
+  if (m.st === 'done') {
+    const key = `ft:${id}`, w = m.hs > m.as ? m.h : m.as > m.hs ? m.a : '';
+    add(key, 4, { kind: 'ft', ftLabel: 'FULL TIME', bg: pick(m.key, key), head: w ? `${w} <span>win!</span>` : `Honours <span>even</span>`, comp: name, h: H, a: A, hw: w ? w === m.h : undefined, aw: w ? w === m.a : undefined, note: `${m.h} <b>${m.hs}–${m.as}</b> ${m.a}` },
+      `⚽ FT: ${m.h} ${m.hs}–${m.as} ${m.a}\n${name}\n\nAll the results and tables on scoreclub.xyz\n\n${tagFor(m.key, m.h, m.a)}`);
+  }
+}
+// US results arrive with the twice-daily update
+for (const k of ['nba', 'nfl', 'nhl']) for (const g of sport(k).results || []) {
+  const t = when(g.t); if (!t || now - t > 14 * 3600e3 || !bigUS(k, g)) continue;
+  const key = `ft:${k}:${g.h}|${g.a}:${new Date(t).toISOString().slice(0, 10)}`, w = g.hs > g.as ? g.h : g.a, l = w === g.h ? g.a : g.h;
+  const icon = { nba: '🏀', nfl: '🏈', nhl: '🏒' }[k], name = sport(k).name || k.toUpperCase();
+  add(key, 6, { kind: 'ft', ftLabel: 'FINAL', bg: pick(k, key), head: `${w} <span>win!</span>`, comp: g.tag ? `${name} · ${g.tag}` : name,
+    h: team(k, g.h, { score: String(g.hs) }), a: team(k, g.a, { score: String(g.as) }), hw: w === g.h, aw: w === g.a, note: `${w} beat ${l} <b>${Math.max(g.hs, g.as)}–${Math.min(g.hs, g.as)}</b>.` },
+    `${icon} Final: ${g.h} ${g.hs}–${g.as} ${g.a}\n${g.tag || name}\n\nScores and standings on scoreclub.xyz\n\n${tagFor(k, g.h, g.a)}`);
+}
+{ const r = sport('f1').race, t = r && when(r.t); if (r?.rows?.length && t && now - t < 36 * 3600e3) {
+  const race = String(r.name).split('·')[0].trim(), key = `ft:f1:${r.id || race}`, w = r.rows[0];
+  add(key, 2, { kind: 'ft', ftLabel: 'RACE RESULT', bg: pick('f1', key), head: `${String(w[0]).split(' ').pop()} <span>wins!</span>`, comp: r.name, rows: r.rows.slice(0, 3), note: `${w[0]} wins the ${race}.` },
+    `🏁 ${w[0]} wins the ${race}!\n🥇 ${r.rows[0][0]} (${r.rows[0][1]})\n🥈 ${r.rows[1]?.[0]} (${r.rows[1]?.[1]})\n🥉 ${r.rows[2]?.[0]} (${r.rows[2]?.[1]})\n\nFull results on scoreclub.xyz\n\n${tagFor('f1', race)}`);
+} }
+
+// ---- first run, or no token: remember what is out there without posting it ----
+const save = () => { mkdirSync('social', { recursive: true }); writeFileSync(STATE, JSON.stringify(state, null, 1)); };
+if (firstRun || (!TOKEN && !DRY)) {
+  events.forEach(e => state.seen[e.key] = now); save();
+  console.log(firstRun ? `First run: noted ${events.length} current events, posting from the next one.` : `No META_PAGE_TOKEN: noted ${events.length} events without posting.`);
+  process.exit(0);
+}
+if (!events.length) { save(); console.log('No social posts due'); process.exit(0); }
+events.sort((a, b) => a.prio - b.prio);
+
+// ---- draw ----
+let pw; try { pw = await import('playwright-core'); } catch { execSync('npm i --no-save --silent playwright-core@1', { stdio: 'inherit' }); pw = await import('playwright-core'); }
+const exe = process.env.CHROME_PATH || ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'].find(existsSync);
+const browser = await pw.chromium.launch({ executablePath: exe });
+const page = await browser.newPage({ viewport: { width: 1080, height: 1350 } });
+await page.goto('file://' + resolve('social/post.html'));
+
+async function gfetch(path, opts = {}) {
+  const r = await fetch(GRAPH + path, { ...opts, signal: AbortSignal.timeout(60000) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.error) throw new Error(`${path.split('?')[0]}: ${j.error?.message || r.status}`);
+  return j;
+}
+let me = null;
+for (const e of events) {
+  if (state.count >= DAILY_CAP && e.prio > 1) { console.log('Daily cap reached, skipping', e.key); state.seen[e.key] = now; continue; }
+  await page.evaluate(p => window.draw(p), e.p);
+  await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))]));
+  await page.waitForTimeout(300);
+  const jpg = await page.screenshot({ type: 'jpeg', quality: 92 });
+  state.seen[e.key] = now;
+  if (DRY) { mkdirSync('social/out', { recursive: true }); writeFileSync(`social/out/${e.key.replace(/[^\w-]+/g, '_')}.jpg`, jpg); console.log('Drew', e.key); continue; }
+  try {
+    me ||= await gfetch(`/me?fields=id,name,instagram_business_account&access_token=${encodeURIComponent(TOKEN)}`);
+    const fd = new FormData();
+    fd.append('source', new Blob([jpg], { type: 'image/jpeg' }), 'post.jpg');
+    fd.append('message', e.caption); fd.append('access_token', TOKEN);
+    const ph = await gfetch(`/${me.id}/photos`, { method: 'POST', body: fd });
+    console.log('Facebook posted', e.key, ph.post_id || ph.id);
+    state.count++;
+    const ig = me.instagram_business_account?.id;
+    if (ig) {
+      const img = await gfetch(`/${ph.id}?fields=images&access_token=${encodeURIComponent(TOKEN)}`);
+      const url = (img.images || []).sort((a, b) => b.width - a.width)[0]?.source;
+      const q = new URLSearchParams({ image_url: url, caption: e.caption, access_token: TOKEN });
+      const c = await gfetch(`/${ig}/media`, { method: 'POST', body: q });
+      for (let i = 0; i < 12; i++) {
+        const st = await gfetch(`/${c.id}?fields=status_code&access_token=${encodeURIComponent(TOKEN)}`);
+        if (st.status_code === 'FINISHED') break;
+        if (st.status_code === 'ERROR') throw new Error('Instagram could not process the image');
+        await new Promise(r => setTimeout(r, 5000));
+      }
+      const pub = await gfetch(`/${ig}/media_publish`, { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: TOKEN }) });
+      console.log('Instagram posted', e.key, pub.id);
+    } else console.log('No Instagram account linked to the Page yet, Facebook only');
+  } catch (err) { console.log('Post failed for', e.key, '-', err.message); }
+}
+await browser.close();
+save();

@@ -12,7 +12,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,16 +25,20 @@ jobs:
           CRICKETDATA_KEY: ${{ secrets.CRICKETDATA_KEY }}
       - name: Fetch official highlight videos
         run: node scripts/videos.mjs || echo "Videos skipped"
+      - name: Post match updates to Facebook and Instagram
+        run: node scripts/social.mjs || echo "Social posts skipped"
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
       - name: Write plain-HTML summary for search engines
         run: node scripts/prerender.mjs || echo "Prerender skipped"
       - name: Publish if changed
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -z "$(git status --porcelain live.json videos.json index.html)" ]; then echo "Nothing new"; exit 0; fi
+          if [ -z "$(git status --porcelain live.json videos.json index.html social/state.json)" ]; then echo "Nothing new"; exit 0; fi
           git config user.name "ScoreClub bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add live.json videos.json index.html
+          git add live.json videos.json index.html social/state.json
           git commit -m "Live scores and videos"
           git pull --rebase
           git push
