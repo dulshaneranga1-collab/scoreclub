@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { resolve } from 'node:path';
 
-const GRAPH = 'https://graph.facebook.com/v25.0';
+const GRAPH = 'https://graph.facebook.com/v27.0';
 const TOKEN = process.env.META_PAGE_TOKEN || '';
 const DRY = !!process.env.DRY_RUN;
 const DAILY_CAP = 30;               // well under Instagram's limit of API posts per 24 hours
@@ -177,7 +177,7 @@ const VENUE = {
   pakistan: ['Gaddafi Stadium', 'National Stadium Karachi', 'Rawalpindi Cricket Stadium'], 'new zealand': ['Eden Park cricket', 'Basin Reserve', 'Hagley Oval'], 'south africa': ['Wanderers Stadium', 'Newlands Cricket Ground', 'Kingsmead'],
   'west indies': ['Kensington Oval', "Queen's Park Oval"], bangladesh: ['Sher-e-Bangla National Cricket Stadium'], afghanistan: ['Sharjah Cricket Stadium'],
   arsenal: ['Emirates Stadium'], chelsea: ['Stamford Bridge stadium'], liverpool: ['Anfield'], 'man city': ['City of Manchester Stadium'], 'manchester city': ['City of Manchester Stadium'], 'man united': ['Old Trafford football'], 'manchester united': ['Old Trafford football'],
-  tottenham: ['Tottenham Hotspur Stadium'], newcastle: ["St James' Park"], 'aston villa': ['Villa Park'], 'real madrid': ['Santiago Bernabéu Stadium'], 'barça': ['Camp Nou'], barcelona: ['Camp Nou'],
+  tottenham: ['Tottenham Hotspur Stadium'], newcastle: ["St James' Park"], 'aston villa': ['Villa Park'], 'real madrid': ['Estadio Santiago Bernabéu', 'Santiago Bernabéu Stadium'], 'barça': ['Camp Nou'], barcelona: ['Camp Nou'],
   'atlético': ['Metropolitano Stadium'], 'atleti': ['Metropolitano Stadium'], bayern: ['Allianz Arena'], dortmund: ['Westfalenstadion'], leverkusen: ['BayArena'], psg: ['Parc des Princes'], 'paris saint': ['Parc des Princes'],
   inter: ['San Siro'], milan: ['San Siro'], juventus: ['Juventus Stadium'], napoli: ['Stadio Diego Armando Maradona'], benfica: ['Estádio da Luz'], porto: ['Estádio do Dragão'] };
 const venueQs = names => names.flatMap(n => { if (/grand prix/i.test(n)) return [n + ' Formula One']; const k = Object.keys(VENUE).find(x => lc(n).replace(/\s+women$/, '') === x || lc(n).includes(x)); return k ? VENUE[k] : []; });
