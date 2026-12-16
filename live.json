@@ -8,17 +8,27 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T12:45:57.653Z",
+ "footballAt": "2026-12-16T13:21:41.828Z",
  "cricket": [
   {
-   "st": "live",
+   "st": "done",
+   "comp": "4th Match · Bhutan T20I Tri-Series",
+   "h": "Bahrain",
+   "a": "Bhutan",
+   "hs": "108/7 (19.1)",
+   "as": "104/10 (19.4)",
+   "note": "Bahrain won by 3 wkts",
+   "t": "Result"
+  },
+  {
+   "st": "done",
    "comp": "3rd Match · Bhutan T20I Tri-Series",
    "h": "Bahrain",
    "a": "Maldives",
    "hs": "182/3 (20)",
-   "as": "",
-   "note": "Innings Break",
-   "t": "LIVE"
+   "as": "166/10 (19.4)",
+   "note": "Bahrain won by 16 runs",
+   "t": "Result"
   },
   {
    "st": "done",
@@ -81,14 +91,14 @@
    "t": "Result"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Uttarakhand",
    "a": "Tamil Nadu",
-   "hs": "288/8 (49.4)",
+   "hs": "289/8 (50)",
    "as": "332/7 (50)",
-   "note": "Uttarakhand need 45 runs in 2 balls",
-   "t": "LIVE"
+   "note": "Tamil Nadu won by 43 runs",
+   "t": "Result"
   },
   {
    "st": "done",
@@ -186,13 +196,13 @@
    "h": "Himachal Pradesh",
    "a": "Chandigarh",
    "hs": "242/10 (49)",
-   "as": "238/5 (43)",
-   "note": "Himachal Pradesh won by 4 runs",
+   "as": "244/5 (43)",
+   "note": "Chandigarh won by 5 wkts",
    "t": "Result"
   }
  ],
- "cricketAt": "2026-12-16T12:45:57.653Z",
- "updated": "2026-12-16T12:45:57.653Z",
+ "cricketAt": "2026-12-16T13:21:41.828Z",
+ "updated": "2026-12-16T13:21:41.828Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
