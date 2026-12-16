@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:15:21.950Z",
+ "updated": "2026-12-16T10:26:46.673Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "nba",
+   "id": "c7hNG3kjfdQ",
+   "title": "NBA's Nightly Recap | December 15, 2026",
+   "published": "2026-12-16T09:22:24+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
   {
    "sport": "nba",
    "id": "hbsKKP82kXg",
@@ -276,6 +284,14 @@
    "channel": "Serie A"
   },
   {
+   "sport": "serie-a",
+   "id": "ygW1ZQFh_50",
+   "title": "🦅 GOAL SERIE A | Zaccagni DECIDES the DERBY! | Goal Collection | Round 15 | Serie A 2026/27",
+   "published": "2026-12-15T10:00:12+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
    "sport": "nfl",
    "id": "wndN5ZtF7KE",
    "title": "Top 15 Plays of Week 14! | 2026 NFL Season",
@@ -312,14 +328,6 @@
    "id": "irTuvFKMtnk",
    "title": "Absolute Scenes in Turin | JUVENTUS-MONZA | HIGHLIGHTS | Serie A 2026/27",
    "published": "2026-12-14T22:21:03+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
-   "id": "HMmq3-IwRtE",
-   "title": "La Dea End Winless Run At Home | ATALANTA-GENOA | HIGHLIGHTS | Serie A 2026/27",
-   "published": "2026-12-14T20:11:14+00:00",
    "shorts": false,
    "channel": "Serie A"
   },
