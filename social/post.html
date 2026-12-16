@@ -16,7 +16,7 @@ body{width:1080px;height:1350px;overflow:hidden;background:#0B1120;font-family:I
 .comp{font:600 32px IN;color:#cdd6ea;margin-top:18px}
 .mt{position:absolute;top:815px;left:60px;right:60px;display:grid;grid-template-columns:1fr 150px 1fr;align-items:start;text-align:center}
 .tm .b{width:120px;height:120px;margin:0 auto;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.18);font:800 italic 54px BC}
-.tm .b img{width:86px;height:86px;object-fit:contain}
+.tm .b img.fl{width:100%;height:100%;object-fit:cover;border-radius:50%}.tm .b:has(.fl){border-color:rgba(255,255,255,.35)}.tm .b img{width:86px;height:86px;object-fit:contain}
 .tm .n{font:800 italic 56px/1 BC;margin-top:16px;text-transform:uppercase}
 .tm .s{font:800 50px IN;margin-top:10px;color:#CCFF00}.tm .o{font:600 30px IN;color:#9fb0cf;margin-top:6px}
 .tm.lose .s{color:#fff}
@@ -29,7 +29,7 @@ body{width:1080px;height:1350px;overflow:hidden;background:#0B1120;font-family:I
 </style></head><body><div id="bg"></div><div class="sh"></div><div id="root"></div>
 <script>
 const CODE={'sri lanka':'SL','india':'IND','australia':'AUS','england':'ENG','pakistan':'PAK','new zealand':'NZ','south africa':'SA','west indies':'WI','bangladesh':'BAN','afghanistan':'AFG','zimbabwe':'ZIM','ireland':'IRE'};const ini=n=>{const k=n.toLowerCase();if(CODE[k])return CODE[k];const w=n.split(/\s+/);return (w.length>1?w.map(x=>x[0]).join(''):n.slice(0,3)).slice(0,3).toUpperCase()};
-function team(t,w){return `<div class="tm ${w===false?'lose':''}"><div class="b">${t.logo?`<img src="${t.logo}">`:ini(t.name)}</div><div class="n">${t.name}</div>${t.score?`<div class="s">${t.score}</div>`:''}${t.overs?`<div class="o">${t.overs}</div>`:''}</div>`}
+function team(t,w){return `<div class="tm ${w===false?'lose':''}"><div class="b">${t.flag?`<img class="fl" src="${t.flag}">`:t.logo?`<img src="${t.logo}">`:ini(t.name)}</div><div class="n">${t.name}</div>${t.score?`<div class="s">${t.score}</div>`:''}${t.overs?`<div class="o">${t.overs}</div>`:''}</div>`}
 window.draw=function(p){document.fonts&&document.fonts.ready;
  document.getElementById('bg').style.backgroundImage=`url(${p.bg})`;
  const pill={pre:[p.preLabel||'MATCH DAY',''],brk:[p.breakLabel||'INNINGS BREAK','live'],ft:[p.ftLabel||'RESULT','ft']}[p.kind];

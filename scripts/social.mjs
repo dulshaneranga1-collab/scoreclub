@@ -70,7 +70,8 @@ const BG = { cricket: ['p-cricket.jpg', 'p-cricket2.jpg', 'p-cball.jpg'], 'premi
   nba: ['p-nba.jpg'], nfl: ['p-nfl.jpg', 'p-nflball.jpg'], nhl: ['p-nhl.jpg'], f1: ['p-f1.jpg', 'p-f1b.jpg'] };
 const pick = (k, seed) => { const a = BG[k] || ['p-hero.jpg']; let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0; return '../' + a[h % a.length]; };
 const crest = (k, n) => (k === 'nba' || k === 'nfl' || k === 'nhl') ? LOGO[k]?.[n] : (L.crests || {})[n];
-const team = (k, n, extra = {}) => ({ name: n, ...(k !== 'cricket' && crest(k, n) ? { logo: crest(k, n) } : {}), ...extra });
+const flag = n => { const f = lc(n).replace(/\s+women$/, '').trim().replace(/\s+/g, '-') + '.svg'; return existsSync(f) ? '../' + f : null; };
+const team = (k, n, extra = {}) => ({ name: n, ...(k === 'cricket' ? (flag(n) ? { flag: flag(n) } : {}) : crest(k, n) ? { logo: crest(k, n) } : {}), ...extra });
 const cs = s => { const m = String(s || '').match(/^(\d+\/\d+|\d+)(?:\s*\(([\d.]+)\))?/); return m ? { score: m[1], overs: m[2] ? `${m[2]} overs` : '' } : null; };
 const TAGS = { cricket: '#Cricket #CricketLive', 'premier-league': '#PremierLeague #PL #Football', 'champions-league': '#UCL #ChampionsLeague #Football',
   nba: '#NBA #Basketball', nfl: '#NFL #Football', nhl: '#NHL #Hockey', f1: '#F1 #Formula1' };
