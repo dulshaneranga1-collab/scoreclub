@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T13:41:13.425Z",
+ "footballAt": "2026-12-16T14:00:48.760Z",
  "cricket": [
   {
    "st": "done",
@@ -85,9 +85,9 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Uttarakhand",
    "a": "Tamil Nadu",
-   "hs": "289/8 (50)",
+   "hs": "290/8 (50)",
    "as": "332/7 (50)",
-   "note": "Tamil Nadu won by 43 runs",
+   "note": "Tamil Nadu won by 42 runs",
    "t": "Result"
   },
   {
@@ -191,8 +191,8 @@
    "t": "Result"
   }
  ],
- "cricketAt": "2026-12-16T13:41:13.425Z",
- "updated": "2026-12-16T13:41:13.425Z",
+ "cricketAt": "2026-12-16T14:00:48.760Z",
+ "updated": "2026-12-16T14:00:48.760Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
