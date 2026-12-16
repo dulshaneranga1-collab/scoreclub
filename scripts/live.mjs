@@ -47,7 +47,7 @@ if (FD) {
 }
 
 // Cricket: at most one call every 15 minutes, to stay inside 100 calls a day.
-if (CD && (!prev.cricketAt || now - new Date(prev.cricketAt) >= 14.5 * 60e3)) {
+if (CD && (!prev.cricketAt || now - new Date(prev.cricketAt) >= 15.5 * 60e3)) {
   try {
     const j = await getJSON(`https://api.cricapi.com/v1/currentMatches?apikey=${encodeURIComponent(CD)}&offset=0`);
     if (j.status !== 'success') throw new Error(j.reason || j.status);

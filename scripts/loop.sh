@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Runs the live update about every 5 minutes for ~55 minutes, so scores and social posts
+# stay timely even though GitHub only starts scheduled runs every 30-60 minutes.
+git config user.name "ScoreClub bot"
+git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+ROUNDS=${ROUNDS:-11}
+for i in $(seq 1 "$ROUNDS"); do
+  echo "::group::Round $i ($(date -u +%H:%M) UTC)"
+  git pull -q --rebase || { git rebase --abort 2>/dev/null; git reset -q --hard origin/main; }
+  node scripts/live.mjs || echo "Live scores skipped"
+  if [ "$i" = 1 ] || [ "$i" = 7 ]; then node scripts/videos.mjs || echo "Videos skipped"; fi
+  node scripts/social.mjs || echo "Social posts skipped"
+  node scripts/prerender.mjs || echo "Prerender skipped"
+  if [ -n "$(git status --porcelain live.json videos.json index.html social/state.json)" ]; then
+    git add live.json videos.json index.html social/state.json
+    git commit -qm "Live scores and videos"
+    for t in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+    gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null 2>&1 || echo "Pages build request skipped"
+  else echo "Nothing new"; fi
+  echo "::endgroup::"
+  [ "$i" -lt "$ROUNDS" ] && sleep 290
+done
