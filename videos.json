@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:21:41.875Z",
+ "updated": "2026-12-16T02:18:33.453Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -52,20 +52,20 @@
  },
  "items": [
   {
+   "sport": "serie-a",
+   "id": "UpEhDpSThio",
+   "title": "Passano I Felsinei Ai Rigori | BOLOGNA-PALERMO | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
+   "published": "2026-12-16T01:59:06+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
    "sport": "nfl",
    "id": "ubYLWyxtzMs",
    "title": "Week 15 Preview + Kurt Warner Joins | NFL Report",
    "published": "2026-12-16T00:44:54+00:00",
    "shorts": false,
    "channel": "NFL"
-  },
-  {
-   "sport": "serie-a",
-   "id": "UpEhDpSThio",
-   "title": "Passano I Felsinei Ai Rigori | BOLOGNA-PALERMO | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
-   "published": "2026-12-15T23:05:47+00:00",
-   "shorts": false,
-   "channel": "Serie A"
   },
   {
    "sport": "serie-a",
@@ -245,17 +245,17 @@
   },
   {
    "sport": "nba",
-   "id": "QuIw5d8OJRg",
-   "title": "Austin Reaves GOES OFF for 31 PTS & 10 AST vs Pelicans | December 14, 2026",
-   "published": "2026-12-15T05:55:07+00:00",
+   "id": "yN6PbL0JWu0",
+   "title": "Devin Booker Sets the Suns’ All-Time Record for Field Goals Made!  | December 14, 2026",
+   "published": "2026-12-15T05:58:44+00:00",
    "shorts": false,
    "channel": "NBA"
   },
   {
    "sport": "nba",
-   "id": "oCJ2zlMeXH8",
-   "title": "PELICANS at LAKERS | FULL GAME HIGHLIGHTS | December 14, 2026",
-   "published": "2026-12-15T05:51:33+00:00",
+   "id": "QuIw5d8OJRg",
+   "title": "Austin Reaves GOES OFF for 31 PTS & 10 AST vs Pelicans | December 14, 2026",
+   "published": "2026-12-15T05:55:07+00:00",
    "shorts": false,
    "channel": "NBA"
   },
