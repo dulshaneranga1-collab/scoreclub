@@ -167,6 +167,35 @@ if (firstRun || (!TOKEN && !DRY)) {
 if (!events.length) { save(); console.log('No social posts due'); process.exit(0); }
 events.sort((a, b) => a.prio - b.prio);
 
+// ---- fresh free-licence photos from Wikimedia Commons ----
+const Q = { cricket: ['cricket stadium', 'cricket match floodlights', 'Twenty20 cricket match', 'One Day International cricket match', 'cricket ground crowd', 'cricket batsman shot'],
+  'premier-league': ['Premier League match stadium', 'football stadium England crowd', 'Premier League football match'], 'champions-league': ['UEFA Champions League match', 'football stadium night match', 'European football stadium crowd'],
+  nba: ['NBA basketball game arena', 'basketball game arena crowd'], nfl: ['NFL game stadium', 'American football game stadium'], nhl: ['NHL ice hockey game', 'ice hockey arena game'], f1: ['Formula One car Grand Prix', 'Formula 1 race cars track'] };
+const OKLIC = /^(cc0|public domain|cc by(-sa)? [\d.]+)/i, BAD = /logo|map|svg|diagram|portrait|signature|statue|ticket|\b1[89]\d\d\b|\b19[0-8]\d\b/i;
+const strip = h => String(h || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+state.used ||= [];
+async function photo(k, seed) {
+  const qs = Q[k] || Q.cricket; let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  for (let i = 0; i < qs.length; i++) {
+    const q = qs[(h + i) % qs.length];
+    try {
+      const u = 'https://commons.wikimedia.org/w/api.php?' + new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${q} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '40',
+        prop: 'imageinfo', iiprop: 'url|size|extmetadata', iiurlwidth: '1600' });
+      const r = await fetch(u, { headers: { 'User-Agent': 'ScoreClubBot/1.0 (https://scoreclub.xyz; scoreclubhelp@gmail.com)' }, signal: AbortSignal.timeout(20000) });
+      const pages = Object.values((await r.json()).query?.pages || {});
+      const ok = pages.map(p => ({ t: p.title, i: p.imageinfo?.[0] })).filter(({ t, i }) => i && i.width >= 1400 && i.width > i.height * 1.15 && !BAD.test(t)
+        && OKLIC.test(i.extmetadata?.LicenseShortName?.value || '') && !state.used.includes(t) && /\.jpe?g$/i.test(t));
+      if (!ok.length) continue;
+      const c = ok[h % ok.length], m = c.i.extmetadata;
+      state.used = [c.t, ...state.used].slice(0, 300);
+      const by = strip(m.Artist?.value).slice(0, 60) || 'Wikimedia Commons';
+      return { url: c.i.thumburl || c.i.url, credit: `${by} · ${m.LicenseShortName.value}`, caption: `📷 ${by}, ${m.LicenseShortName.value}, via Wikimedia Commons` };
+    } catch (e) { console.log('Photo search failed:', e.message); }
+  }
+  return null;
+}
+const sportOf = key => key.split(':')[1];
+
 // ---- draw ----
 let pw; try { pw = await import('playwright-core'); } catch { execSync('npm i --no-save --silent playwright-core@1', { stdio: 'inherit' }); pw = await import('playwright-core'); }
 const exe = process.env.CHROME_PATH || ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'].find(existsSync);
@@ -183,6 +212,8 @@ async function gfetch(path, opts = {}) {
 let me = null;
 for (const e of events) {
   if (state.count >= DAILY_CAP && e.prio > 1) { console.log('Daily cap reached, skipping', e.key); state.seen[e.key] = now; continue; }
+  const ph = DRY && process.env.LOCAL_PHOTOS ? null : await photo(sportOf(e.key), e.key);
+  if (ph) { e.p.bg = ph.url; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
   await page.evaluate(p => window.draw(p), e.p);
   await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))]));
   await page.waitForTimeout(300);
@@ -194,12 +225,12 @@ for (const e of events) {
     const fd = new FormData();
     fd.append('source', new Blob([jpg], { type: 'image/jpeg' }), 'post.jpg');
     fd.append('message', e.caption); fd.append('access_token', TOKEN);
-    const ph = await gfetch(`/${me.id}/photos`, { method: 'POST', body: fd });
-    console.log('Facebook posted', e.key, ph.post_id || ph.id);
+    const fb = await gfetch(`/${me.id}/photos`, { method: 'POST', body: fd });
+    console.log('Facebook posted', e.key, fb.post_id || fb.id);
     state.count++;
     const ig = me.instagram_business_account?.id;
     if (ig) {
-      const img = await gfetch(`/${ph.id}?fields=images&access_token=${encodeURIComponent(TOKEN)}`);
+      const img = await gfetch(`/${fb.id}?fields=images&access_token=${encodeURIComponent(TOKEN)}`);
       const url = (img.images || []).sort((a, b) => b.width - a.width)[0]?.source;
       const q = new URLSearchParams({ image_url: url, caption: e.caption, access_token: TOKEN });
       const c = await gfetch(`/${ig}/media`, { method: 'POST', body: q });

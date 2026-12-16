@@ -4,7 +4,8 @@
 @font-face{font-family:IN;font-weight:800;src:url(fonts/in800.woff2)}
 *{margin:0;box-sizing:border-box}
 body{width:1080px;height:1350px;overflow:hidden;background:#0B1120;font-family:IN;color:#fff;position:relative}
-#bg{position:absolute;left:0;right:0;top:0;height:800px;background:center/cover}
+#bg{position:absolute;left:0;top:0;width:1080px;height:800px;object-fit:cover}
+.cred{position:absolute;top:772px;right:24px;font:600 15px IN;color:rgba(255,255,255,.6);max-width:700px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sh{position:absolute;left:0;right:0;top:0;height:800px;background:linear-gradient(180deg,rgba(11,17,32,.55) 0%,rgba(11,17,32,0) 22%,rgba(11,17,32,0) 50%,rgba(11,17,32,.85) 86%,#0B1120 100%)}
 .top{position:absolute;top:64px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center}
 .top img{height:58px}
@@ -26,18 +27,19 @@ body{width:1080px;height:1350px;overflow:hidden;background:#0B1120;font-family:I
 .rows{position:absolute;top:800px;left:110px;right:110px}.rows div{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:16px 0;border-bottom:2px solid rgba(255,255,255,.1);font:600 36px IN}.rows i{font:800 italic 48px BC;color:#CCFF00;font-style:italic}.rows small{font:600 28px IN;color:#9fb0cf;display:block}.rows span{font:700 30px IN;color:#cdd6ea}
 .foot{position:absolute;bottom:48px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;font:600 28px IN;color:#9fb0cf}
 .foot .u{font:800 italic 46px BC;color:#0B1120;background:#CCFF00;padding:6px 30px;border-radius:99px}
-</style></head><body><div id="bg"></div><div class="sh"></div><div id="root"></div>
+</style></head><body><img id="bg" alt=""><div class="sh"></div><div id="root"></div>
 <script>
 const CODE={'sri lanka':'SL','india':'IND','australia':'AUS','england':'ENG','pakistan':'PAK','new zealand':'NZ','south africa':'SA','west indies':'WI','bangladesh':'BAN','afghanistan':'AFG','zimbabwe':'ZIM','ireland':'IRE'};const ini=n=>{const k=n.toLowerCase();if(CODE[k])return CODE[k];const w=n.split(/\s+/);return (w.length>1?w.map(x=>x[0]).join(''):n.slice(0,3)).slice(0,3).toUpperCase()};
 function team(t,w){return `<div class="tm ${w===false?'lose':''}"><div class="b">${t.flag?`<img class="fl" src="${t.flag}">`:t.logo?`<img src="${t.logo}">`:ini(t.name)}</div><div class="n">${t.name}</div>${t.score?`<div class="s">${t.score}</div>`:''}${t.overs?`<div class="o">${t.overs}</div>`:''}</div>`}
 window.draw=function(p){document.fonts&&document.fonts.ready;
- document.getElementById('bg').style.backgroundImage=`url(${p.bg})`;
+ document.getElementById('bg').src=p.bg;
  const pill={pre:[p.preLabel||'MATCH DAY',''],brk:[p.breakLabel||'INNINGS BREAK','live'],ft:[p.ftLabel||'RESULT','ft']}[p.kind];
  document.getElementById('root').innerHTML=`
  <div class="top"><img src="logo-white.png"><div class="pill ${pill[1]}">${pill[0]}</div></div>
  <div class="kick"><h1>${p.head}</h1><div class="comp">${p.comp}</div></div>
  ${p.rows?`<div class="rows">${p.rows.map((r,i)=>`<div><i>${i+1}</i><b>${r[0]}<small>${r[1]}</small></b><span>${r[2]}</span></div>`).join('')}</div>`:p.h?`<div class="mt">${team(p.h,p.hw)}<div class="vs">${p.kind==='pre'?'VS':'–'}</div>${team(p.a,p.aw)}</div>`:''}
  <div class="note">${p.note}</div>
+ ${p.credit?`<div class="cred">📷 ${p.credit}</div>`:''}
  <div class="foot"><span>Follow @scoreclublive</span><span class="u">scoreclub.xyz</span></div>`;
 }
 </script></body></html>
