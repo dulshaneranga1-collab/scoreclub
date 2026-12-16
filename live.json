@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T06:51:13.700Z",
+ "footballAt": "2026-12-16T07:29:24.493Z",
  "cricket": [
   {
    "st": "done",
@@ -36,8 +36,8 @@
    "h": "Services",
    "a": "Hyderabad",
    "hs": "",
-   "as": "292/4 (42.5)",
-   "note": "Services opt to bowl",
+   "as": "358/7 (50)",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -46,8 +46,8 @@
    "h": "Gujarat",
    "a": "Saurashtra",
    "hs": "",
-   "as": "238/5 (44.2)",
-   "note": "Gujarat opt to bowl",
+   "as": "286/9 (50)",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -55,7 +55,7 @@
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Jammu and Kashmir",
    "a": "Mumbai",
-   "hs": "203/8 (45.1)",
+   "hs": "209/8 (46.2)",
    "as": "",
    "note": "Mumbai opt to bowl",
    "t": "LIVE"
@@ -65,9 +65,9 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Baroda",
    "a": "Bihar",
-   "hs": "8/0 (2)",
+   "hs": "41/1 (6)",
    "as": "183/10 (40.3)",
-   "note": "Baroda need 176 runs",
+   "note": "Baroda need 143 runs",
    "t": "LIVE"
   },
   {
@@ -76,8 +76,8 @@
    "h": "Madhya Pradesh",
    "a": "Vidarbha",
    "hs": "",
-   "as": "214/5 (44)",
-   "note": "Madhya Pradesh opt to bowl",
+   "as": "277/9 (50)",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -86,7 +86,7 @@
    "h": "Uttarakhand",
    "a": "Tamil Nadu",
    "hs": "",
-   "as": "261/3 (41)",
+   "as": "332/7 (50)",
    "note": "Uttarakhand opt to bowl",
    "t": "LIVE"
   },
@@ -95,7 +95,7 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Railways",
    "a": "Andhra",
-   "hs": "148/4 (31)",
+   "hs": "212/5 (41.3)",
    "as": "",
    "note": "Andhra opt to bowl",
    "t": "LIVE"
@@ -105,9 +105,9 @@
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Haryana",
    "a": "Jharkhand",
-   "hs": "121/4 (30.5)",
+   "hs": "192/10 (42.5)",
    "as": "",
-   "note": "Jharkhand opt to bowl",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -116,7 +116,7 @@
    "h": "Punjab",
    "a": "Delhi",
    "hs": "",
-   "as": "261/4 (41)",
+   "as": "314/8 (48.5)",
    "note": "Punjab opt to bowl",
    "t": "LIVE"
   },
@@ -126,8 +126,8 @@
    "h": "Assam",
    "a": "Odisha",
    "hs": "",
-   "as": "303/6 (48.2)",
-   "note": "Assam opt to bowl",
+   "as": "317/6 (50)",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -145,9 +145,9 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Tripura",
    "a": "Puducherry",
-   "hs": "247/6 (45.5)",
+   "hs": "313/6 (50)",
    "as": "",
-   "note": "Puducherry opt to bowl",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -156,8 +156,8 @@
    "h": "Karnataka",
    "a": "Bengal",
    "hs": "",
-   "as": "307/4 (46)",
-   "note": "Karnataka opt to bowl",
+   "as": "355/7 (50)",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -165,9 +165,9 @@
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Maharashtra",
    "a": "Rajasthan",
-   "hs": "276/5 (44)",
+   "hs": "338/6 (50)",
    "as": "",
-   "note": "Maharashtra opt to bat",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -176,8 +176,8 @@
    "h": "Goa",
    "a": "Chhattisgarh",
    "hs": "",
-   "as": "179/5 (32)",
-   "note": "Chhattisgarh opt to bat",
+   "as": "247/10 (47.3)",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -185,14 +185,14 @@
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Himachal Pradesh",
    "a": "Chandigarh",
-   "hs": "136/5 (29)",
+   "hs": "242/9 (48.5)",
    "as": "",
    "note": "Himachal Pradesh opt to bat",
    "t": "LIVE"
   }
  ],
- "cricketAt": "2026-12-16T06:51:13.700Z",
- "updated": "2026-12-16T06:51:13.700Z",
+ "cricketAt": "2026-12-16T07:29:24.493Z",
+ "updated": "2026-12-16T07:29:24.493Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
