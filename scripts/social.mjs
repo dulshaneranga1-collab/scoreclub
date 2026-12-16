@@ -229,10 +229,15 @@ const page = await browser.newPage({ viewport: { width: 1080, height: 1350 } });
 await page.goto('file://' + resolve('social/post.html'));
 
 async function gfetch(path, opts = {}) {
-  const r = await fetch(GRAPH + path, { ...opts, signal: AbortSignal.timeout(60000) });
-  const j = await r.json().catch(() => ({}));
-  if (!r.ok || j.error) throw new Error(`${path.split('?')[0]}: ${j.error?.message || r.status}`);
-  return j;
+  for (let t = 1; ; t++) {
+    const r = await fetch(GRAPH + path, { ...opts, signal: AbortSignal.timeout(60000) });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok && !j.error) return j;
+    const temp = j.error?.is_transient || [1, 2, 4, 17, 341].includes(j.error?.code) || /unexpected|retry|temporar/i.test(j.error?.message || '') || r.status >= 500;
+    if (!temp || t >= 4) throw new Error(`${path.split('?')[0]}: ${j.error?.message || r.status} (code ${j.error?.code ?? '-'})`);
+    console.log(`Facebook busy (${j.error?.message || r.status}), retrying in ${t * 15}s`);
+    await new Promise(res => setTimeout(res, t * 15000));
+  }
 }
 let me = null;
 for (const e of events) {
@@ -243,7 +248,8 @@ for (const e of events) {
   await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))]));
   await page.waitForTimeout(300);
   const jpg = await page.screenshot({ type: 'jpeg', quality: 92 });
-  state.seen[e.key] = now;
+  state.fail ||= {};
+  if (DRY) state.seen[e.key] = now;
   if (DRY) { mkdirSync('social/out', { recursive: true }); writeFileSync(`social/out/${e.key.replace(/[^\w-]+/g, '_')}.jpg`, jpg); console.log('Drew', e.key); continue; }
   try {
     me ||= await gfetch(`/me?fields=id,name,instagram_business_account{id,username}&access_token=${encodeURIComponent(TOKEN)}`);
@@ -255,7 +261,7 @@ for (const e of events) {
     fd.append('message', e.caption); fd.append('access_token', TOKEN);
     const fb = await gfetch(`/${me.id}/photos`, { method: 'POST', body: fd });
     console.log('Facebook posted', e.key, fb.post_id || fb.id);
-    state.count++;
+    state.count++; state.seen[e.key] = now; delete state.fail[e.key];
     const ig = me.instagram_business_account?.id;
     if (ig) {
       const img = await gfetch(`/${fb.id}?fields=images&access_token=${encodeURIComponent(TOKEN)}`);
@@ -271,7 +277,10 @@ for (const e of events) {
       const pub = await gfetch(`/${ig}/media_publish`, { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: TOKEN }) });
       console.log('Instagram posted', e.key, pub.id);
     } else console.log('No Instagram account linked to the Page yet, Facebook only');
-  } catch (err) { console.log('Post failed for', e.key, '-', err.message); }
+  } catch (err) {
+    console.log('Post failed for', e.key, '-', err.message);
+    if (!state.seen[e.key]) { state.fail[e.key] = (state.fail[e.key] || 0) + 1; if (state.fail[e.key] >= 3) { state.seen[e.key] = now; console.log('Giving up on', e.key); } }
+  }
 }
 await browser.close();
 save();
