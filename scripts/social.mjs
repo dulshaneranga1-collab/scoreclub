@@ -9,6 +9,7 @@ import { resolve } from 'node:path';
 const GRAPH = 'https://graph.facebook.com/v27.0';
 const TOKEN = process.env.META_PAGE_TOKEN || '';
 const DRY = !!process.env.DRY_RUN;
+const ONLY_PAGE = '1531953316668313', ONLY_IG = 'scoreclublive';
 const DAILY_CAP = 30;               // well under Instagram's limit of API posts per 24 hours
 const STATE = 'social/state.json';
 const TZ = 5.5 * 3600e3;            // the site's data writes times in Colombo time
@@ -233,7 +234,10 @@ for (const e of events) {
   state.seen[e.key] = now;
   if (DRY) { mkdirSync('social/out', { recursive: true }); writeFileSync(`social/out/${e.key.replace(/[^\w-]+/g, '_')}.jpg`, jpg); console.log('Drew', e.key); continue; }
   try {
-    me ||= await gfetch(`/me?fields=id,name,instagram_business_account&access_token=${encodeURIComponent(TOKEN)}`);
+    me ||= await gfetch(`/me?fields=id,name,instagram_business_account{id,username}&access_token=${encodeURIComponent(TOKEN)}`);
+    // Safety lock: only ever post to the ScoreClub Page and @scoreclublive, whatever token is supplied.
+    if (me.id !== ONLY_PAGE) { console.log('Refusing to post: token is for another Page'); break; }
+    if (me.instagram_business_account && me.instagram_business_account.username !== ONLY_IG) delete me.instagram_business_account;
     const fd = new FormData();
     fd.append('source', new Blob([jpg], { type: 'image/jpeg' }), 'post.jpg');
     fd.append('message', e.caption); fd.append('access_token', TOKEN);
