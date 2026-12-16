@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:51:03.517Z",
+ "updated": "2026-12-16T14:49:30.034Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,22 @@
   }
  },
  "items": [
+  {
+   "sport": "la-liga",
+   "id": "MY996J5MxAk",
+   "title": "VINI JR: ¿COMPRA FANTASY O VENTA? | LALIGA FANTASY SHOW #14",
+   "published": "2026-12-16T14:18:42+00:00",
+   "shorts": false,
+   "channel": "LALIGA EA SPORTS"
+  },
+  {
+   "sport": "serie-a",
+   "id": "YEN8oHe5ggQ",
+   "title": "🤯 MONZA’S EPIC COMEBACK | The 10 Minutes of the Comeback UNCUT | Serie A ENILIVE 2026/27",
+   "published": "2026-12-16T14:00:21+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
   {
    "sport": "serie-a",
    "id": "jiHi9H3rRZ0",
@@ -300,14 +316,6 @@
    "channel": "Serie A"
   },
   {
-   "sport": "serie-a",
-   "id": "ygW1ZQFh_50",
-   "title": "🦅 GOAL SERIE A | Zaccagni DECIDES the DERBY! | Goal Collection | Round 15 | Serie A 2026/27",
-   "published": "2026-12-15T10:00:12+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
    "sport": "nfl",
    "id": "wndN5ZtF7KE",
    "title": "Top 15 Plays of Week 14! | 2026 NFL Season",
@@ -330,14 +338,6 @@
    "published": "2026-12-15T04:33:19+00:00",
    "shorts": false,
    "channel": "NFL"
-  },
-  {
-   "sport": "la-liga",
-   "id": "LOn1ExSlrKY",
-   "title": "REFCAM Málaga CF vs FC Barcelona",
-   "published": "2026-12-15T02:00:22+00:00",
-   "shorts": false,
-   "channel": "LALIGA EA SPORTS"
   },
   {
    "sport": "f1",
