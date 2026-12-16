@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:05:31.509Z",
+ "updated": "2026-12-16T09:15:21.950Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "nba",
+   "id": "hbsKKP82kXg",
+   "title": "NBA's Top Plays of the Night | December 15, 2026",
+   "published": "2026-12-16T08:11:39+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
   {
    "sport": "nba",
    "id": "pUZyUhQgXNI",
@@ -226,14 +234,6 @@
    "published": "2026-12-15T16:18:30+00:00",
    "shorts": false,
    "channel": "UFC"
-  },
-  {
-   "sport": "nba",
-   "id": "KCHgNYmXVqo",
-   "title": "NBA's TOP Performances of Week 8 | 2026-27 Season",
-   "published": "2026-12-15T15:13:57+00:00",
-   "shorts": false,
-   "channel": "NBA"
   },
   {
    "sport": "f1",
