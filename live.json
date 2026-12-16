@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-16T07:29:24.493Z",
+ "footballAt": "2026-12-16T07:45:57.734Z",
  "cricket": [
   {
    "st": "done",
@@ -55,9 +55,9 @@
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Jammu and Kashmir",
    "a": "Mumbai",
-   "hs": "209/8 (46.2)",
+   "hs": "209/9 (46.3)",
    "as": "",
-   "note": "Mumbai opt to bowl",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -87,7 +87,7 @@
    "a": "Tamil Nadu",
    "hs": "",
    "as": "332/7 (50)",
-   "note": "Uttarakhand opt to bowl",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -95,9 +95,9 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Railways",
    "a": "Andhra",
-   "hs": "212/5 (41.3)",
+   "hs": "282/8 (50)",
    "as": "",
-   "note": "Andhra opt to bowl",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -116,8 +116,8 @@
    "h": "Punjab",
    "a": "Delhi",
    "hs": "",
-   "as": "314/8 (48.5)",
-   "note": "Punjab opt to bowl",
+   "as": "325/9 (50)",
+   "note": "Innings Break",
    "t": "LIVE"
   },
   {
@@ -125,9 +125,9 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Assam",
    "a": "Odisha",
-   "hs": "",
+   "hs": "4/0 (0.2)",
    "as": "317/6 (50)",
-   "note": "Innings Break",
+   "note": "Assam need 314 runs",
    "t": "LIVE"
   },
   {
@@ -136,8 +136,8 @@
    "h": "Uttar Pradesh",
    "a": "Kerala",
    "hs": "171/10 (40.2)",
-   "as": "",
-   "note": "Innings Break",
+   "as": "2/0 (1)",
+   "note": "Kerala need 170 runs",
    "t": "LIVE"
   },
   {
@@ -185,14 +185,14 @@
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Himachal Pradesh",
    "a": "Chandigarh",
-   "hs": "242/9 (48.5)",
+   "hs": "242/10 (49)",
    "as": "",
-   "note": "Himachal Pradesh opt to bat",
+   "note": "Innings Break",
    "t": "LIVE"
   }
  ],
- "cricketAt": "2026-12-16T07:29:24.493Z",
- "updated": "2026-12-16T07:29:24.493Z",
+ "cricketAt": "2026-12-16T07:45:57.734Z",
+ "updated": "2026-12-16T07:45:57.734Z",
  "crestsAt": "2026-12-15T15:40:26.286Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
