@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:25:26.099Z",
+ "updated": "2026-12-17T23:39:12.497Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -254,7 +254,7 @@
   {
    "sport": "nhl",
    "id": "BhQOruO8_5A",
-   "title": "Toffoli fools Hill from the Blue Line!",
+   "title": "Toffoli fools Hill with GOAL from the Blue Line!",
    "published": "2026-12-17T05:33:01+00:00",
    "shorts": false,
    "channel": "NHL"
@@ -264,14 +264,6 @@
    "id": "JMoNoWjLWDM",
    "title": "Islanders vs. Avalanche | NHL Highlights | Dec 16, 2026",
    "published": "2026-12-17T05:18:27+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "9FE5r6EGYr8",
-   "title": "Canucks vs. Ducks | NHL Highlights | Dec 16, 2026",
-   "published": "2026-12-17T05:15:14+00:00",
    "shorts": false,
    "channel": "NHL"
   },
