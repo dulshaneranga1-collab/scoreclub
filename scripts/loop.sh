@@ -9,11 +9,12 @@ for i in $(seq 1 "$ROUNDS"); do
   git pull -q --rebase || { git rebase --abort 2>/dev/null; git reset -q --hard origin/main; }
   node scripts/live.mjs || echo "Live scores skipped"
   if [ "$i" = 1 ] || [ "$i" = 7 ]; then node scripts/videos.mjs || echo "Videos skipped"; fi
+  if [ "$i" = 1 ] || [ "$i" = 7 ]; then node scripts/scores.mjs || echo "Scores skipped"; fi
   node scripts/social.mjs || echo "Social posts skipped"
   node scripts/prerender.mjs || echo "Prerender skipped"
-  if [ -n "$(git status --porcelain live.json videos.json index.html social/state.json cricket-cache.json 2>/dev/null)" ]; then
-    git add live.json videos.json index.html social/state.json $(ls cricket-cache.json 2>/dev/null)
-    git commit -qm "Live scores and videos"
+  if [ -n "$(git status --porcelain live.json videos.json index.html data.json social/state.json cricket-cache.json 2>/dev/null)" ]; then
+    git add live.json videos.json index.html data.json social/state.json $(ls cricket-cache.json 2>/dev/null)
+    git commit -qm "Live scores, results and tables"
     for t in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
     gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null 2>&1 || echo "Pages build request skipped"
   else echo "Nothing new"; fi

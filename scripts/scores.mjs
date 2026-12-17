@@ -1,5 +1,5 @@
 // Refreshes results, fixtures and tables in data.json from free feeds, so the site stays current on its own.
-// Football: football-data.org (FOOTBALL_DATA_KEY). NBA, NFL, NHL: ESPN's public site API (no key).
+// Football: football-data.org (FOOTBALL_DATA_KEY). NBA, NFL, NHL, F1, UFC and the headline: the manager's daily job.
 // Cricket: CricketData.org (CRICKETDATA_KEY), at most every 6 hours to stay inside the free daily limit.
 // Headline, F1, UFC, watch links and match details are left as they are (the manager's daily job updates those).
 // SCORES_DRY=1 writes data.preview.json instead of data.json.
@@ -34,7 +34,7 @@ const keepIfEmpty = (s, k, v) => { if (v && v.length) { s[k] = v; return true; }
 // ---------- Football ----------
 const COMPS = { PL: 'premier-league', CL: 'champions-league', PD: 'la-liga', SA: 'serie-a', BL1: 'bundesliga', FL1: 'ligue-1' };
 if (FD) {
-  const from = new Date(now - 10 * 864e5), to = new Date(now.getTime() + 21 * 864e5);
+  const from = new Date(now - 10 * 864e5), to = new Date(now.getTime() + 45 * 864e5);
   for (const [code, key] of Object.entries(COMPS)) {
     const s = sport(key); if (!s) continue;
     try {
@@ -57,45 +57,7 @@ if (FD) {
   }
 }
 
-// ---------- NBA, NFL, NHL (ESPN public API) ----------
-const US = { nba: 'basketball/nba', nfl: 'football/nfl', nhl: 'hockey/nhl' };
-function nflTag(iso) {
-  const et = new Date(new Date(iso).getTime() - 5 * 3600e3), d = et.getUTCDay(), h = et.getUTCHours();
-  return d === 4 ? 'Thursday Night Football' : d === 1 ? 'Monday Night Football' : d === 0 && h >= 19 ? 'Sunday Night Football' : '';
-}
-for (const [key, path] of Object.entries(US)) {
-  const s = sport(key); if (!s) continue;
-  try {
-    const span = key === 'nfl' ? [9, 10] : [4, 6];
-    const j = await getJSON(`https://site.api.espn.com/apis/site/v2/sports/${path}/scoreboard?dates=${compact(new Date(now - span[0] * 864e5))}-${compact(new Date(now.getTime() + span[1] * 864e5))}&limit=400`);
-    const ev = (j.events || []).map(e => {
-      const c = e.competitions?.[0] || {}, H = c.competitors?.find(x => x.homeAway === 'home'), A = c.competitors?.find(x => x.homeAway === 'away');
-      return { e, c, H, A, st: e.status?.type?.state, date: e.date };
-    }).filter(x => x.H && x.A);
-    const tagOf = x => key === 'nfl' ? nflTag(x.date) : '';
-    const res = ev.filter(x => x.st === 'post').sort((a, b) => b.date.localeCompare(a.date)).slice(0, 15)
-      .map(x => ({ id: x.e.id, h: x.H.team.shortDisplayName, a: x.A.team.shortDisplayName, hs: +x.H.score, as: +x.A.score, t: tstr(x.date), ...(tagOf(x) ? { tag: tagOf(x) } : {}) }));
-    const up = ev.filter(x => x.st === 'pre' && new Date(x.date) > now).sort((a, b) => a.date.localeCompare(b.date)).slice(0, 16)
-      .map(x => ({ h: x.H.team.shortDisplayName, a: x.A.team.shortDisplayName, t: tstr(x.date), ...(tagOf(x) ? { tag: tagOf(x) } : {}) }));
-    keepIfEmpty(s, 'results', res); keepIfEmpty(s, 'upcoming', up);
-    // Standings by conference, sorted by playoff seed
-    const sj = await getJSON(`https://site.api.espn.com/apis/v2/sports/${path}/standings`);
-    const stat = (en, n) => en.stats?.find(x => x.name === n || x.type === n);
-    const groups = (sj.children || []).map(ch => {
-      const entries = (ch.standings?.entries || []).slice().sort((a, b) => (stat(a, 'playoffSeed')?.value ?? 99) - (stat(b, 'playoffSeed')?.value ?? 99) || (stat(b, 'points')?.value ?? 0) - (stat(a, 'points')?.value ?? 0));
-      const short = /east/i.test(ch.name) ? 'East' : /west/i.test(ch.name) ? 'West' : (ch.abbreviation || ch.name);
-      const rows = entries.map(en => {
-        const v = n => stat(en, n)?.value ?? 0, pct = (stat(en, 'winPercent')?.displayValue || '').replace(/^0(?=\.)/, '');
-        const t = en.team?.displayName;
-        return key === 'nba' ? [t, v('wins'), v('losses'), pct] : key === 'nfl' ? [t, v('wins'), v('losses'), v('ties'), pct] : [t, v('gamesPlayed'), v('wins'), v('losses'), v('otLosses'), v('points')];
-      });
-      return { name: key === 'nfl' ? (/american/i.test(ch.name) ? 'AFC' : /national/i.test(ch.name) ? 'NFC' : ch.name) : ch.name, short: key === 'nfl' ? (/american/i.test(ch.name) ? 'AFC' : 'NFC') : short, rows };
-    }).filter(g => g.rows.length);
-    if (groups.length === 2 && s.standings) s.standings.groups = groups;
-    changed.push(key);
-    log(key, res.length, 'results,', up.length, 'fixtures,', groups.map(g => `${g.short}:${g.rows.length}`).join(' '));
-  } catch (e) { log(key, 'skipped:', e.message); }
-}
+// NBA, NFL and NHL: ESPN refuses requests from GitHub, so the manager's daily job refreshes these.
 
 // ---------- Cricket (every 6 hours) ----------
 const CACHE = 'cricket-cache.json', cache = existsSync(CACHE) ? JSON.parse(readFileSync(CACHE, 'utf8')) : {};
@@ -140,6 +102,10 @@ if (CD && (!cache.listAt || now - new Date(cache.listAt) > 6 * 3600e3)) {
 const relDay = /^(Today|Tomorrow)\b/;
 const prevDay = (() => { if (D.updatedIso) return D.updatedIso; const m = String(D.updated || '').match(/(\d{1,2}) (\w{3}) (\d{4})/); return m ? new Date(Date.UTC(+m[3], MON.indexOf(m[2]), +m[1], 6)).toISOString() : now.toISOString(); })();
 for (const s of D.sports) for (const k of ['results', 'upcoming']) for (const x of s[k] || []) if (relDay.test(x.t || '')) x.t = x.t.replace(relDay, m => dstr(new Date(new Date(prevDay).getTime() + (m === 'Tomorrow' ? 864e5 : 0)).toISOString()));
+// Remove fixtures whose start time has passed (they show up again as results).
+const parseT = t => { const m = String(t || '').match(/(\d{1,2}) (\w{3})(?:, (\d{1,2}):(\d{2}) (AM|PM))?/); if (!m) return null; const y = now.getUTCFullYear(), mo = MON.indexOf(m[2]);
+  let H = m[3] ? (+m[3] % 12) + (m[5] === 'PM' ? 12 : 0) : 23; const ms = Date.UTC(mo < now.getUTCMonth() - 6 ? y + 1 : mo > now.getUTCMonth() + 6 ? y - 1 : y, mo, +m[1], H, m[4] ? +m[4] : 59) - TZ; return ms; };
+for (const s of D.sports) if (s.upcoming) s.upcoming = s.upcoming.filter(x => { const t = parseT(x.t); return t == null || t > now.getTime() - 3 * 3600e3; });
 const d = lk(now.toISOString()); let h = d.getUTCHours(); const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12;
 D.updated = `${DAYS[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]} ${d.getUTCFullYear()}, ${h}:${String(d.getUTCMinutes()).padStart(2, '0')} ${ap} (Colombo)`;
 D.updatedIso = now.toISOString();
