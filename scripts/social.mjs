@@ -2,7 +2,7 @@
 // drawn with social/post.html and posted to the Facebook Page and Instagram.
 // Needs the GitHub secret META_PAGE_TOKEN (a Page access token). Without it, nothing is posted.
 // DRY_RUN=1 renders the images into social/out/ without posting.
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, unlinkSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { resolve } from 'node:path';
 
@@ -191,6 +191,68 @@ for (const k of ['nba', 'nfl', 'nhl']) for (const g of sport(k).results || []) {
   }
 }
 
+// ---- Facebook / Instagram publishing ----
+async function gfetch(path, opts = {}) {
+  for (let t = 1; ; t++) {
+    const r = await fetch(GRAPH + path, { ...opts, signal: AbortSignal.timeout(60000) });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok && !j.error) return j;
+    const temp = j.error?.is_transient || [1, 2, 4, 17, 341].includes(j.error?.code) || /unexpected|retry|temporar/i.test(j.error?.message || '') || r.status >= 500;
+    if (!temp || t >= 4) throw new Error(`${path.split('?')[0]}: ${j.error?.message || r.status} (code ${j.error?.code ?? '-'})`);
+    console.log(`Facebook busy (${j.error?.message || r.status}), retrying in ${t * 15}s`);
+    await new Promise(res => setTimeout(res, t * 15000));
+  }
+}
+let me = null;
+async function publish(jpg, caption, key) {
+  me ||= await gfetch(`/me?fields=id,name,instagram_business_account{id,username}&access_token=${encodeURIComponent(TOKEN)}`);
+  // Safety lock: only ever post to the ScoreClub Page and @scoreclublive, whatever token is supplied.
+  if (me.id !== ONLY_PAGE) throw new Error('token is for another Page');
+  if (me.instagram_business_account && me.instagram_business_account.username !== ONLY_IG) delete me.instagram_business_account;
+  const fd = new FormData();
+  fd.append('source', new Blob([jpg], { type: 'image/jpeg' }), 'post.jpg');
+  fd.append('message', caption); fd.append('access_token', TOKEN);
+  const fb = await gfetch(`/${me.id}/photos`, { method: 'POST', body: fd });
+  console.log('Facebook posted', key, fb.post_id || fb.id);
+  state.count++;
+  const ig = me.instagram_business_account?.id;
+  if (!ig) { console.log('No Instagram account linked to the Page yet, Facebook only'); return; }
+  try {
+    const img = await gfetch(`/${fb.id}?fields=images&access_token=${encodeURIComponent(TOKEN)}`);
+    const url = (img.images || []).sort((a, b) => b.width - a.width)[0]?.source;
+    const c = await gfetch(`/${ig}/media`, { method: 'POST', body: new URLSearchParams({ image_url: url, caption, access_token: TOKEN }) });
+    for (let i = 0; i < 12; i++) {
+      const st = await gfetch(`/${c.id}?fields=status_code&access_token=${encodeURIComponent(TOKEN)}`);
+      if (st.status_code === 'FINISHED') break;
+      if (st.status_code === 'ERROR') throw new Error('Instagram could not process the image');
+      await new Promise(r => setTimeout(r, 5000));
+    }
+    const p2 = await gfetch(`/${ig}/media_publish`, { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: TOKEN }) });
+    console.log('Instagram posted', key, p2.id);
+  } catch (e) { console.log('Instagram failed for', key, '-', e.message, '(Facebook post is up)'); }
+}
+
+// ---- Review queue: posts are drafted into social/queue and only published after the reviewer approves them ----
+// The reviewer (Anthony) writes social/review.json: { "<key>": { "ok": true|false, "note": "...", "by": "...", "at": "ISO time" } }.
+const REVIEW = !process.env.NO_REVIEW, QDIR = 'social/queue';
+const safe = k => k.replace(/[^\w-]+/g, '_');
+const EXPIRE = { pre: 80, brk: 70, ft: 12 * 60, news: 12 * 60 };
+{
+  const review = existsSync('social/review.json') ? JSON.parse(readFileSync('social/review.json', 'utf8')) : {};
+  const metas = existsSync(QDIR) ? readdirSync(QDIR).filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(`${QDIR}/${f}`, 'utf8'))) : [];
+  const drop = m => { for (const x of ['.json', '.jpg']) { try { unlinkSync(`${QDIR}/${safe(m.key)}${x}`); } catch {} } };
+  for (const m of metas) {
+    const r = review[m.key];
+    if (r && r.ok === false) { console.log('Rejected by reviewer:', m.key, '-', r.note || ''); drop(m); continue; }
+    if (now > Date.parse(m.expires)) { console.log('Expired before approval:', m.key); drop(m); continue; }
+    if (!r || r.ok !== true) { console.log('Waiting for review:', m.key); continue; }
+    if (DRY || !TOKEN) continue;
+    if (state.count >= DAILY_CAP) { console.log('Daily cap reached, holding', m.key); continue; }
+    try { await publish(readFileSync(`${QDIR}/${safe(m.key)}.jpg`), m.caption, m.key); drop(m); state.published = { ...(state.published || {}), [m.key]: now }; }
+    catch (e) { m.tries = (m.tries || 0) + 1; console.log('Publish failed for', m.key, '-', e.message); if (m.tries >= 3) drop(m); else writeFileSync(`${QDIR}/${safe(m.key)}.json`, JSON.stringify(m, null, 1)); }
+  }
+}
+
 // ---- first run, or no token: remember what is out there without posting it ----
 const save = () => { mkdirSync('social', { recursive: true }); writeFileSync(STATE, JSON.stringify(state, null, 1)); };
 if (firstRun || (!TOKEN && !DRY)) {
@@ -293,18 +355,6 @@ const browser = await pw.chromium.launch({ executablePath: exe });
 const page = await browser.newPage({ viewport: { width: 1080, height: 1350 } });
 await page.goto('file://' + resolve('social/post.html'));
 
-async function gfetch(path, opts = {}) {
-  for (let t = 1; ; t++) {
-    const r = await fetch(GRAPH + path, { ...opts, signal: AbortSignal.timeout(60000) });
-    const j = await r.json().catch(() => ({}));
-    if (r.ok && !j.error) return j;
-    const temp = j.error?.is_transient || [1, 2, 4, 17, 341].includes(j.error?.code) || /unexpected|retry|temporar/i.test(j.error?.message || '') || r.status >= 500;
-    if (!temp || t >= 4) throw new Error(`${path.split('?')[0]}: ${j.error?.message || r.status} (code ${j.error?.code ?? '-'})`);
-    console.log(`Facebook busy (${j.error?.message || r.status}), retrying in ${t * 15}s`);
-    await new Promise(res => setTimeout(res, t * 15000));
-  }
-}
-let me = null;
 for (const e of events) {
   if (state.count >= DAILY_CAP && e.prio > 1) { console.log('Daily cap reached, skipping', e.key); state.seen[e.key] = now; continue; }
   const ph = DRY && process.env.LOCAL_PHOTOS ? null : PH ? curatedPhoto(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : process.env.LIVE_PHOTO_SEARCH ? await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : null;
@@ -321,37 +371,23 @@ for (const e of events) {
     return [...document.images].filter(i => !(i.complete && i.naturalWidth > 0)).map(i => i.id || i.className || 'img');
   });
   if (broken.length) { console.log('Skipping', e.key, '- image did not load:', broken.join(', ')); state.fail ||= {}; state.fail[e.key] = (state.fail[e.key] || 0) + 1; if (state.fail[e.key] >= 3) state.seen[e.key] = now; continue; }
-  const jpg = await page.screenshot({ type: 'jpeg', quality: 92 });
+  const jpg = await page.screenshot({ type: 'jpeg', quality: 88 });
   state.fail ||= {};
   if (DRY) state.seen[e.key] = now;
   if (DRY) { mkdirSync('social/out', { recursive: true }); writeFileSync(`social/out/${e.key.replace(/[^\w-]+/g, '_')}.jpg`, jpg); console.log('Drew', e.key); continue; }
-  try {
-    me ||= await gfetch(`/me?fields=id,name,instagram_business_account{id,username}&access_token=${encodeURIComponent(TOKEN)}`);
-    // Safety lock: only ever post to the ScoreClub Page and @scoreclublive, whatever token is supplied.
-    if (me.id !== ONLY_PAGE) { console.log('Refusing to post: token is for another Page'); break; }
-    if (me.instagram_business_account && me.instagram_business_account.username !== ONLY_IG) delete me.instagram_business_account;
-    const fd = new FormData();
-    fd.append('source', new Blob([jpg], { type: 'image/jpeg' }), 'post.jpg');
-    fd.append('message', e.caption); fd.append('access_token', TOKEN);
-    const fb = await gfetch(`/${me.id}/photos`, { method: 'POST', body: fd });
-    console.log('Facebook posted', e.key, fb.post_id || fb.id);
-    state.count++; state.seen[e.key] = now; delete state.fail[e.key];
-    const ig = me.instagram_business_account?.id;
-    if (ig) {
-      const img = await gfetch(`/${fb.id}?fields=images&access_token=${encodeURIComponent(TOKEN)}`);
-      const url = (img.images || []).sort((a, b) => b.width - a.width)[0]?.source;
-      const q = new URLSearchParams({ image_url: url, caption: e.caption, access_token: TOKEN });
-      const c = await gfetch(`/${ig}/media`, { method: 'POST', body: q });
-      for (let i = 0; i < 12; i++) {
-        const st = await gfetch(`/${c.id}?fields=status_code&access_token=${encodeURIComponent(TOKEN)}`);
-        if (st.status_code === 'FINISHED') break;
-        if (st.status_code === 'ERROR') throw new Error('Instagram could not process the image');
-        await new Promise(r => setTimeout(r, 5000));
-      }
-      const pub = await gfetch(`/${ig}/media_publish`, { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: TOKEN }) });
-      console.log('Instagram posted', e.key, pub.id);
-    } else console.log('No Instagram account linked to the Page yet, Facebook only');
-  } catch (err) {
+  if (REVIEW) {
+    mkdirSync(QDIR, { recursive: true });
+    const kind = e.key.split(':')[0];
+    const meta = { key: e.key, kind, caption: e.caption, drafted: new Date(now).toISOString(), expires: new Date(now + (EXPIRE[kind] || 60) * 60e3).toISOString(),
+      facts: { head: String(e.p.head || '').replace(/<[^>]+>/g, ''), comp: e.p.comp, h: e.p.h ? { name: e.p.h.name, score: e.p.h.score, overs: e.p.h.overs } : undefined, a: e.p.a ? { name: e.p.a.name, score: e.p.a.score, overs: e.p.a.overs } : undefined, note: String(e.p.note || '').replace(/<[^>]+>/g, ''), facts: e.p.facts, photo: e.p.credit || 'site photo' } };
+    writeFileSync(`${QDIR}/${safe(e.key)}.jpg`, jpg);
+    writeFileSync(`${QDIR}/${safe(e.key)}.json`, JSON.stringify(meta, null, 1));
+    state.seen[e.key] = now; delete state.fail[e.key];
+    console.log('Drafted for review:', e.key);
+    continue;
+  }
+  try { await publish(jpg, e.caption, e.key); state.seen[e.key] = now; delete state.fail[e.key]; }
+  catch (err) {
     console.log('Post failed for', e.key, '-', err.message);
     if (!state.seen[e.key]) { state.fail[e.key] = (state.fail[e.key] || 0) + 1; if (state.fail[e.key] >= 3) { state.seen[e.key] = now; console.log('Giving up on', e.key); } }
   }
