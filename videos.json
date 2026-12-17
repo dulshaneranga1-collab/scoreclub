@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:02:11.532Z",
+ "updated": "2026-12-17T22:25:26.099Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,22 @@
   }
  },
  "items": [
+  {
+   "sport": "nhl",
+   "id": "WAvY9KIi4HA",
+   "title": "The Goalies Are Having One of THOSE Weeks | Weird NHL Vol. 146",
+   "published": "2026-12-17T21:00:24+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nfl",
+   "id": "2XIpV3mD6B0",
+   "title": "What Makes The Bears Dangerous? w/ Cody Kessler",
+   "published": "2026-12-17T20:50:35+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
   {
    "sport": "nfl",
    "id": "qqStVYGYrYI",
@@ -260,14 +276,6 @@
    "channel": "NHL"
   },
   {
-   "sport": "nhl",
-   "id": "judmQJIirtU",
-   "title": "FIRST Career Hat Trick and on ZERO SHOTS!",
-   "published": "2026-12-17T04:50:39+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nfl",
    "id": "LdvH6Z3VOlY",
    "title": "Power Rankings + Anthony Barr Joins the Show! | Lots To Say",
@@ -330,14 +338,6 @@
    "published": "2026-12-16T21:10:14+00:00",
    "shorts": false,
    "channel": "LALIGA EA SPORTS"
-  },
-  {
-   "sport": "nfl",
-   "id": "gSNBNLrqVuk",
-   "title": "Patriots Super Bowl Champ Long Snapper Lonie Paxton | NFL Players: Second Acts Podcast",
-   "published": "2026-12-16T20:00:26+00:00",
-   "shorts": false,
-   "channel": "NFL"
   },
   {
    "sport": "serie-a",
