@@ -8,41 +8,8 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-17T20:35:51.081Z",
+ "footballAt": "2026-12-17T20:52:06.740Z",
  "cricket": [
-  {
-   "st": "done",
-   "comp": "5th T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "157/9 (20)",
-   "as": "128/8 (20)",
-   "note": "Gambia won by 29 runs",
-   "t": "Result",
-   "d": "2026-12-17T13:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Italy",
-   "a": "Kuwait",
-   "hs": "183/10 (43.1)",
-   "as": "235/8 (50)",
-   "note": "Kuwait won by 52 runs",
-   "t": "Result",
-   "d": "2026-12-17T03:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Jersey",
-   "a": "Canada",
-   "hs": "275/7 (50)",
-   "as": "228/10 (44.2)",
-   "note": "Jersey won by 47 runs",
-   "t": "Result",
-   "d": "2026-12-17T03:15:00"
-  },
   {
    "st": "done",
    "comp": "89th Match · Super 16 (A1 V A3)",
@@ -97,6 +64,39 @@
    "note": "Rajasthani Yodhas won by 6 wkts",
    "t": "Result",
    "d": "2026-12-16T15:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "5th T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "157/9 (20)",
+   "as": "128/8 (20)",
+   "note": "Gambia won by 29 runs",
+   "t": "Result",
+   "d": "2026-12-17T13:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Italy",
+   "a": "Kuwait",
+   "hs": "183/10 (43.1)",
+   "as": "235/8 (50)",
+   "note": "Kuwait won by 52 runs",
+   "t": "Result",
+   "d": "2026-12-17T03:15:00"
+  },
+  {
+   "st": "done",
+   "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Jersey",
+   "a": "Canada",
+   "hs": "275/7 (50)",
+   "as": "228/10 (44.2)",
+   "note": "Jersey won by 47 runs",
+   "t": "Result",
+   "d": "2026-12-17T03:15:00"
   },
   {
    "st": "live",
@@ -231,8 +231,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-17T20:35:51.081Z",
- "updated": "2026-12-17T20:35:51.081Z",
+ "cricketAt": "2026-12-17T20:52:06.740Z",
+ "updated": "2026-12-17T20:52:06.740Z",
  "crestsAt": "2026-12-17T16:24:24.759Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
