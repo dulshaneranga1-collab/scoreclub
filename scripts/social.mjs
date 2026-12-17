@@ -139,7 +139,7 @@ for (const m of L.cricket || []) {
   }
   if (m.st === 'done' && m.note) {
     const key = `ft:cricket:${id}`, win = (m.note.match(/^(.+?) won\b/) || [])[1];
-    add(key, pr, { kind: 'ft', bg: pick('cricket', key), head: win ? `${win} <span>win!</span>` : 'Full <span>time</span>', comp: m.comp,
+    add(key, pr, { kind: 'ft', venue: m.venue, bg: pick('cricket', key), head: win ? `${win} <span>win!</span>` : 'Full <span>time</span>', comp: m.comp,
       h: team('cricket', m.h, H || {}), a: team('cricket', m.a, A || {}), hw: win ? win === m.h : undefined, aw: win ? win === m.a : undefined, note: m.note.replace(/by (.+)$/, 'by <b>$1</b>') },
       `🏏 ${m.note}!\n${m.h} ${m.hs || ''} · ${m.a} ${m.as || ''}\n${m.comp}\n\nFull scorecard on scoreclub.xyz\n\n${tagFor('cricket', m.h, m.a)}`);
   }
@@ -204,7 +204,7 @@ events.sort((a, b) => a.prio - b.prio);
 // ---- fresh free-licence photos from Wikimedia Commons ----
 const Q = { cricket: ['cricket stadium', 'cricket match floodlights', 'Twenty20 cricket match', 'One Day International cricket match', 'cricket ground crowd', 'cricket batsman shot'],
   'premier-league': ['Premier League match stadium', 'football stadium England crowd', 'Premier League football match'], 'champions-league': ['UEFA Champions League match', 'football stadium night match', 'European football stadium crowd'],
-  nba: ['NBA basketball game arena', 'basketball game arena crowd'], nfl: ['NFL game stadium', 'American football game stadium'], nhl: ['NHL ice hockey game', 'ice hockey arena game'], f1: ['Formula One car Grand Prix', 'Formula 1 race cars track'] };
+  nba: ['NBA game basketball court crowd', 'NBA basketball game arena'], nfl: ['NFL game stadium', 'American football game stadium'], nhl: ['NHL ice hockey game', 'ice hockey arena game'], f1: ['Formula One car Grand Prix', 'Formula 1 race cars track'] };
 const VENUE = {
   'sri lanka': ['R. Premadasa Stadium', 'Pallekele International Cricket Stadium', 'Galle International Stadium'], india: ['Wankhede Stadium', 'Eden Gardens', 'Narendra Modi Stadium', 'M. Chinnaswamy Stadium'],
   australia: ['Melbourne Cricket Ground', 'Sydney Cricket Ground', 'Adelaide Oval', 'Perth Stadium'], england: ["Lord's Cricket Ground", 'The Oval cricket', 'Edgbaston Cricket Ground', 'Headingley cricket'],
@@ -213,6 +213,10 @@ const VENUE = {
   'mumbai indians': ['Wankhede Stadium'], 'chennai super kings': ['M. A. Chidambaram Stadium'], 'kolkata knight riders': ['Eden Gardens'], 'royal challengers': ['M. Chinnaswamy Stadium'],
   'delhi capitals': ['Arun Jaitley Stadium'], 'sunrisers hyderabad': ['Rajiv Gandhi International Cricket Stadium'], 'rajasthan royals': ['Sawai Mansingh Stadium'], 'punjab kings': ['Punjab Cricket Association Stadium'],
   'gujarat titans': ['Narendra Modi Stadium'], 'lucknow super giants': ['Ekana Cricket Stadium'],
+  lakers: ['Crypto.com Arena basketball'], celtics: ['TD Garden basketball'], warriors: ['Chase Center basketball'], knicks: ['Madison Square Garden basketball'], nets: ['Barclays Center basketball'], bulls: ['United Center basketball'],
+  heat: ['Kaseya Center basketball'], bucks: ['Fiserv Forum'], nuggets: ['Ball Arena basketball'], suns: ['Footprint Center'], mavericks: ['American Airlines Center basketball'], thunder: ['Paycom Center'], cavaliers: ['Rocket Mortgage FieldHouse'],
+  '76ers': ['Wells Fargo Center basketball'], timberwolves: ['Target Center basketball'], grizzlies: ['FedExForum'], clippers: ['Intuit Dome'], raptors: ['Scotiabank Arena basketball'], spurs: ['Frost Bank Center'], rockets: ['Toyota Center Houston basketball'],
+  pacers: ['Gainbridge Fieldhouse'], magic: ['Kia Center Orlando'], hawks: ['State Farm Arena basketball'], kings: ['Golden 1 Center'], pelicans: ['Smoothie King Center'], jazz: ['Delta Center basketball'], pistons: ['Little Caesars Arena basketball'], wizards: ['Capital One Arena basketball'],
   arsenal: ['Emirates Stadium'], chelsea: ['Stamford Bridge stadium'], liverpool: ['Anfield'], 'man city': ['City of Manchester Stadium'], 'manchester city': ['City of Manchester Stadium'], 'man united': ['Old Trafford football'], 'manchester united': ['Old Trafford football'],
   tottenham: ['Tottenham Hotspur Stadium'], newcastle: ["St James' Park"], 'aston villa': ['Villa Park'], 'real madrid': ['Estadio Santiago Bernabéu', 'Santiago Bernabéu Stadium'], 'barça': ['Camp Nou'], barcelona: ['Camp Nou'],
   'atlético': ['Metropolitano Stadium'], 'atleti': ['Metropolitano Stadium'], bayern: ['Allianz Arena'], dortmund: ['Westfalenstadion'], leverkusen: ['BayArena'], psg: ['Parc des Princes'], 'paris saint': ['Parc des Princes'],
@@ -223,8 +227,8 @@ const OKLIC = /^(cc0|public domain|cc by(-sa)? [\d.]+)/i, BAD = /logo|map|svg|di
 const SCENE = /stadium|arena|ground|oval|park|field|centre|center|circuit|grand prix|race|game|match|crowd|\bvs?\b|\bv\b|final|league|cup|cricket|football|basketball|hockey|panorama|view|night|aerial|interior|stand|pitch/i;
 const strip = h => String(h || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 state.used ||= [];
-async function photo(k, seed, names = []) {
-  const vq = venueQs(names); const qs = [...vq, ...(Q[k] || Q.cricket)]; let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+async function photo(k, seed, names = [], venue = '') {
+  const vq = [...(venue ? [venue] : []), ...venueQs(names)]; const qs = [...vq, ...(Q[k] || Q.cricket)]; let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   for (let i = 0; i < qs.length; i++) {
     const q = i < vq.length ? vq[(h + i) % vq.length] : qs[vq.length + (h + i) % (qs.length - vq.length)];
     try {
@@ -286,7 +290,7 @@ async function gfetch(path, opts = {}) {
 let me = null;
 for (const e of events) {
   if (state.count >= DAILY_CAP && e.prio > 1) { console.log('Daily cap reached, skipping', e.key); state.seen[e.key] = now; continue; }
-  const ph = DRY && process.env.LOCAL_PHOTOS ? null : await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean));
+  const ph = DRY && process.env.LOCAL_PHOTOS ? null : await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue);
   const bgData = ph && await inline(ph.url);
   if (bgData) { e.p.bg = bgData; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
   for (const t of [e.p.h, e.p.a]) if (t?.logo) { const d = await inline(t.logo); if (d) t.logo = d; else delete t.logo; }
