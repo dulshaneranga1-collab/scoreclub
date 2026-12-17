@@ -407,9 +407,11 @@ for (const e of events) {
   await page.waitForTimeout(300);
   // Never publish a broken image: a logo that failed becomes the letter badge; anything else broken skips the post.
   const broken = await page.evaluate(() => {
-    const bad = [...document.images].filter(i => !(i.complete && i.naturalWidth > 0));
+    // Only images that are meant to show count: the team-colour design leaves #bg and missing crests empty and hidden.
+    const shown = i => i.getAttribute('src') && getComputedStyle(i).display !== 'none';
+    const bad = [...document.images].filter(i => shown(i) && !(i.complete && i.naturalWidth > 0));
     for (const i of bad) if (i.closest('.b')) { const n = i.closest('.tm').querySelector('.n').textContent.trim(); i.closest('.b').textContent = n.split(/\s+/).length > 1 ? n.split(/\s+/).map(w => w[0]).join('').slice(0, 3) : n.slice(0, 3).toUpperCase(); }
-    return [...document.images].filter(i => !(i.complete && i.naturalWidth > 0)).map(i => i.id || i.className || 'img');
+    return [...document.images].filter(i => shown(i) && !(i.complete && i.naturalWidth > 0)).map(i => i.id || i.className || 'img');
   });
   if (broken.length) { console.log('Skipping', e.key, '- image did not load:', broken.join(', ')); state.fail ||= {}; state.fail[e.key] = (state.fail[e.key] || 0) + 1; if (state.fail[e.key] >= 3) state.seen[e.key] = now; continue; }
   const jpg = await page.screenshot({ type: 'jpeg', quality: 88 });
