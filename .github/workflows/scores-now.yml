@@ -23,7 +23,7 @@ jobs:
           git add data.json
           git diff --cached --quiet && exit 0
           git commit -qm "Scores refresh"
-          for t in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          for t in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
           gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null 2>&1 || true
         env:
           GH_TOKEN: ${{ github.token }}
