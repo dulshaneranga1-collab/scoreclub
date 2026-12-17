@@ -20,7 +20,7 @@ jobs:
       - name: Commit
         run: |
           git config user.name "ScoreClub bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json $(ls cricket-cache.json 2>/dev/null)
+          git add data.json
           git diff --cached --quiet && exit 0
           git commit -qm "Scores refresh"
           for t in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
