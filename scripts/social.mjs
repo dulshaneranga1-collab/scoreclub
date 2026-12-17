@@ -75,6 +75,8 @@ const pick = (k, seed) => { const a = BG[k] || ['p-hero.jpg']; let h = 0; for (c
 const NBA_AB = { Hawks: 'atl', Celtics: 'bos', Nets: 'bkn', Hornets: 'cha', Bulls: 'chi', Cavaliers: 'cle', Mavericks: 'dal', Nuggets: 'den', Pistons: 'det', Warriors: 'gs', Rockets: 'hou', Pacers: 'ind',
   Clippers: 'lac', Lakers: 'lal', Grizzlies: 'mem', Heat: 'mia', Bucks: 'mil', Timberwolves: 'min', Pelicans: 'no', Knicks: 'ny', Thunder: 'okc', Magic: 'orl', '76ers': 'phi', Suns: 'phx', 'Trail Blazers': 'por', Kings: 'sac', Spurs: 'sa', Raptors: 'tor', Jazz: 'utah', Wizards: 'wsh' };
 const crest = (k, n) => k === 'nba' && NBA_AB[n] ? `https://a.espncdn.com/i/teamlogos/nba/500/${NBA_AB[n]}.png` : (k === 'nba' || k === 'nfl' || k === 'nhl') ? LOGO[k]?.[n] : (L.crests || {})[n];
+// CricketData crests come as 48 px thumbnails; ask for a large one so the crest and watermark stay sharp.
+const hiRes = u => String(u).replace(/([?&])w=\d+/, '$1w=500');
 const flag = n => { const f = lc(n).replace(/\s+women$/, '').trim().replace(/\s+/g, '-') + '.svg'; return existsSync(f) ? '../' + f : null; };
 // Team colours for the team-colour design: [main, deep]. Unknown teams fall back to ScoreClub navy tones.
 const COL = { 'sri lanka': ['#1d4fb8', '#0a1f5c'], india: ['#1f6fe0', '#f58220'], australia: ['#f6c700', '#00663a'], england: ['#c8102e', '#0b2341'], pakistan: ['#0f7a3a', '#013220'],
@@ -85,9 +87,15 @@ const COL = { 'sri lanka': ['#1d4fb8', '#0a1f5c'], india: ['#1f6fe0', '#f58220']
   'real madrid': ['#febe10', '#00529f'], 'barça': ['#a50044', '#004d98'], atleti: ['#cb3524', '#272e61'], bayern: ['#dc052d', '#0066b2'], dortmund: ['#fde100', '#111111'], psg: ['#004170', '#da291c'], inter: ['#0068a8', '#111111'], milan: ['#fb090b', '#111111'], juventus: ['#2b2b2b', '#050505'], napoli: ['#12a0d7', '#003c82'],
   lakers: ['#552583', '#fdb927'], celtics: ['#007a33', '#033d1c'], warriors: ['#1d428a', '#ffc72c'], knicks: ['#006bb6', '#f58426'], heat: ['#98002e', '#111111'], bulls: ['#ce1141', '#111111'], spurs: ['#8a8d8f', '#111111'], timberwolves: ['#0c2340', '#236192'], grizzlies: ['#5d76a9', '#12173f'],
   chiefs: ['#e31837', '#5c0a16'], bills: ['#00338d', '#c60c30'], '49ers': ['#aa0000', '#b3995d'], chargers: ['#0080c6', '#ffc20e'], packers: ['#203731', '#ffb612'], eagles: ['#004c54', '#a5acaf'], cowboys: ['#003594', '#869397'],
+  // Big Bash League (also WBBL, via the "women" strip in colOf) and IPL franchises
+  'adelaide strikers': ['#0084d6', '#00264d'], 'brisbane heat': ['#00a79d', '#003b49'], 'hobart hurricanes': ['#5c2d91', '#1f0d36'], 'melbourne renegades': ['#e4002b', '#3d000b'],
+  'melbourne stars': ['#00a651', '#003d1f'], 'perth scorchers': ['#f47920', '#5a2400'], 'sydney sixers': ['#e5007e', '#4d0029'], 'sydney thunder': ['#8dc63f', '#1b3a0b'],
+  'chennai super kings': ['#fdb913', '#0a3c7a'], 'mumbai indians': ['#004ba0', '#d1ab3e'], 'royal challengers bengaluru': ['#d1171b', '#111111'], 'kolkata knight riders': ['#3a225d', '#b3a123'],
+  'sunrisers hyderabad': ['#ff822a', '#111111'], 'rajasthan royals': ['#ea1a85', '#254aa5'], 'delhi capitals': ['#17479e', '#ef1b23'], 'punjab kings': ['#ed1b24', '#4d0a0c'],
+  'gujarat titans': ['#1b2133', '#c8a464'], 'lucknow super giants': ['#00a3e0', '#a72056'],
   oilers: ['#041e42', '#ff4c00'], kings: ['#111111', '#a2aaad'], 'maple leafs': ['#00205b', '#001033'], bruins: ['#fcb514', '#111111'], rangers: ['#0038a8', '#ce1126'] };
 const colOf = n => COL[lc(n).replace(/\s+women$/, '').trim()];
-const team = (k, n, extra = {}) => ({ name: n, ...(colOf(n) ? { col: colOf(n) } : {}), ...(k === 'cricket' ? (flag(n) ? { flag: flag(n) } : {}) : crest(k, n) ? { logo: crest(k, n) } : {}), ...extra });
+const team = (k, n, extra = {}) => ({ name: n, ...(colOf(n) ? { col: colOf(n) } : {}), ...(k === 'cricket' && (flag(n) || crest(k, n)) ? { flag: flag(n) || hiRes(crest(k, n)) } : crest(k, n) ? { logo: hiRes(crest(k, n)) } : {}), ...extra });
 const cs = s => { const m = String(s || '').match(/^(\d+\/\d+|\d+)(?:\s*\(([\d.]+)\))?/); return m ? { score: m[1], overs: m[2] ? `${m[2]} overs` : '' } : null; };
 const TAGS = { cricket: '#Cricket #CricketLive', 'premier-league': '#PremierLeague #PL #Football', 'champions-league': '#UCL #ChampionsLeague #Football',
   nba: '#NBA #Basketball', nfl: '#NFL #Football', nhl: '#NHL #Hockey', f1: '#F1 #Formula1' };
@@ -402,6 +410,7 @@ for (const e of events) {
   const bgData = ph && await inline(ph.url);
   if (bgData) { e.p.bg = bgData; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
   for (const t of [e.p.h, e.p.a]) if (t?.logo) { const d = await inline(t.logo); if (d) t.logo = d; else delete t.logo; }
+  for (const t of [e.p.h, e.p.a]) if (/^https?:/.test(t?.flag || '')) { const d = await inline(t.flag); if (d) t.flag = d; else delete t.flag; }
   await page.evaluate(p => window.draw(p), e.p);
   await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))]));
   await page.waitForTimeout(300);
