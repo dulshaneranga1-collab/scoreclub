@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:23:41.275Z",
+ "updated": "2026-12-17T00:42:45.834Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "serie-a",
+   "id": "MAE2hcfw7fI",
+   "title": "La Viola Through at the Maradona | NAPOLI-FIORENTINA | HIGHLIGHTS |Coppa Italia Frecciarossa 2026/27",
+   "published": "2026-12-16T23:10:45+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
   {
    "sport": "nhl",
    "id": "GywskS1HR_Y",
@@ -204,14 +212,6 @@
    "channel": "Bundesliga"
   },
   {
-   "sport": "serie-a",
-   "id": "7_NMC0ayOBw",
-   "title": "Skoruspki Saves FOUR PENALTIES | Full Uncut Shootout | Coppa Italia Frecciarossa 2026/27",
-   "published": "2026-12-16T15:00:14+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
    "sport": "bundesliga",
    "id": "FihSRn7Vw3w",
    "title": "LIVE 🔴 SV Darmstadt 98 vs. SpVgg Greuther Fürth | Matchday 16 - Bundesliga 2 2026/27",
@@ -330,14 +330,6 @@
    "published": "2026-12-16T04:12:10+00:00",
    "shorts": false,
    "channel": "NBA"
-  },
-  {
-   "sport": "nhl",
-   "id": "qGTyw1taDHY",
-   "title": "Maple Leafs vs. Wild | NHL Highlights | Dec 15, 2026",
-   "published": "2026-12-16T04:11:03+00:00",
-   "shorts": false,
-   "channel": "NHL"
   },
   {
    "sport": "serie-a",
