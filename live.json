@@ -8,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-17T20:16:15.724Z",
+ "footballAt": "2026-12-17T20:35:51.081Z",
  "cricket": [
   {
    "st": "done",
@@ -165,17 +165,6 @@
    "d": "2026-12-17T14:30:00"
   },
   {
-   "st": "done",
-   "comp": "Qualifier 1 · International League T20 2026",
-   "h": "Gulf Giants",
-   "a": "Abu Dhabi Knight Riders",
-   "hs": "182/5 (20)",
-   "as": "220/6 (20)",
-   "note": "Abu Dhabi Knight Riders won by 38 runs",
-   "t": "Result",
-   "d": "2026-12-16T14:30:00"
-  },
-  {
    "st": "live",
    "comp": "2nd Test · New Zealand tour of Australia",
    "h": "Australia",
@@ -242,8 +231,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-17T20:16:15.724Z",
- "updated": "2026-12-17T20:16:15.724Z",
+ "cricketAt": "2026-12-17T20:35:51.081Z",
+ "updated": "2026-12-17T20:35:51.081Z",
  "crestsAt": "2026-12-17T16:24:24.759Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
