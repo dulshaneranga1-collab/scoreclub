@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:54:33.478Z",
+ "updated": "2026-12-17T13:08:30.812Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,38 @@
   }
  },
  "items": [
+  {
+   "sport": "ufc",
+   "id": "TR0BN2PFxTA",
+   "title": "Anderson Silva vs Daniel Cormier | FULL FIGHT",
+   "published": "2026-12-17T12:45:19+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
+  {
+   "sport": "premier-league",
+   "id": "KlEpkgfZQnE",
+   "title": "How Iraola's Tactics Have TRANSFORMED Wirtz",
+   "published": "2026-12-17T12:05:54+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
+  {
+   "sport": "serie-a",
+   "id": "evMZBrjK_fM",
+   "title": "Svilar, Maignan, Provedel & MORE | Best Saves of November | Serie A 2026/27",
+   "published": "2026-12-17T12:00:16+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
+   "id": "v_dljd2w4ig",
+   "title": "FULL Unedited Penalty Shootout | Napoli-Fiorentina | Coppa Italia Frecciarossa 2026/27",
+   "published": "2026-12-17T11:50:55+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
   {
    "sport": "serie-a",
    "id": "oPn76bMjp-U",
@@ -380,28 +412,12 @@
    "channel": "Serie A"
   },
   {
-   "sport": "serie-a",
-   "id": "Rybb4RlxDT0",
-   "title": "Bologna Through On Penalties! | BOLOGNA-PALERMO | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
-   "published": "2026-12-15T22:48:54+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
    "sport": "champions-league",
    "id": "fJR1ThiEWpY",
    "title": "Can Kevin De Bruyne Recognise These ICONIC Champions League Goals?",
    "published": "2026-12-15T17:00:29+00:00",
    "shorts": false,
    "channel": "UEFA"
-  },
-  {
-   "sport": "serie-a",
-   "id": "MrSnLE1V7SE",
-   "title": "INTER-TORINO 3-3 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
-   "published": "2026-12-15T17:00:28+00:00",
-   "shorts": false,
-   "channel": "Serie A"
   },
   {
    "sport": "ufc",
@@ -536,14 +552,6 @@
    "id": "0CXvii0RxFY",
    "title": "Dana White Post-Fight Press Conference | UFC 335",
    "published": "2026-12-13T06:37:23+00:00",
-   "shorts": false,
-   "channel": "UFC"
-  },
-  {
-   "sport": "ufc",
-   "id": "rDdKK1MMKFU",
-   "title": "타이틀전에서는 좌절했지만 BMF 챔피언에 등극한 디에고 로페스!",
-   "published": "2026-12-13T06:19:47+00:00",
    "shorts": false,
    "channel": "UFC"
   },
