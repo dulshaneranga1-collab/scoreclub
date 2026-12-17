@@ -1,4 +1,8 @@
 # Juno – post review log
+- 2026-12-17 19:35 Colombo · ft:cricket:Brisbane Heat|Hobart Hurricanes:2026-12-17 · Approved · Scores, overs and 5-wkt margin match live.json/data.json; both crests correct, team-colour split clean, caption fine
+- 2026-12-17 19:35 Colombo · ft:cricket:Italy|Kuwait:2026-12-17 · Approved · Scores, overs and 52-run margin match live.json/data.json; Italy and Kuwait flags correct, layout clean, caption fine
+- 2026-12-17 19:35 Colombo · ft:cricket:Canada|Jersey:2026-12-17 · Rejected · Facts match data, but Jersey badge is a low-quality pixelated image with black corners and the large background version looks broken
+- 2026-12-17 19:35 Colombo · news:sauce-gardner-out-with-neck-fracture · Rejected · Background photo is a cricket stadium, wrong sport for an NFL Colts injury story
 
 - 2026-12-17 · news:nuggets-trade-gordon-to-clippers · Rejected · trade terms and 14-10 record confirmed (NBA.com, Hoops Rumors), but photo shows Suns v Raptors with PHX branding (wrong teams) and caption has #NBA twice.
 - Fix needed: (Theo) social.mjs adds the sport tag (#NBA) and then the story tags again, so #NBA repeats; de-duplicate hashtags.

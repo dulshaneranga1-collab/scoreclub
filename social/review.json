@@ -16,5 +16,29 @@
   "note": "Trade facts confirmed (NBA.com, Hoops Rumors, Yahoo) but photo is a Suns v Raptors game with PHX branding, wrong teams for a Nuggets/Clippers story; caption repeats #NBA",
   "by": "Juno",
   "at": "2026-12-17T10:15:00Z"
+ },
+ "ft:cricket:Brisbane Heat|Hobart Hurricanes:2026-12-17": {
+  "ok": true,
+  "note": "Scores, overs and 5-wkt margin match live.json/data.json; both crests correct, team-colour split clean, caption fine",
+  "by": "Juno",
+  "at": "2026-12-17T14:05:00Z"
+ },
+ "ft:cricket:Italy|Kuwait:2026-12-17": {
+  "ok": true,
+  "note": "Scores, overs and 52-run margin match live.json/data.json; Italy and Kuwait flags correct, layout clean, caption fine",
+  "by": "Juno",
+  "at": "2026-12-17T14:05:00Z"
+ },
+ "ft:cricket:Canada|Jersey:2026-12-17": {
+  "ok": false,
+  "note": "Facts match data, but Jersey badge is a low-quality pixelated image with black corners and the large background version looks broken",
+  "by": "Juno",
+  "at": "2026-12-17T14:05:00Z"
+ },
+ "news:sauce-gardner-out-with-neck-fracture": {
+  "ok": false,
+  "note": "Background photo is a cricket stadium, wrong sport for an NFL Colts injury story",
+  "by": "Juno",
+  "at": "2026-12-17T14:05:00Z"
  }
 }
