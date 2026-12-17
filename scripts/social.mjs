@@ -204,7 +204,7 @@ events.sort((a, b) => a.prio - b.prio);
 // ---- fresh free-licence photos from Wikimedia Commons ----
 const Q = { cricket: ['cricket stadium', 'cricket match floodlights', 'Twenty20 cricket match', 'One Day International cricket match', 'cricket ground crowd', 'cricket batsman shot'],
   'premier-league': ['Premier League match stadium', 'football stadium England crowd', 'Premier League football match'], 'champions-league': ['UEFA Champions League match', 'football stadium night match', 'European football stadium crowd'],
-  nba: ['NBA game basketball court crowd', 'NBA basketball game arena'], nfl: ['NFL game stadium', 'American football game stadium'], nhl: ['NHL ice hockey game', 'ice hockey arena game'], f1: ['Formula One car Grand Prix', 'Formula 1 race cars track'] };
+  nba: ['NBA arena interior basketball court', 'basketball arena interior crowd NBA'], nfl: ['NFL game stadium', 'American football game stadium'], nhl: ['NHL ice hockey game', 'ice hockey arena game'], f1: ['Formula One car Grand Prix', 'Formula 1 race cars track'] };
 const VENUE = {
   'sri lanka': ['R. Premadasa Stadium', 'Pallekele International Cricket Stadium', 'Galle International Stadium'], india: ['Wankhede Stadium', 'Eden Gardens', 'Narendra Modi Stadium', 'M. Chinnaswamy Stadium'],
   australia: ['Melbourne Cricket Ground', 'Sydney Cricket Ground', 'Adelaide Oval', 'Perth Stadium'], england: ["Lord's Cricket Ground", 'The Oval cricket', 'Edgbaston Cricket Ground', 'Headingley cricket'],
@@ -224,20 +224,21 @@ const VENUE = {
 const venueQs = names => names.flatMap(n => { if (/grand prix/i.test(n)) return [n + ' Formula One']; if (!n) return []; const k = Object.keys(VENUE).find(x => lc(n).replace(/\s+women$/, '') === x || lc(n).includes(x)); return k ? VENUE[k] : []; });
 const NEG = ' -women -womens -futsal -youth -junior -academy -training -amateur -beach -indoor';
 const OKLIC = /^(cc0|public domain|cc by(-sa)? [\d.]+)/i, BAD = /logo|map|svg|diagram|portrait|signature|statue|ticket|women|futsal|youth|junior|\bu-?\d\d\b|academy|training|wbbl|wpl|plaque|interior of|construction|museum|\b1[89]\d\d\b|\b19[0-8]\d\b/i;
+const POSED = /pose|posing|portrait|meets?|visit|honou?r|ceremony|signing|award|army|navy|air force|military|soldier|sgt\b|airm[ae]n|marine|veteran|headshot|selfie|press conference|interview|warm[- ]?up|training/i;
 const SCENE = /stadium|arena|ground|oval|park|field|centre|center|circuit|grand prix|race|game|match|crowd|\bvs?\b|\bv\b|final|league|cup|cricket|football|basketball|hockey|panorama|view|night|aerial|interior|stand|pitch/i;
 const strip = h => String(h || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 state.used ||= [];
 async function photo(k, seed, names = [], venue = '') {
   const vq = [...(venue ? [venue] : []), ...venueQs(names)]; const qs = [...vq, ...(Q[k] || Q.cricket)]; let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   for (let i = 0; i < qs.length; i++) {
-    const q = i < vq.length ? vq[(h + i) % vq.length] : qs[vq.length + (h + i) % (qs.length - vq.length)];
+    const q = i < vq.length ? vq[i] : qs[vq.length + (h + i) % (qs.length - vq.length)];
     try {
       const u = 'https://commons.wikimedia.org/w/api.php?' + new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrsearch: `${q}${NEG} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '40',
         prop: 'imageinfo', iiprop: 'url|size|extmetadata', iiurlwidth: '1600' });
       const r = await fetch(u, { headers: { 'User-Agent': 'ScoreClubBot/1.0 (https://scoreclub.xyz; scoreclubhelp@gmail.com)' }, signal: AbortSignal.timeout(20000) });
       const pages = Object.values((await r.json()).query?.pages || {});
       const ok = pages.map(p => ({ t: p.title, i: p.imageinfo?.[0] })).filter(({ t, i }) => i && i.width >= 1400 && i.width > i.height * 1.15 && !BAD.test(t)
-        && OKLIC.test(i.extmetadata?.LicenseShortName?.value || '') && !state.used.includes(t) && /\.jpe?g$/i.test(t) && SCENE.test(t));
+        && OKLIC.test(i.extmetadata?.LicenseShortName?.value || '') && !state.used.includes(t) && /\.jpe?g$/i.test(t) && SCENE.test(t) && !POSED.test(t) && !POSED.test(strip(i.extmetadata?.ImageDescription?.value).slice(0, 300)));
       if (!ok.length) continue;
       const c = ok[h % ok.length], m = c.i.extmetadata;
       state.used = [c.t, ...state.used].slice(0, 300);
