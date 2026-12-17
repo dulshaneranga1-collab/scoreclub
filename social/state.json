@@ -16,5 +16,7 @@
   "File:Panorama Ahmedabad Stadium.jpg",
   "File:Eden Gardens, Kolkata street view.jpg"
  ],
- "fail": {}
+ "fail": {
+  "ft:cricket:Adelaide Strikers|Sydney Thunder:2026-12-17": 1
+ }
 }
