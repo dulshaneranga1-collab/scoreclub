@@ -8,8 +8,52 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-17T07:08:44.796Z",
+ "footballAt": "2026-12-17T07:35:10.422Z",
  "cricket": [
+  {
+   "st": "done",
+   "comp": "12th Match · Group B",
+   "h": "Sri Lanka Women U19",
+   "a": "Nepal Women U19",
+   "hs": "176/3 (20)",
+   "as": "90/7 (20)",
+   "note": "Sri Lanka Women U19 won by 86 runs",
+   "t": "Result",
+   "d": "2026-12-16T09:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "11th Match · Group B",
+   "h": "Bangladesh Women U19",
+   "a": "United Arab Emirates Women U19",
+   "hs": "114/7 (20)",
+   "as": "86/9 (20)",
+   "note": "Bangladesh Women U19 won by 28 runs",
+   "t": "Result",
+   "d": "2026-12-16T04:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "4th T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "61/2 (9.1)",
+   "as": "60/10 (12)",
+   "note": "Gambia won by 8 wkts",
+   "t": "Result",
+   "d": "2026-12-16T13:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Italy",
+   "a": "Kuwait",
+   "hs": "",
+   "as": "",
+   "note": "Italy opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-17T03:15:00"
+  },
   {
    "st": "done",
    "comp": "4th Match · Bhutan T20I Tri-Series",
@@ -210,39 +254,6 @@
   },
   {
    "st": "done",
-   "comp": "12th Match · Group B",
-   "h": "Sri Lanka Women U19",
-   "a": "Nepal Women U19",
-   "hs": "176/3 (20)",
-   "as": "90/7 (20)",
-   "note": "Sri Lanka Women U19 won by 86 runs",
-   "t": "Result",
-   "d": "2026-12-16T09:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "11th Match · Group B",
-   "h": "Bangladesh Women U19",
-   "a": "United Arab Emirates Women U19",
-   "hs": "114/7 (20)",
-   "as": "86/9 (20)",
-   "note": "Bangladesh Women U19 won by 28 runs",
-   "t": "Result",
-   "d": "2026-12-16T04:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "4th T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "61/2 (9.1)",
-   "as": "60/10 (12)",
-   "note": "Gambia won by 8 wkts",
-   "t": "Result",
-   "d": "2026-12-16T13:00:00"
-  },
-  {
-   "st": "done",
    "comp": "85th Match · Group A",
    "h": "Rajasthani Yodhas",
    "a": "Karunada Gaja Pade",
@@ -385,8 +396,8 @@
    "d": "2026-12-16T08:15:00"
   }
  ],
- "cricketAt": "2026-12-17T07:08:44.796Z",
- "updated": "2026-12-17T07:08:44.796Z",
+ "cricketAt": "2026-12-17T07:35:10.422Z",
+ "updated": "2026-12-17T07:35:10.422Z",
  "crestsAt": "2026-12-16T16:09:45.742Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
