@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:52:31.516Z",
+ "updated": "2026-12-17T09:16:34.205Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -52,6 +52,126 @@
  },
  "items": [
   {
+   "sport": "serie-a",
+   "id": "zle055n1RfU",
+   "title": "ALL ROUND 14 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
+   "published": "2026-12-17T08:00:32+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "nba",
+   "id": "QQvwENuZU0E",
+   "title": "NBA's Nightly Recap | December 16, 2026",
+   "published": "2026-12-17T06:51:44+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "EtjTBvisDIA",
+   "title": "Austin Reaves TOOK OVER with 35 PTS vs Timberwolves | December 16, 2026",
+   "published": "2026-12-17T06:36:52+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "hnPCnT93foI",
+   "title": "Luka Dončić GOES OFF with 42 PTS vs Timberwolves | December 16, 2026",
+   "published": "2026-12-17T06:33:33+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "m17u0DaL_dw",
+   "title": "LaMelo Ball Sets a CAREER-HIGH 17 Assists vs Lakers | December 16, 2026",
+   "published": "2026-12-17T06:30:05+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nhl",
+   "id": "MXVYQNLf8IE",
+   "title": "Sharks vs. Golden Knights | NHL Highlights | Dec 16, 2026",
+   "published": "2026-12-17T06:29:50+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nba",
+   "id": "ZithC_jmsjI",
+   "title": "NBA's Top 10 Plays of the Night | December 16, 2026",
+   "published": "2026-12-17T06:16:30+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "yhtpbE_39yk",
+   "title": "EXTENDED: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | December 16, 2026",
+   "published": "2026-12-17T06:02:33+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "yy7zZE63yC0",
+   "title": "Chris Haynes & Crew React To Aaron Gordon Being Traded to the Clippers!",
+   "published": "2026-12-17T05:38:37+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "1spaRRJSMa0",
+   "title": "LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 16, 2026",
+   "published": "2026-12-17T05:33:24+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nhl",
+   "id": "BhQOruO8_5A",
+   "title": "Toffoli fools Hill from the Blue Line!",
+   "published": "2026-12-17T05:33:01+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nhl",
+   "id": "JMoNoWjLWDM",
+   "title": "Islanders vs. Avalanche | NHL Highlights | Dec 16, 2026",
+   "published": "2026-12-17T05:18:27+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nhl",
+   "id": "9FE5r6EGYr8",
+   "title": "Canucks vs. Ducks | NHL Highlights | Dec 16, 2026",
+   "published": "2026-12-17T05:15:14+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nhl",
+   "id": "judmQJIirtU",
+   "title": "FIRST Career Hat Trick and on ZERO SHOTS!",
+   "published": "2026-12-17T04:50:39+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nhl",
+   "id": "drRrfhYUUi0",
+   "title": "Rangers vs. Flyers | NHL Highlights | Dec 16, 2026",
+   "published": "2026-12-17T03:32:58+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
    "sport": "nfl",
    "id": "LdvH6Z3VOlY",
    "title": "Power Rankings + Anthony Barr Joins the Show! | Lots To Say",
@@ -76,6 +196,14 @@
    "channel": "NFL"
   },
   {
+   "sport": "serie-a",
+   "id": "MAE2hcfw7fI",
+   "title": "La Viola Through at the Maradona | NAPOLI-FIORENTINA | HIGHLIGHTS |Coppa Italia Frecciarossa 2026/27",
+   "published": "2026-12-16T23:10:45+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
    "sport": "nfl",
    "id": "trq3gseQztk",
    "title": "Top 5 Route Runners in the NFL | Film Watchers",
@@ -90,6 +218,14 @@
    "published": "2026-12-16T22:00:17+00:00",
    "shorts": false,
    "channel": "NFL"
+  },
+  {
+   "sport": "la-liga",
+   "id": "MY996J5MxAk",
+   "title": "VINI JR: ¿COMPRA FANTASY O VENTA? | LALIGA FANTASY SHOW #14",
+   "published": "2026-12-16T21:10:14+00:00",
+   "shorts": false,
+   "channel": "LALIGA EA SPORTS"
   },
   {
    "sport": "nfl",
@@ -114,6 +250,326 @@
    "published": "2026-12-16T18:54:42+00:00",
    "shorts": false,
    "channel": "NFL"
+  },
+  {
+   "sport": "serie-a",
+   "id": "nzVahz9VC6U",
+   "title": "TOP SAVES 🧤 From the Serie A Round 15 | 2026/27",
+   "published": "2026-12-16T18:00:14+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "f1",
+   "id": "qh_ThKx5EZE",
+   "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
+   "published": "2026-12-16T17:30:32+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
+  {
+   "sport": "la-liga",
+   "id": "kEMNn-S332o",
+   "title": "OYARZABAL lo hace TODO en la REAL SOCIEDAD",
+   "published": "2026-12-16T17:00:24+00:00",
+   "shorts": false,
+   "channel": "LALIGA EA SPORTS"
+  },
+  {
+   "sport": "ligue-1",
+   "id": "nAsgn17DTrU",
+   "title": "INTENSITÉ, EXIGENCE, TRAVAIL : DANS LA MÉTHODE VALÉRIEN ISMAËL | INSIDE EXCLUSIF",
+   "published": "2026-12-16T16:00:39+00:00",
+   "shorts": false,
+   "channel": "Ligue 1 McDonald’s"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "Ov0KE9pH-3A",
+   "title": "LIVE 🔴 RB Leipzig vs. Borussia Dortmund | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-16T15:46:23+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "0e7FWbbF81A",
+   "title": "LIVE 🔴 FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-16T15:44:05+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "FihSRn7Vw3w",
+   "title": "LIVE 🔴 SV Darmstadt 98 vs. SpVgg Greuther Fürth | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:29+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "cOJnFcp9JZA",
+   "title": "LIVE 🔴 Hannover 96 vs. 1. FC Kaiserslautern | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:27+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "lwkonC8-0Ec",
+   "title": "LIVE 🔴 1. FC Heidenheim 1846 vs. Eintracht Braunschweig | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:24+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "6Y7x8VibxlY",
+   "title": "LIVE 🔴 VfL Bochum 1848 vs. 1. FC Magdeburg | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:21+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "HB0yuAbBXCk",
+   "title": "LIVE 🔴 Karlsruher SC vs. SG Dynamo Dresden | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:19+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "UHNCqZe2Gj8",
+   "title": "LIVE 🔴 FC St. Pauli vs. Hertha BSC | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:16+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "premier-league",
+   "id": "vqIV75vENHA",
+   "title": "Liverpool Win The Title In Style! | Liverpool v Tottenham Hotspur 2024/25",
+   "published": "2026-12-16T11:00:17+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
+  {
+   "sport": "serie-a",
+   "id": "K__w-Wzb8nc",
+   "title": "LAZIO WIN THE DERBY DELLA CAPITALE 🤩 | LAZIO-ROMA CINEMATIC HIGHLIGHTS | Serie A 2026/27",
+   "published": "2026-12-16T07:00:19+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
+   "id": "UpEhDpSThio",
+   "title": "Passano I Felsinei Ai Rigori | BOLOGNA-PALERMO | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
+   "published": "2026-12-16T01:59:06+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
+   "id": "Rybb4RlxDT0",
+   "title": "Bologna Through On Penalties! | BOLOGNA-PALERMO | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
+   "published": "2026-12-15T22:48:54+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "champions-league",
+   "id": "fJR1ThiEWpY",
+   "title": "Can Kevin De Bruyne Recognise These ICONIC Champions League Goals?",
+   "published": "2026-12-15T17:00:29+00:00",
+   "shorts": false,
+   "channel": "UEFA"
+  },
+  {
+   "sport": "serie-a",
+   "id": "MrSnLE1V7SE",
+   "title": "INTER-TORINO 3-3 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+   "published": "2026-12-15T17:00:28+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "ufc",
+   "id": "yaN-VEwk6Ug",
+   "title": "UFC HIGHLIGHTS TO WATCH WHEN YOU ARE BORED 🥱",
+   "published": "2026-12-15T16:18:30+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
+  {
+   "sport": "f1",
+   "id": "R4rFolPz_sc",
+   "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
+   "published": "2026-12-15T15:00:18+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
+  {
+   "sport": "serie-a",
+   "id": "4zK-bwkZaF0",
+   "title": "NAPOLI-MILAN 1-1 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+   "published": "2026-12-15T15:00:17+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "premier-league",
+   "id": "7O9W_ovcKiw",
+   "title": "BEST Outside of the Boot Goals in the Premier League!",
+   "published": "2026-12-15T14:00:18+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
+  {
+   "sport": "f1",
+   "id": "7WNQ7gfnv6E",
+   "title": "Fred Vasseur Departs Ferrari | All Nine Victories As Team Principal",
+   "published": "2026-12-14T18:03:44+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
+  {
+   "sport": "premier-league",
+   "id": "6ftyCHMniuA",
+   "title": "Szoboszlai OVER Haaland?! EA FC 27 TEAM OF THE YEAR Debate",
+   "published": "2026-12-14T17:45:07+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
+  {
+   "sport": "f1",
+   "id": "1hAWuKaGkyI",
+   "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
+   "published": "2026-12-14T14:15:35+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
+  {
+   "sport": "f1",
+   "id": "8O9FVa-OE-s",
+   "title": "Ugo Ugochukwu's Road To Glory! | 2026 FIA Formula 3 Championship",
+   "published": "2026-12-14T14:00:24+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
+  {
+   "sport": "ufc",
+   "id": "0zwSyGgYq3o",
+   "title": "GREATEST KNOCKOUTS From 2026! 🧨",
+   "published": "2026-12-14T12:45:13+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
+  {
+   "sport": "premier-league",
+   "id": "TFIhX9GYG6k",
+   "title": "EVERY Goal From The Weekend’s Matches | 2026/27 Premier League Highlights",
+   "published": "2026-12-14T00:44:37+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
+  {
+   "sport": "f1",
+   "id": "-IQaTiYfF54",
+   "title": "F1 2026 Season Montage",
+   "published": "2026-12-13T17:00:24+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
+  {
+   "sport": "f1",
+   "id": "vEg5tEG0kSw",
+   "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
+   "published": "2026-12-13T15:00:34+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
+  {
+   "sport": "champions-league",
+   "id": "7Ue4rrHAxp4",
+   "title": "INCREDIBLE Saves Made In The Europa League & Conference League MD6",
+   "published": "2026-12-13T15:00:09+00:00",
+   "shorts": false,
+   "channel": "UEFA"
+  },
+  {
+   "sport": "ufc",
+   "id": "7ukvYGf5Mrg",
+   "title": "Joshua Van vs Manel Kape 🚨 | Full Fight Marathon",
+   "published": "2026-12-13T12:45:37+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
+  {
+   "sport": "ufc",
+   "id": "pHVRhVoY1UI",
+   "title": "Diego Lopes Post-Fight Press Conference | UFC 335",
+   "published": "2026-12-13T07:30:13+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
+  {
+   "sport": "ufc",
+   "id": "6TRD7O1v3jw",
+   "title": "UFC 335: Post-Fight Press Conference",
+   "published": "2026-12-13T07:21:38+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
+  {
+   "sport": "ufc",
+   "id": "NxKqObVEdVI",
+   "title": "Alex Pereira Post-Fight Press Conference | UFC 335",
+   "published": "2026-12-13T06:50:56+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
+  {
+   "sport": "ufc",
+   "id": "0CXvii0RxFY",
+   "title": "Dana White Post-Fight Press Conference | UFC 335",
+   "published": "2026-12-13T06:37:23+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
+  {
+   "sport": "ufc",
+   "id": "rDdKK1MMKFU",
+   "title": "타이틀전에서는 좌절했지만 BMF 챔피언에 등극한 디에고 로페스!",
+   "published": "2026-12-13T06:19:47+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
+  {
+   "sport": "champions-league",
+   "id": "T2uS7r3Fkms",
+   "title": "UEFA eEURO Finals 2026",
+   "published": "2026-12-13T05:04:53+00:00",
+   "shorts": false,
+   "channel": "UEFA"
+  },
+  {
+   "sport": "f1",
+   "id": "jVLBTdbMxzs",
+   "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
+   "published": "2026-12-12T17:00:08+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
+  {
+   "sport": "cricket",
+   "id": "f3rc1D1H7fs",
+   "title": "Six teams want it, but only one will wear it 🥼The #ChampionsTrophy jacket by Anamika Khanna 🙌",
+   "published": "2026-12-04T05:16:39+00:00",
+   "shorts": false,
+   "channel": "ICC"
   }
  ]
 }
