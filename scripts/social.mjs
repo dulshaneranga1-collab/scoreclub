@@ -240,6 +240,25 @@ async function photo(k, seed, names = []) {
   return null;
 }
 const sportOf = key => key.split(':')[1];
+// Download an image ourselves and embed it, so the drawing never depends on a remote site letting the browser load it.
+const UA = { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 ScoreClubBot/1.0 (https://scoreclub.xyz)', Accept: 'image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8' };
+async function inline(url) {
+  if (!url || url.startsWith('data:') || url.startsWith('../')) return url;
+  try {
+    const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(20000) });
+    const type = (r.headers.get('content-type') || '').split(';')[0];
+    if (!r.ok || !type.startsWith('image/')) throw new Error(`${r.status} ${type}`);
+    const b = Buffer.from(await r.arrayBuffer()); if (b.length < 200) throw new Error('empty');
+    return `data:${type};base64,${b.toString('base64')}`;
+  } catch (e) { console.log('Image failed', url.slice(0, 80), e.message); return null; }
+}
+// Synthetic events for the preview workflow only (DRY_RUN + TEST_EVENTS)
+if (DRY && process.env.TEST_EVENTS) {
+  events.push({ key: 'pre:nba:test', prio: 9, p: { kind: 'pre', bg: pick('nba', 'x'), head: 'Tip-off in <span>45 min</span>', comp: 'NBA', h: team('nba', 'Lakers'), a: team('nba', 'Celtics'), note: 'Who wins this one? Tell us below 👇' }, caption: 'test' },
+    { key: 'ft:nhl:test', prio: 9, p: { kind: 'ft', ftLabel: 'FINAL', bg: pick('nhl', 'x'), head: 'Oilers <span>win!</span>', comp: 'NHL', h: team('nhl', 'Oilers', { score: '4' }), a: team('nhl', 'Kings', { score: '2' }), hw: true, aw: false, note: 'Sample' }, caption: 'test' },
+    { key: 'pre:nfl:test', prio: 9, p: { kind: 'pre', bg: pick('nfl', 'x'), head: 'Kick-off in <span>30 min</span>', comp: 'NFL', h: team('nfl', 'Chiefs'), a: team('nfl', 'Bills'), note: 'Sample' }, caption: 'test' },
+    { key: 'pre:premier-league:test', prio: 9, p: { kind: 'pre', bg: pick('premier-league', 'x'), head: 'Kick-off in <span>30 min</span>', comp: 'Premier League', h: team('premier-league', 'Arsenal'), a: team('premier-league', 'Chelsea'), note: 'Sample' }, caption: 'test' });
+}
 
 // ---- draw ----
 let pw; try { pw = await import('playwright-core'); } catch { execSync('npm i --no-save --silent playwright-core@1', { stdio: 'inherit' }); pw = await import('playwright-core'); }
@@ -263,10 +282,19 @@ let me = null;
 for (const e of events) {
   if (state.count >= DAILY_CAP && e.prio > 1) { console.log('Daily cap reached, skipping', e.key); state.seen[e.key] = now; continue; }
   const ph = DRY && process.env.LOCAL_PHOTOS ? null : await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean));
-  if (ph) { e.p.bg = ph.url; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
+  const bgData = ph && await inline(ph.url);
+  if (bgData) { e.p.bg = bgData; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
+  for (const t of [e.p.h, e.p.a]) if (t?.logo) { const d = await inline(t.logo); if (d) t.logo = d; else delete t.logo; }
   await page.evaluate(p => window.draw(p), e.p);
   await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))]));
   await page.waitForTimeout(300);
+  // Never publish a broken image: a logo that failed becomes the letter badge; anything else broken skips the post.
+  const broken = await page.evaluate(() => {
+    const bad = [...document.images].filter(i => !(i.complete && i.naturalWidth > 0));
+    for (const i of bad) if (i.closest('.b')) { const n = i.closest('.tm').querySelector('.n').textContent.trim(); i.closest('.b').textContent = n.split(/\s+/).length > 1 ? n.split(/\s+/).map(w => w[0]).join('').slice(0, 3) : n.slice(0, 3).toUpperCase(); }
+    return [...document.images].filter(i => !(i.complete && i.naturalWidth > 0)).map(i => i.id || i.className || 'img');
+  });
+  if (broken.length) { console.log('Skipping', e.key, '- image did not load:', broken.join(', ')); state.fail ||= {}; state.fail[e.key] = (state.fail[e.key] || 0) + 1; if (state.fail[e.key] >= 3) state.seen[e.key] = now; continue; }
   const jpg = await page.screenshot({ type: 'jpeg', quality: 92 });
   state.fail ||= {};
   if (DRY) state.seen[e.key] = now;
