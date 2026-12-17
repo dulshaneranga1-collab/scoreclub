@@ -8,8 +8,96 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-17T19:54:52.750Z",
+ "footballAt": "2026-12-17T20:16:15.724Z",
  "cricket": [
+  {
+   "st": "done",
+   "comp": "5th T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "157/9 (20)",
+   "as": "128/8 (20)",
+   "note": "Gambia won by 29 runs",
+   "t": "Result",
+   "d": "2026-12-17T13:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Italy",
+   "a": "Kuwait",
+   "hs": "183/10 (43.1)",
+   "as": "235/8 (50)",
+   "note": "Kuwait won by 52 runs",
+   "t": "Result",
+   "d": "2026-12-17T03:15:00"
+  },
+  {
+   "st": "done",
+   "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Jersey",
+   "a": "Canada",
+   "hs": "275/7 (50)",
+   "as": "228/10 (44.2)",
+   "note": "Jersey won by 47 runs",
+   "t": "Result",
+   "d": "2026-12-17T03:15:00"
+  },
+  {
+   "st": "done",
+   "comp": "89th Match · Super 16 (A1 V A3)",
+   "h": "Kadhamba Kings Goa",
+   "a": "Rajasthani Yodhas",
+   "hs": "54/8 (9)",
+   "as": "106/7 (9)",
+   "note": "Rajasthani Yodhas won by 52 runs",
+   "t": "Result",
+   "d": "2026-12-17T15:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "87th Match · Group A",
+   "h": "Vidarbha Kesari",
+   "a": "Kadhamba Kings Goa",
+   "hs": "66/9 (9)",
+   "as": "132/3 (9)",
+   "note": "Kadhamba Kings Goa won by 66 runs",
+   "t": "Result",
+   "d": "2026-12-17T13:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "88th Match · Group A",
+   "h": "Mumbai Royals",
+   "a": "Chhattisgarh Cheetahs",
+   "hs": "34/4 (3)",
+   "as": "32/10 (7.2)",
+   "note": "Mumbai Royals won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-17T11:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "86th Match · Group A",
+   "h": "Uttara Raptors",
+   "a": "Kerala Kathakali Kings XI",
+   "hs": "118/3 (9)",
+   "as": "72/10 (9)",
+   "note": "Uttara Raptors won by 46 runs",
+   "t": "Result",
+   "d": "2026-12-17T09:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "85th Match · Group A",
+   "h": "Rajasthani Yodhas",
+   "a": "Karunada Gaja Pade",
+   "hs": "62/4 (6.1)",
+   "as": "61/10 (9)",
+   "note": "Rajasthani Yodhas won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-16T15:30:00"
+  },
   {
    "st": "live",
    "comp": "1st Test · England tour of South Africa",
@@ -152,98 +240,10 @@
    "note": "Eastern Storm opt to bowl",
    "t": "LIVE",
    "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "5th T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "157/9 (20)",
-   "as": "128/8 (20)",
-   "note": "Gambia won by 29 runs",
-   "t": "Result",
-   "d": "2026-12-17T13:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Italy",
-   "a": "Kuwait",
-   "hs": "183/10 (43.1)",
-   "as": "235/8 (50)",
-   "note": "Kuwait won by 52 runs",
-   "t": "Result",
-   "d": "2026-12-17T03:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Jersey",
-   "a": "Canada",
-   "hs": "275/7 (50)",
-   "as": "228/10 (44.2)",
-   "note": "Jersey won by 47 runs",
-   "t": "Result",
-   "d": "2026-12-17T03:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "89th Match · Super 16 (A1 V A3)",
-   "h": "Kadhamba Kings Goa",
-   "a": "Rajasthani Yodhas",
-   "hs": "54/8 (9)",
-   "as": "106/7 (9)",
-   "note": "Rajasthani Yodhas won by 52 runs",
-   "t": "Result",
-   "d": "2026-12-17T15:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "87th Match · Group A",
-   "h": "Vidarbha Kesari",
-   "a": "Kadhamba Kings Goa",
-   "hs": "66/9 (9)",
-   "as": "132/3 (9)",
-   "note": "Kadhamba Kings Goa won by 66 runs",
-   "t": "Result",
-   "d": "2026-12-17T13:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "88th Match · Group A",
-   "h": "Mumbai Royals",
-   "a": "Chhattisgarh Cheetahs",
-   "hs": "34/4 (3)",
-   "as": "32/10 (7.2)",
-   "note": "Mumbai Royals won by 6 wkts",
-   "t": "Result",
-   "d": "2026-12-17T11:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "86th Match · Group A",
-   "h": "Uttara Raptors",
-   "a": "Kerala Kathakali Kings XI",
-   "hs": "118/3 (9)",
-   "as": "72/10 (9)",
-   "note": "Uttara Raptors won by 46 runs",
-   "t": "Result",
-   "d": "2026-12-17T09:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "85th Match · Group A",
-   "h": "Rajasthani Yodhas",
-   "a": "Karunada Gaja Pade",
-   "hs": "62/4 (6.1)",
-   "as": "61/10 (9)",
-   "note": "Rajasthani Yodhas won by 6 wkts",
-   "t": "Result",
-   "d": "2026-12-16T15:30:00"
   }
  ],
- "cricketAt": "2026-12-17T19:54:52.750Z",
- "updated": "2026-12-17T19:54:52.750Z",
+ "cricketAt": "2026-12-17T20:16:15.724Z",
+ "updated": "2026-12-17T20:16:15.724Z",
  "crestsAt": "2026-12-17T16:24:24.759Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
