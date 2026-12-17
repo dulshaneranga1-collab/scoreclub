@@ -10,6 +10,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 
 const SITE = 'https://scoreclub.xyz';
 const AD_CLIENT = 'ca-pub-3755113564408611';
+// Cloudflare Web Analytics site token (cookieless visitor stats). Keep in step with index.html. Empty = off.
+const CF_TOKEN = 'e463e9632b01492f8970bc845979374a';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const strip = s => String(s ?? '').replace(/<[^>]*>/g, '');
 const read = f => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return null; } };
@@ -158,6 +160,7 @@ function page({ path, title, desc, h1, dek = '', crumb = '', img = 'p-hero.jpg',
 <head>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${AD_CLIENT}" crossorigin="anonymous"></script>
 <meta charset="utf-8">
+<script>(function(t){if(!t)return;var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon',JSON.stringify({token:t,spa:true}));document.head.appendChild(s)})('${CF_TOKEN}')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
