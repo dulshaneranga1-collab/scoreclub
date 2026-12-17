@@ -8,118 +8,8 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-17T11:49:35.268Z",
+ "footballAt": "2026-12-17T12:05:53.632Z",
  "cricket": [
-  {
-   "st": "done",
-   "comp": "86th Match · Group A",
-   "h": "Uttara Raptors",
-   "a": "Kerala Kathakali Kings XI",
-   "hs": "118/3 (9)",
-   "as": "72/10 (9)",
-   "note": "Uttara Raptors won by 46 runs",
-   "t": "Result",
-   "d": "2026-12-17T09:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "85th Match · Group A",
-   "h": "Rajasthani Yodhas",
-   "a": "Karunada Gaja Pade",
-   "hs": "62/4 (6.1)",
-   "as": "61/10 (9)",
-   "note": "Rajasthani Yodhas won by 6 wkts",
-   "t": "Result",
-   "d": "2026-12-16T15:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "84th Match · Group A",
-   "h": "Chhattisgarh Cheetahs",
-   "a": "Uttara Raptors",
-   "hs": "54/9 (9)",
-   "as": "120/7 (9)",
-   "note": "Uttara Raptors won by 66 runs",
-   "t": "Result",
-   "d": "2026-12-16T13:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "83rd Match · Group A",
-   "h": "Karunada Gaja Pade",
-   "a": "Vidarbha Kesari",
-   "hs": "129/6 (9)",
-   "as": "50/10 (6.4)",
-   "note": "Karunada Gaja Pade won by 79 runs",
-   "t": "Result",
-   "d": "2026-12-16T11:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "82nd Match · Group A",
-   "h": "Mumbai Royals",
-   "a": "Kadhamba Kings Goa",
-   "hs": "96/6 (9)",
-   "as": "101/5 (9)",
-   "note": "Kadhamba Kings Goa won by 5 runs",
-   "t": "Result",
-   "d": "2026-12-16T09:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "4th Match · Bhutan T20I Tri-Series",
-   "h": "Bahrain",
-   "a": "Bhutan",
-   "hs": "108/7 (19.1)",
-   "as": "104/10 (19.4)",
-   "note": "Bahrain won by 3 wkts",
-   "t": "Result",
-   "d": "2026-12-16T07:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "12th Match · Group B",
-   "h": "Sri Lanka Women U19",
-   "a": "Nepal Women U19",
-   "hs": "176/3 (20)",
-   "as": "90/7 (20)",
-   "note": "Sri Lanka Women U19 won by 86 runs",
-   "t": "Result",
-   "d": "2026-12-16T09:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "4th T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "61/2 (9.1)",
-   "as": "60/10 (12)",
-   "note": "Gambia won by 8 wkts",
-   "t": "Result",
-   "d": "2026-12-16T13:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Italy",
-   "a": "Kuwait",
-   "hs": "183/10 (43.1)",
-   "as": "235/8 (50)",
-   "note": "Kuwait won by 52 runs",
-   "t": "Result",
-   "d": "2026-12-17T03:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Jersey",
-   "a": "Canada",
-   "hs": "275/7 (50)",
-   "as": "228/10 (44.2)",
-   "note": "Jersey won by 47 runs",
-   "t": "Result",
-   "d": "2026-12-17T03:15:00"
-  },
   {
    "st": "done",
    "comp": "1st ODI · India Women tour of South Africa",
@@ -137,8 +27,8 @@
    "h": "South Africa",
    "a": "England",
    "hs": "",
-   "as": "136/0 (28)",
-   "note": "England opt to bat",
+   "as": "206/2 (45.2)",
+   "note": "Day 1: 2nd Session - England opt to bat",
    "t": "LIVE",
    "d": "2026-12-17T08:00:00"
   },
@@ -231,6 +121,116 @@
    "d": "2026-12-15T21:30:00"
   },
   {
+   "st": "done",
+   "comp": "4th Match · Bhutan T20I Tri-Series",
+   "h": "Bahrain",
+   "a": "Bhutan",
+   "hs": "108/7 (19.1)",
+   "as": "104/10 (19.4)",
+   "note": "Bahrain won by 3 wkts",
+   "t": "Result",
+   "d": "2026-12-16T07:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "12th Match · Group B",
+   "h": "Sri Lanka Women U19",
+   "a": "Nepal Women U19",
+   "hs": "176/3 (20)",
+   "as": "90/7 (20)",
+   "note": "Sri Lanka Women U19 won by 86 runs",
+   "t": "Result",
+   "d": "2026-12-16T09:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "4th T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "61/2 (9.1)",
+   "as": "60/10 (12)",
+   "note": "Gambia won by 8 wkts",
+   "t": "Result",
+   "d": "2026-12-16T13:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Italy",
+   "a": "Kuwait",
+   "hs": "183/10 (43.1)",
+   "as": "235/8 (50)",
+   "note": "Kuwait won by 52 runs",
+   "t": "Result",
+   "d": "2026-12-17T03:15:00"
+  },
+  {
+   "st": "done",
+   "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Jersey",
+   "a": "Canada",
+   "hs": "275/7 (50)",
+   "as": "228/10 (44.2)",
+   "note": "Jersey won by 47 runs",
+   "t": "Result",
+   "d": "2026-12-17T03:15:00"
+  },
+  {
+   "st": "done",
+   "comp": "86th Match · Group A",
+   "h": "Uttara Raptors",
+   "a": "Kerala Kathakali Kings XI",
+   "hs": "118/3 (9)",
+   "as": "72/10 (9)",
+   "note": "Uttara Raptors won by 46 runs",
+   "t": "Result",
+   "d": "2026-12-17T09:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "85th Match · Group A",
+   "h": "Rajasthani Yodhas",
+   "a": "Karunada Gaja Pade",
+   "hs": "62/4 (6.1)",
+   "as": "61/10 (9)",
+   "note": "Rajasthani Yodhas won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-16T15:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "84th Match · Group A",
+   "h": "Chhattisgarh Cheetahs",
+   "a": "Uttara Raptors",
+   "hs": "54/9 (9)",
+   "as": "120/7 (9)",
+   "note": "Uttara Raptors won by 66 runs",
+   "t": "Result",
+   "d": "2026-12-16T13:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "83rd Match · Group A",
+   "h": "Karunada Gaja Pade",
+   "a": "Vidarbha Kesari",
+   "hs": "129/6 (9)",
+   "as": "50/10 (6.4)",
+   "note": "Karunada Gaja Pade won by 79 runs",
+   "t": "Result",
+   "d": "2026-12-16T11:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "82nd Match · Group A",
+   "h": "Mumbai Royals",
+   "a": "Kadhamba Kings Goa",
+   "hs": "96/6 (9)",
+   "as": "101/5 (9)",
+   "note": "Kadhamba Kings Goa won by 5 runs",
+   "t": "Result",
+   "d": "2026-12-16T09:30:00"
+  },
+  {
    "st": "live",
    "comp": "4th Match · Big Bash League 2026-27",
    "h": "Hobart Hurricanes",
@@ -286,8 +286,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-17T11:49:35.268Z",
- "updated": "2026-12-17T11:49:35.268Z",
+ "cricketAt": "2026-12-17T12:05:53.632Z",
+ "updated": "2026-12-17T12:05:53.632Z",
  "crestsAt": "2026-12-16T16:09:45.742Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
