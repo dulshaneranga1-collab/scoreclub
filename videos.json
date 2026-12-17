@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:32:35.328Z",
+ "updated": "2026-12-17T15:46:36.074Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "nhl",
+   "id": "LoKun9QGnvs",
+   "title": "Excitement for Outdoor Hockey in Utah | Road to the NHL Winter Classic | Episode 2",
+   "published": "2026-12-17T14:30:20+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
   {
    "sport": "premier-league",
    "id": "8pfseRCzcMY",
@@ -142,7 +150,7 @@
   {
    "sport": "nba",
    "id": "m17u0DaL_dw",
-   "title": "LaMelo Ball Sets a CAREER-HIGH 17 Assists vs Lakers | December 16, 2026",
+   "title": "LaMelo Ball Drops 22 PTS & A CAREER-HIGH 17 AST vs Lakers! | December 16, 2026",
    "published": "2026-12-17T06:30:05+00:00",
    "shorts": false,
    "channel": "NBA"
@@ -276,6 +284,14 @@
    "channel": "NFL"
   },
   {
+   "sport": "nfl",
+   "id": "Pj5QpHs25B4",
+   "title": "Week 14 Mic'd Up! \"Holy catfish\" | Game Day All Access",
+   "published": "2026-12-16T21:23:58+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
    "sport": "la-liga",
    "id": "MY996J5MxAk",
    "title": "VINI JR: ¿COMPRA FANTASY O VENTA? | LALIGA FANTASY SHOW #14",
@@ -296,14 +312,6 @@
    "id": "vo9CM05vZBY",
    "title": "Cleveland Browns vs New York Giants | 2026 Week 15 Game Preview",
    "published": "2026-12-16T18:54:47+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "G4BwXyRB55Q",
-   "title": "New Orleans Saints vs Tampa Bay Buccaneers | 2026 Week 15 Game Preview",
-   "published": "2026-12-16T18:54:42+00:00",
    "shorts": false,
    "channel": "NFL"
   },
