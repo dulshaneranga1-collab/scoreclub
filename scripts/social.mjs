@@ -307,7 +307,7 @@ async function gfetch(path, opts = {}) {
 let me = null;
 for (const e of events) {
   if (state.count >= DAILY_CAP && e.prio > 1) { console.log('Daily cap reached, skipping', e.key); state.seen[e.key] = now; continue; }
-  const ph = DRY && process.env.LOCAL_PHOTOS ? null : PH ? curatedPhoto(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : process.env.LIVE_PHOTO_SEARCH ? await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : null;
+  const ph = DRY && process.env.LOCAL_PHOTOS ? null : PH ? curatedPhoto(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : process.env.LIVE_PHOTO_SEARCH ? await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : null;
   const bgData = ph && await inline(ph.url);
   if (bgData) { e.p.bg = bgData; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
   for (const t of [e.p.h, e.p.a]) if (t?.logo) { const d = await inline(t.logo); if (d) t.logo = d; else delete t.logo; }
