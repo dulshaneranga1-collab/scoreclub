@@ -11,7 +11,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
 const SITE = 'https://scoreclub.xyz';
 const AD_CLIENT = 'ca-pub-3755113564408611';
 // Cloudflare Web Analytics site token (cookieless visitor stats). Keep in step with index.html. Empty = off.
-const CF_TOKEN = '';
+const CF_TOKEN = 'e463e9632b01492f8970bc845979374a';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const strip = s => String(s ?? '').replace(/<[^>]*>/g, '');
 const read = f => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return null; } };
