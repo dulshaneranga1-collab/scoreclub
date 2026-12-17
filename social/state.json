@@ -1,1 +1,28 @@
-{"seen": {"pre:cricket:India|Sri Lanka:2026-12-16": 1797406550125, "news:pathirana-breaks-ipl-auction-record": 1797411285166, "news:joon-sets-uncapped-ipl-auction-record": 1797417102992, "pre:nba:Grizzlies|Heat:2026-12-17": 1797464892081, "pre:nba:Timberwolves|Lakers:2026-12-17": 1797470238519, "ft:cricket:India|Sri Lanka:2026-12-17": 1797475581309, "news:liverpool-kids-power-into-semis": 1797492914648}, "day": "2026-12-17", "count": 3, "used": ["File:The Kop at Anfield Stadium, Liverpool - geograph.org.uk - 5885064.jpg", "File:Michael Phelps (34075119650) (2).jpg", "File:Australian batsman keeps the ball down (5108055476).jpg", "File:View of Motera.JPG", "File:Panorama Ahmedabad Stadium.jpg", "File:Eden Gardens, Kolkata street view.jpg"], "fail": {}}
+{
+ "seen": {
+  "pre:cricket:India|Sri Lanka:2026-12-16": 1797406550125,
+  "news:pathirana-breaks-ipl-auction-record": 1797411285166,
+  "news:joon-sets-uncapped-ipl-auction-record": 1797417102992,
+  "pre:nba:Grizzlies|Heat:2026-12-17": 1797464892081,
+  "pre:nba:Timberwolves|Lakers:2026-12-17": 1797470238519,
+  "ft:cricket:India|Sri Lanka:2026-12-17": 1797475581309,
+  "news:liverpool-kids-power-into-semis": 1797492914648,
+  "ft:cricket:Adelaide Strikers|Sydney Thunder:2026-12-17": 1797496188457,
+  "news:nuggets-trade-gordon-to-clippers": 1797496188457
+ },
+ "day": "2026-12-17",
+ "count": 4,
+ "used": [
+  "File:NBA basketball, Raptors in Phoenix.jpg",
+  "File:The Kop at Anfield Stadium, Liverpool - geograph.org.uk - 5885064.jpg",
+  "File:Michael Phelps (34075119650) (2).jpg",
+  "File:Australian batsman keeps the ball down (5108055476).jpg",
+  "File:View of Motera.JPG",
+  "File:Panorama Ahmedabad Stadium.jpg",
+  "File:Eden Gardens, Kolkata street view.jpg"
+ ],
+ "fail": {},
+ "published": {
+  "news:liverpool-kids-power-into-semis": 1797496188457
+ }
+}
