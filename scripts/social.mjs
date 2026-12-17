@@ -18,6 +18,8 @@ const now = +process.env.NOW_MS || Date.now();
 const D = JSON.parse(readFileSync('data.json', 'utf8'));
 const L = existsSync('live.json') ? JSON.parse(readFileSync('live.json', 'utf8')) : {};
 const firstRun = !existsSync(STATE);
+// social/extra.json: matches the score feed missed, added by hand ({"cricket":[...]} in live.json format)
+if (existsSync('social/extra.json')) { const x = JSON.parse(readFileSync('social/extra.json', 'utf8')); L.cricket = [...(L.cricket || []), ...(x.cricket || [])]; }
 const state = firstRun ? { seen: {}, day: '', count: 0 } : JSON.parse(readFileSync(STATE, 'utf8'));
 const today = new Date(now + TZ).toISOString().slice(0, 10);
 if (state.day !== today) { state.day = today; state.count = 0; }
@@ -70,7 +72,9 @@ const bigUS = (key, g) => key === 'nfl' ? !!g.tag : (topOf(key, g.h, 5) && topOf
 const BG = { cricket: ['p-cricket.jpg', 'p-cricket2.jpg', 'p-cball.jpg'], 'premier-league': ['p-pl.jpg'], 'champions-league': ['p-ucl.jpg'],
   nba: ['p-nba.jpg'], nfl: ['p-nfl.jpg', 'p-nflball.jpg'], nhl: ['p-nhl.jpg'], f1: ['p-f1.jpg', 'p-f1b.jpg'] };
 const pick = (k, seed) => { const a = BG[k] || ['p-hero.jpg']; let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0; return '../' + a[h % a.length]; };
-const crest = (k, n) => (k === 'nba' || k === 'nfl' || k === 'nhl') ? LOGO[k]?.[n] : (L.crests || {})[n];
+const NBA_AB = { Hawks: 'atl', Celtics: 'bos', Nets: 'bkn', Hornets: 'cha', Bulls: 'chi', Cavaliers: 'cle', Mavericks: 'dal', Nuggets: 'den', Pistons: 'det', Warriors: 'gs', Rockets: 'hou', Pacers: 'ind',
+  Clippers: 'lac', Lakers: 'lal', Grizzlies: 'mem', Heat: 'mia', Bucks: 'mil', Timberwolves: 'min', Pelicans: 'no', Knicks: 'ny', Thunder: 'okc', Magic: 'orl', '76ers': 'phi', Suns: 'phx', 'Trail Blazers': 'por', Kings: 'sac', Spurs: 'sa', Raptors: 'tor', Jazz: 'utah', Wizards: 'wsh' };
+const crest = (k, n) => k === 'nba' && NBA_AB[n] ? `https://a.espncdn.com/i/teamlogos/nba/500/${NBA_AB[n]}.png` : (k === 'nba' || k === 'nfl' || k === 'nhl') ? LOGO[k]?.[n] : (L.crests || {})[n];
 const flag = n => { const f = lc(n).replace(/\s+women$/, '').trim().replace(/\s+/g, '-') + '.svg'; return existsSync(f) ? '../' + f : null; };
 const team = (k, n, extra = {}) => ({ name: n, ...(k === 'cricket' ? (flag(n) ? { flag: flag(n) } : {}) : crest(k, n) ? { logo: crest(k, n) } : {}), ...extra });
 const cs = s => { const m = String(s || '').match(/^(\d+\/\d+|\d+)(?:\s*\(([\d.]+)\))?/); return m ? { score: m[1], overs: m[2] ? `${m[2]} overs` : '' } : null; };
@@ -216,6 +220,7 @@ const VENUE = {
 const venueQs = names => names.flatMap(n => { if (/grand prix/i.test(n)) return [n + ' Formula One']; if (!n) return []; const k = Object.keys(VENUE).find(x => lc(n).replace(/\s+women$/, '') === x || lc(n).includes(x)); return k ? VENUE[k] : []; });
 const NEG = ' -women -womens -futsal -youth -junior -academy -training -amateur -beach -indoor';
 const OKLIC = /^(cc0|public domain|cc by(-sa)? [\d.]+)/i, BAD = /logo|map|svg|diagram|portrait|signature|statue|ticket|women|futsal|youth|junior|\bu-?\d\d\b|academy|training|wbbl|wpl|plaque|interior of|construction|museum|\b1[89]\d\d\b|\b19[0-8]\d\b/i;
+const SCENE = /stadium|arena|ground|oval|park|field|centre|center|circuit|grand prix|race|game|match|crowd|\bvs?\b|\bv\b|final|league|cup|cricket|football|basketball|hockey|panorama|view|night|aerial|interior|stand|pitch/i;
 const strip = h => String(h || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 state.used ||= [];
 async function photo(k, seed, names = []) {
@@ -228,7 +233,7 @@ async function photo(k, seed, names = []) {
       const r = await fetch(u, { headers: { 'User-Agent': 'ScoreClubBot/1.0 (https://scoreclub.xyz; scoreclubhelp@gmail.com)' }, signal: AbortSignal.timeout(20000) });
       const pages = Object.values((await r.json()).query?.pages || {});
       const ok = pages.map(p => ({ t: p.title, i: p.imageinfo?.[0] })).filter(({ t, i }) => i && i.width >= 1400 && i.width > i.height * 1.15 && !BAD.test(t)
-        && OKLIC.test(i.extmetadata?.LicenseShortName?.value || '') && !state.used.includes(t) && /\.jpe?g$/i.test(t));
+        && OKLIC.test(i.extmetadata?.LicenseShortName?.value || '') && !state.used.includes(t) && /\.jpe?g$/i.test(t) && SCENE.test(t));
       if (!ok.length) continue;
       const c = ok[h % ok.length], m = c.i.extmetadata;
       state.used = [c.t, ...state.used].slice(0, 300);

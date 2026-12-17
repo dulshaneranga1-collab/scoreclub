@@ -49,8 +49,17 @@ if (FD) {
 // Cricket: at most one call every 15 minutes, to stay inside 100 calls a day.
 if (CD && (!prev.cricketAt || now - new Date(prev.cricketAt) >= 15.5 * 60e3)) {
   try {
-    const j = await getJSON(`https://api.cricapi.com/v1/currentMatches?apikey=${encodeURIComponent(CD)}&offset=0`);
+    // currentMatches returns 25 matches per page. On busy days (many domestic games) internationals can sit on page 2,
+    // so alternate pages (still one call per run, inside the 100-a-day limit) and keep the other page's last data.
+    const CACHE = 'cricket-cache.json', cache = existsSync(CACHE) ? JSON.parse(readFileSync(CACHE, 'utf8')) : {};
+    const off = cache.total > 25 && cache.off === 0 ? 25 : 0;
+    const j = await getJSON(`https://api.cricapi.com/v1/currentMatches?apikey=${encodeURIComponent(CD)}&offset=${off}`);
     if (j.status !== 'success') throw new Error(j.reason || j.status);
+    const total = j.info?.totalRows || 0, other = (cache.pages || {})[off ? 0 : 25] || [];
+    const keep = m => (m.matchStarted && !m.matchEnded) || (m.matchEnded && m.dateTimeGMT && recent(m.dateTimeGMT + 'Z', 30));
+    writeFileSync(CACHE, JSON.stringify({ off, total, pages: total > 25 ? { ...(cache.pages || {}), [off]: (j.data || []).filter(keep) } : {} }));
+    j.data = [...(j.data || []), ...(total > 25 ? other.filter(m => !(j.data || []).some(x => x.id === m.id)) : [])];
+    console.log(`Cricket feed: page ${off ? 2 : 1}, ${j.data.length} of ${total} matches`);
     const fmt = s => `${s.r}/${s.w}${s.o != null ? ` (${s.o})` : ''}`;
     // Give each innings to the team named in it; in one-innings games (T20/ODI) each side bats once.
     const split = m => {

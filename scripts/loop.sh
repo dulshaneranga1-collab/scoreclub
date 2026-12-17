@@ -11,8 +11,8 @@ for i in $(seq 1 "$ROUNDS"); do
   if [ "$i" = 1 ] || [ "$i" = 7 ]; then node scripts/videos.mjs || echo "Videos skipped"; fi
   node scripts/social.mjs || echo "Social posts skipped"
   node scripts/prerender.mjs || echo "Prerender skipped"
-  if [ -n "$(git status --porcelain live.json videos.json index.html social/state.json)" ]; then
-    git add live.json videos.json index.html social/state.json
+  if [ -n "$(git status --porcelain live.json videos.json index.html social/state.json cricket-cache.json 2>/dev/null)" ]; then
+    git add live.json videos.json index.html social/state.json $(ls cricket-cache.json 2>/dev/null)
     git commit -qm "Live scores and videos"
     for t in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
     gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null 2>&1 || echo "Pages build request skipped"
