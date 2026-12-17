@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:42:45.834Z",
+ "updated": "2026-12-17T01:52:17.856Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -52,6 +52,22 @@
  },
  "items": [
   {
+   "sport": "nfl",
+   "id": "mMqGCQFU9sQ",
+   "title": "Who’s in and Who’s Out of Playoffs + Bucky Brooks Joins the Show | The NFL Report",
+   "published": "2026-12-17T01:08:57+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
+   "sport": "nfl",
+   "id": "oMsf7STu7L4",
+   "title": "Week 15 Playoff Bracket Revealed: Who’s In, Who’s out according to Next Gen Stats",
+   "published": "2026-12-17T00:34:48+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
    "sport": "serie-a",
    "id": "MAE2hcfw7fI",
    "title": "La Viola Through at the Maradona | NAPOLI-FIORENTINA | HIGHLIGHTS |Coppa Italia Frecciarossa 2026/27",
@@ -60,12 +76,28 @@
    "channel": "Serie A"
   },
   {
+   "sport": "nfl",
+   "id": "trq3gseQztk",
+   "title": "Top 5 Route Runners in the NFL | Film Watchers",
+   "published": "2026-12-16T23:00:26+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
    "sport": "nhl",
    "id": "GywskS1HR_Y",
    "title": "Dan and Chris from Empty Netters join Never Offside  | Season 3, Episode 12",
    "published": "2026-12-16T22:12:10+00:00",
    "shorts": false,
    "channel": "NHL"
+  },
+  {
+   "sport": "nfl",
+   "id": "8lNHuM-TyDo",
+   "title": "Why Finding a Franchise Quarterback Is Getting Harder | 40s and Free Agents",
+   "published": "2026-12-16T22:00:17+00:00",
+   "shorts": false,
+   "channel": "NFL"
   },
   {
    "sport": "la-liga",
@@ -112,38 +144,6 @@
    "id": "sXPXvGBeSMo",
    "title": "Indianapolis Colts vs Tennessee Titans | 2026 Week 15 Game Preview",
    "published": "2026-12-16T18:54:38+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "R7RTp4kDBBQ",
-   "title": "Chicago Bears vs Buffalo Bills | 2026 Week 15 Game Preview",
-   "published": "2026-12-16T18:54:35+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "hdIqDKYuQGU",
-   "title": "Miami Dolphins vs Green Bay Packers | 2026 Week 15 Game Preview",
-   "published": "2026-12-16T18:54:31+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "g1J4D4v5fHY",
-   "title": "San Francisco 49ers vs Los Angeles Chargers | 2026 Week 15 Game Preview",
-   "published": "2026-12-16T18:54:26+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "Q1Fm0ya6qeI",
-   "title": "New England Patriots vs Kansas City Chiefs | 2026 Week 15 Game Preview",
-   "published": "2026-12-16T18:54:23+00:00",
    "shorts": false,
    "channel": "NFL"
   },
