@@ -8,8 +8,173 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-17T10:20:34.858Z",
+ "footballAt": "2026-12-17T10:37:10.875Z",
  "cricket": [
+  {
+   "st": "done",
+   "comp": "1st ODI · India Women tour of South Africa",
+   "h": "South Africa Women",
+   "a": "India Women",
+   "hs": "206/10 (44.5)",
+   "as": "286/10 (48.2)",
+   "note": "India Women won by 80 runs",
+   "t": "Result",
+   "d": "2026-12-16T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "1st Test · England tour of South Africa",
+   "h": "South Africa",
+   "a": "England",
+   "hs": "",
+   "as": "136/0 (28)",
+   "note": "England opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "2nd ODI · Sri Lanka tour of India",
+   "h": "India",
+   "a": "Sri Lanka",
+   "hs": "397/8 (50)",
+   "as": "301/10 (39.4)",
+   "note": "India won by 96 runs",
+   "t": "Result",
+   "d": "2026-12-16T08:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "TEST",
+   "h": "North West - Eastvaal Renault Dragons",
+   "a": "Knights",
+   "hs": "",
+   "as": "",
+   "note": "Knights opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "24th Match · CSA Four-Day Series Division One 2026-27",
+   "h": "Dolphins",
+   "a": "Titans",
+   "hs": "",
+   "as": "",
+   "note": "Titans opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "23rd Match · CSA Four-Day Series Division One 2026-27",
+   "h": "Warriors",
+   "a": "Western Province",
+   "hs": "",
+   "as": "",
+   "note": "Western Province opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "22nd Match · CSA Four-Day Series Division One 2026-27",
+   "h": "Boland",
+   "a": "Lions",
+   "hs": "",
+   "as": "",
+   "note": "Lions opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "Qualifier 1 · International League T20 2026",
+   "h": "Gulf Giants",
+   "a": "Abu Dhabi Knight Riders",
+   "hs": "182/5 (20)",
+   "as": "220/6 (20)",
+   "note": "Abu Dhabi Knight Riders won by 38 runs",
+   "t": "Result",
+   "d": "2026-12-16T14:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "2nd Test · New Zealand tour of Australia",
+   "h": "Australia",
+   "a": "New Zealand",
+   "hs": "",
+   "as": "240/4 (86)",
+   "note": "Day 1: Stumps - New Zealand opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T00:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "10th Match · Plunket Shield 2026-27",
+   "h": "Central Districts",
+   "a": "Auckland",
+   "hs": "127/10 (36.5) & 253/7 (96)",
+   "as": "147/10 (47.4) & 261/10 (83.1)",
+   "note": "Day 3: Stumps - Central Districts need 29 runs",
+   "t": "LIVE",
+   "d": "2026-12-15T21:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "4th Match · Bhutan T20I Tri-Series",
+   "h": "Bahrain",
+   "a": "Bhutan",
+   "hs": "108/7 (19.1)",
+   "as": "104/10 (19.4)",
+   "note": "Bahrain won by 3 wkts",
+   "t": "Result",
+   "d": "2026-12-16T07:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "12th Match · Group B",
+   "h": "Sri Lanka Women U19",
+   "a": "Nepal Women U19",
+   "hs": "176/3 (20)",
+   "as": "90/7 (20)",
+   "note": "Sri Lanka Women U19 won by 86 runs",
+   "t": "Result",
+   "d": "2026-12-16T09:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "4th T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "61/2 (9.1)",
+   "as": "60/10 (12)",
+   "note": "Gambia won by 8 wkts",
+   "t": "Result",
+   "d": "2026-12-16T13:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Italy",
+   "a": "Kuwait",
+   "hs": "116/6 (32)",
+   "as": "235/8 (50)",
+   "note": "Italy need 120 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T03:15:00"
+  },
+  {
+   "st": "live",
+   "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Jersey",
+   "a": "Canada",
+   "hs": "275/7 (50)",
+   "as": "189/6 (37.4)",
+   "note": "Canada need 87 runs in 74 balls",
+   "t": "LIVE",
+   "d": "2026-12-17T03:15:00"
+  },
   {
    "st": "live",
    "comp": "86th Match · Group A",
@@ -64,175 +229,10 @@
    "note": "Kadhamba Kings Goa won by 5 runs",
    "t": "Result",
    "d": "2026-12-16T09:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "4th Match · Bhutan T20I Tri-Series",
-   "h": "Bahrain",
-   "a": "Bhutan",
-   "hs": "108/7 (19.1)",
-   "as": "104/10 (19.4)",
-   "note": "Bahrain won by 3 wkts",
-   "t": "Result",
-   "d": "2026-12-16T07:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "12th Match · Group B",
-   "h": "Sri Lanka Women U19",
-   "a": "Nepal Women U19",
-   "hs": "176/3 (20)",
-   "as": "90/7 (20)",
-   "note": "Sri Lanka Women U19 won by 86 runs",
-   "t": "Result",
-   "d": "2026-12-16T09:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "11th Match · Group B",
-   "h": "Bangladesh Women U19",
-   "a": "United Arab Emirates Women U19",
-   "hs": "114/7 (20)",
-   "as": "86/9 (20)",
-   "note": "Bangladesh Women U19 won by 28 runs",
-   "t": "Result",
-   "d": "2026-12-16T04:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "4th T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "61/2 (9.1)",
-   "as": "60/10 (12)",
-   "note": "Gambia won by 8 wkts",
-   "t": "Result",
-   "d": "2026-12-16T13:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Italy",
-   "a": "Kuwait",
-   "hs": "116/6 (32)",
-   "as": "235/8 (50)",
-   "note": "Italy need 120 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T03:15:00"
-  },
-  {
-   "st": "live",
-   "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Jersey",
-   "a": "Canada",
-   "hs": "275/7 (50)",
-   "as": "189/6 (37.4)",
-   "note": "Canada need 87 runs in 74 balls",
-   "t": "LIVE",
-   "d": "2026-12-17T03:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "1st ODI · India Women tour of South Africa",
-   "h": "South Africa Women",
-   "a": "India Women",
-   "hs": "206/10 (44.5)",
-   "as": "286/10 (48.2)",
-   "note": "India Women won by 80 runs",
-   "t": "Result",
-   "d": "2026-12-16T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "1st Test · England tour of South Africa",
-   "h": "South Africa",
-   "a": "England",
-   "hs": "",
-   "as": "91/0 (17.3)",
-   "note": "Day 1: 1st Session - England opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "2nd ODI · Sri Lanka tour of India",
-   "h": "India",
-   "a": "Sri Lanka",
-   "hs": "397/8 (50)",
-   "as": "301/10 (39.4)",
-   "note": "India won by 96 runs",
-   "t": "Result",
-   "d": "2026-12-16T08:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "24th Match · CSA Four-Day Series Division One 2026-27",
-   "h": "Dolphins",
-   "a": "Titans",
-   "hs": "",
-   "as": "",
-   "note": "Titans opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "Qualifier 1 · International League T20 2026",
-   "h": "Gulf Giants",
-   "a": "Abu Dhabi Knight Riders",
-   "hs": "182/5 (20)",
-   "as": "220/6 (20)",
-   "note": "Abu Dhabi Knight Riders won by 38 runs",
-   "t": "Result",
-   "d": "2026-12-16T14:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "2nd Test · New Zealand tour of Australia",
-   "h": "Australia",
-   "a": "New Zealand",
-   "hs": "",
-   "as": "240/4 (86)",
-   "note": "Day 1: Stumps - New Zealand opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-17T00:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "10th Match · Plunket Shield 2026-27",
-   "h": "Central Districts",
-   "a": "Auckland",
-   "hs": "127/10 (36.5) & 253/7 (96)",
-   "as": "147/10 (47.4) & 261/10 (83.1)",
-   "note": "Day 3: Stumps - Central Districts need 29 runs",
-   "t": "LIVE",
-   "d": "2026-12-15T21:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "4th Match · Big Bash League 2026-27",
-   "h": "Hobart Hurricanes",
-   "a": "Brisbane Heat",
-   "hs": "111/3 (12.3)",
-   "as": "",
-   "note": "Brisbane Heat opt to bowl",
-   "t": "LIVE",
-   "d": "2026-12-17T08:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "3rd Match · Big Bash League 2026-27",
-   "h": "Sydney Thunder",
-   "a": "Adelaide Strikers",
-   "hs": "205/8 (20)",
-   "as": "223/3 (20)",
-   "note": "Adelaide Strikers won by 18 runs",
-   "t": "Result",
-   "d": "2026-12-16T08:15:00"
   }
  ],
- "cricketAt": "2026-12-17T10:20:34.858Z",
- "updated": "2026-12-17T10:20:34.858Z",
+ "cricketAt": "2026-12-17T10:37:10.875Z",
+ "updated": "2026-12-17T10:37:10.875Z",
  "crestsAt": "2026-12-16T16:09:45.742Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
@@ -536,6 +536,10 @@
   "England": "https://g.cricapi.com/iapi/23-637877072894080569.webp?w=48",
   "Hobart Hurricanes": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48",
   "Dolphins": "https://g.cricapi.com/iapi/20-637993514627926036.webp?w=48",
-  "Titans": "https://g.cricapi.com/iapi/89-637987557693726758.webp?w=48"
+  "Titans": "https://g.cricapi.com/iapi/89-637987557693726758.webp?w=48",
+  "Knights": "https://g.cricapi.com/iapi/40-637992688759741358.webp?w=48",
+  "Warriors": "https://g.cricapi.com/iapi/98-637987556857963180.webp?w=48",
+  "Western Province": "https://g.cricapi.com/iapi/104-637987555401464222.webp?w=48",
+  "Lions": "https://g.cricapi.com/iapi/43-638016114998237773.webp?w=48"
  }
 }
