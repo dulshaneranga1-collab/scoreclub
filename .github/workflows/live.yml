@@ -24,4 +24,5 @@ jobs:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
           CRICKETDATA_KEY: ${{ secrets.CRICKETDATA_KEY }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
           GH_TOKEN: ${{ github.token }}

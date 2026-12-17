@@ -313,6 +313,22 @@ async function photo(k, seed, names = [], venue = '') {
 }
 const sportOf = key => key.split(':')[1];
 // Live photo search is off until the hand-checked photo set (social/photos.json) is in place.
+// Action photos from Pexels (free licence, commercial use allowed) when the PEXELS_KEY secret is set.
+const PEXELS = process.env.PEXELS_KEY;
+const PQ = { cricket: ['cricket match batsman', 'cricket bowler action', 'cricket match stadium crowd'], 'premier-league': ['football match action', 'soccer players match stadium'], 'champions-league': ['soccer match night stadium', 'football match action'],
+  nba: ['basketball game action', 'basketball dunk game'], nfl: ['american football game action'], nhl: ['ice hockey game action'], f1: ['formula 1 race car track'], ufc: ['mma fight cage'] };
+async function pexelsPhoto(k, seed) {
+  if (!PEXELS) return null;
+  const qs = PQ[k] || PQ.cricket; let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  try {
+    const r = await fetch(`https://api.pexels.com/v1/search?${new URLSearchParams({ query: qs[h % qs.length], orientation: 'landscape', per_page: '40' })}`, { headers: { Authorization: PEXELS }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const ph = ((await r.json()).photos || []).filter(p => p.width >= 1600 && !(state.used || []).includes('pexels:' + p.id));
+    if (!ph.length) return null;
+    const c = ph[h % ph.length]; state.used = ['pexels:' + c.id, ...(state.used || [])].slice(0, 300);
+    return { url: c.src.large2x || c.src.large, credit: `${c.photographer} · Pexels`, caption: `📷 ${c.photographer} on Pexels` };
+  } catch (e) { console.log('Pexels skipped:', e.message); return null; }
+}
 const PH = existsSync('social/photos.json') ? JSON.parse(readFileSync('social/photos.json', 'utf8')) : null;
 // Only photos a person has checked (social/photos.json). Venue first, then the home team's ground, then the sport's pool.
 function curatedPhoto(k, seed, names = [], venue = '') {
@@ -357,7 +373,8 @@ await page.goto('file://' + resolve('social/post.html'));
 
 for (const e of events) {
   if (state.count >= DAILY_CAP && e.prio > 1) { console.log('Daily cap reached, skipping', e.key); state.seen[e.key] = now; continue; }
-  const ph = DRY && process.env.LOCAL_PHOTOS ? null : PH ? curatedPhoto(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : process.env.LIVE_PHOTO_SEARCH ? await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : null;
+  const sk = e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key);
+  const ph = DRY && process.env.LOCAL_PHOTOS ? null : (await pexelsPhoto(sk, e.key)) || (PH ? curatedPhoto(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : process.env.LIVE_PHOTO_SEARCH ? await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : null);
   const bgData = ph && await inline(ph.url);
   if (bgData) { e.p.bg = bgData; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
   for (const t of [e.p.h, e.p.a]) if (t?.logo) { const d = await inline(t.logo); if (d) t.logo = d; else delete t.logo; }
