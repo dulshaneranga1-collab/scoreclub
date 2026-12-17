@@ -1,0 +1,22 @@
+{
+ "key": "brk:cricket:Canada|Jersey:2026-12-17",
+ "kind": "brk",
+ "caption": "🏏 Innings break: Jersey post 275/7 in 50 overs.\nCanada need 276 to win. Can Jersey defend it?\n\nFollow the chase live on scoreclub.xyz\n\n#Cricket #CricketLive #Jersey #Canada #ScoreClub",
+ "drafted": "2026-12-17T08:46:57.443Z",
+ "expires": "2026-12-17T09:56:57.443Z",
+ "facts": {
+  "head": "Target 276",
+  "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
+  "h": {
+   "name": "Jersey",
+   "score": "275/7",
+   "overs": "50 overs"
+  },
+  "a": {
+   "name": "Canada",
+   "score": "Yet to bat"
+  },
+  "note": "Canada need 276 to win. Can Jersey defend it?",
+  "photo": "site photo"
+ }
+}
