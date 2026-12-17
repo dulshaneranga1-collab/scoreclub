@@ -1,0 +1,836 @@
+{
+ "sport": {
+  "cricket": [
+   {
+    "title": "File:MCG under lights.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/MCG_under_lights.jpg/1920px-MCG_under_lights.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pattav2 (talk) · Public domain"
+   },
+   {
+    "title": "File:Australia vs India.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Australia_vs_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Rick212 · CC BY 2.0"
+   },
+   {
+    "title": "File:A One Day International at Trent Bridge - geograph.org.uk - 7605487.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/A_One_Day_International_at_Trent_Bridge_-_geograph.org.uk_-_7605487.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "John Sutton · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:SharjahCricket.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/SharjahCricket.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "The original uploader was PaddyBriggs at English Wikipedia. · Public domain"
+   },
+   {
+    "title": "File:India vs Pakistan @ Edgbaston (9393429152).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/India_vs_Pakistan_%40_Edgbaston_%289393429152%29.jpg/1920px-India_vs_Pakistan_%40_Edgbaston_%289393429152%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "wonker from London, United Kingdom · CC BY 2.0"
+   },
+   {
+    "title": "File:Lords match in progress.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Lords_match_in_progress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Flickr user, hobbs luton · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Lords-Cricket-Ground-Pavilion-06-08-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Yorkspotter · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Lords Cricket Ground, London (Ank Kumar) 02.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_02.jpg/1920px-Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Lords Cricket Ground, London (Ank Kumar) 08.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_08.jpg/1920px-Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Lords Cricket Ground, London (Ank Kumar) 01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_01.jpg/1920px-Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Melbourne (AU), View from Eureka Tower, Melbourne Cricket Ground -- 2019 -- 1450.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg/1920px-Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dietmar Rabich · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Melbourne Cricket Ground Panorama.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Melbourne_Cricket_Ground_Panorama.jpg/1920px-Melbourne_Cricket_Ground_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "[https://www.flickr.com/photos/richardmunckton/ Richard Munc · CC BY 2.0"
+   },
+   {
+    "title": "File:Sydney Cricket Ground (24509044622).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Sydney_Cricket_Ground_%2824509044622%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Marc Dalmulder from Hamlyn Terrace, Australia · CC BY 2.0"
+   },
+   {
+    "title": "File:Sydney Cricket Ground, during the 2017-18 Ashes.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "www.davidmolloyphotography.com · CC BY 2.0"
+   },
+   {
+    "title": "File:Sydney Cricket Ground, during the 2017-18 Ashes-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "www.davidmolloyphotography.com · CC BY 2.0"
+   },
+   {
+    "title": "File:Sydney Cricket Ground Members Pavilion 3 January 2020.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sydney_Cricket_Ground_Members_Pavilion_3_January_2020.jpg/1920px-Sydney_Cricket_Ground_Members_Pavilion_3_January_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Simeon King · CC BY-SA 4.0"
+   }
+  ],
+  "premier-league": [
+   {
+    "title": "File:Liverpool anfield road stadium.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/1920px-Liverpool_anfield_road_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arne Müseler · CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:Anfield Stadium, Liverpool - geograph.org.uk - 5885062.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Anfield_Stadium%2C_Liverpool_-_geograph.org.uk_-_5885062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Mike Pennington · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:The Kop at Anfield Stadium, Liverpool - geograph.org.uk - 5885064.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_Kop_at_Anfield_Stadium%2C_Liverpool_-_geograph.org.uk_-_5885064.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Mike Pennington · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Anfield stadium in May 2024.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Anfield_stadium_in_May_2024.jpg/1920px-Anfield_stadium_in_May_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "FYI2023 · CC0"
+   },
+   {
+    "title": "File:Manchester United Old Trafford.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/1920px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arne Müseler · CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:Manchester , Trafford - Old Trafford Football Stadium - geograph.org.uk - 3725302.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Manchester_%2C_Trafford_-_Old_Trafford_Football_Stadium_-_geograph.org.uk_-_3725302.jpg/1920px-Manchester_%2C_Trafford_-_Old_Trafford_Football_Stadium_-_geograph.org.uk_-_3725302.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lewis Clarke · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Manchester , Trafford - Old Trafford Football Stadium - geograph.org.uk - 3725310.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Manchester_%2C_Trafford_-_Old_Trafford_Football_Stadium_-_geograph.org.uk_-_3725310.jpg/1920px-Manchester_%2C_Trafford_-_Old_Trafford_Football_Stadium_-_geograph.org.uk_-_3725310.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lewis Clarke · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:City of Manchester Stadium 2023 cropped.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/City_of_Manchester_Stadium_2023_cropped.jpg/1920px-City_of_Manchester_Stadium_2023_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arne Müseler, cropped by Blackcat · CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:Etihad Stadium, Manchester City Football Club (Ank Kumar, Infosys) 16.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg/1920px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Etihad Stadium, Manchester City Football Club (Ank Kumar, Infosys) 12.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_12.jpg/1920px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Etihad Stadium, Manchester City Football Club (Ank Kumar, Infosys) 03.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_03.jpg/1920px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:London Stamford Bridge.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/London_Stamford_Bridge.jpg/1920px-London_Stamford_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arne Müseler · CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:Stamford Bridge Stadium Football Pitch, 2.22.2013.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Stamford_Bridge_Stadium_Football_Pitch%2C_2.22.2013.jpg/1920px-Stamford_Bridge_Stadium_Football_Pitch%2C_2.22.2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "WorldTraveller101 · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Inside Stamford Bridge Stadium - Chelsea v Peterborough - geograph.org.uk - 5253336.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg/1920px-Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Richard Humphrey · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Stamford Bridge Stadium Tour (50298591908).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Stamford_Bridge_Stadium_Tour_%2850298591908%29.jpg/1920px-Stamford_Bridge_Stadium_Tour_%2850298591908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel from Glasgow, United Kingdom · CC BY 2.0"
+   },
+   {
+    "title": "File:Stamford Bridge Stadium Tour (50298592193).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Stamford_Bridge_Stadium_Tour_%2850298592193%29.jpg/1920px-Stamford_Bridge_Stadium_Tour_%2850298592193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel from Glasgow, United Kingdom · CC BY 2.0"
+   },
+   {
+    "title": "File:London Tottenham Hotspur Stadium.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/1920px-London_Tottenham_Hotspur_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arne Müseler · CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:South stand of Tottenham Hotspur Stadium, December 2020.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/South_stand_of_Tottenham_Hotspur_Stadium%2C_December_2020.jpg/1920px-South_stand_of_Tottenham_Hotspur_Stadium%2C_December_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hzh · CC BY-SA 4.0"
+   }
+  ],
+  "champions-league": [
+   {
+    "title": "File:איצטדיון בלומפילד המחודש, ספטמבר 2019.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/%D7%90%D7%99%D7%A6%D7%98%D7%93%D7%99%D7%95%D7%9F_%D7%91%D7%9C%D7%95%D7%9E%D7%A4%D7%99%D7%9C%D7%93_%D7%94%D7%9E%D7%97%D7%95%D7%93%D7%A9%2C_%D7%A1%D7%A4%D7%98%D7%9E%D7%91%D7%A8_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "אביחי טבק · CC BY 3.0"
+   },
+   {
+    "title": "File:UEFA Champions League Final Cardiff 2017.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/UEFA_Champions_League_Final_Cardiff_2017.jpg/1920px-UEFA_Champions_League_Final_Cardiff_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Markos90 · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:UEFA Champions League Final Cardiff 2017 adjusted.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/UEFA_Champions_League_Final_Cardiff_2017_adjusted.jpg/1920px-UEFA_Champions_League_Final_Cardiff_2017_adjusted.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Markos90, cropped by Blackcat · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Old Trafford (2003 UEFA Champions League Final).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Old_Trafford_%282003_UEFA_Champions_League_Final%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "manc72 (Matthew Wilkinson) · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:2017-18 UEFA Champions League, Qarabağ FK vs AS Roma, Baku Olympic Stadium.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2017-18_UEFA_Champions_League%2C_Qaraba%C4%9F_FK_vs_AS_Roma%2C_Baku_Olympic_Stadium.jpg/1920px-2017-18_UEFA_Champions_League%2C_Qaraba%C4%9F_FK_vs_AS_Roma%2C_Baku_Olympic_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Nasibli95 · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Stadio San Paolo Panoramica Champions League.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Stadio_San_Paolo_Panoramica_Champions_League.jpg/1920px-Stadio_San_Paolo_Panoramica_Champions_League.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gaetano Capaldo · CC BY 4.0"
+   },
+   {
+    "title": "File:Dynamo stadium Minsk Champions league BATE-Real Madrid.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Dynamo_stadium_Minsk_Champions_league_BATE-Real_Madrid.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Griser · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Santiagobernabeupanoramav45.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Santiagobernabeupanoramav45.JPG/1920px-Santiagobernabeupanoramav45.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "لا روسا · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Estadio Santiago Bernabéu Madrid.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Zoser · CC BY 4.0"
+   },
+   {
+    "title": "File:Real Madrid's Santiago Bernabéu Stadium, Madrid, Spain (Ank Kumar) 05.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Real_Madrid%27s_Santiago_Bernab%C3%A9u_Stadium%2C_Madrid%2C_Spain_%28Ank_Kumar%29_05.jpg/1920px-Real_Madrid%27s_Santiago_Bernab%C3%A9u_Stadium%2C_Madrid%2C_Spain_%28Ank_Kumar%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:2014. Camp Nou. Més que un club. Barcelona B40.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg/1920px-2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Luis Miguel Bugallo Sánchez (Lmbuga) · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Camp Nou aerial (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Camp_Nou_aerial_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Oh-Barcelona.com from Barcelona, Spain · CC BY 2.0"
+   },
+   {
+    "title": "File:Camp Nou - FC Barcelona - Barcelona.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Camp_Nou_-_FC_Barcelona_-_Barcelona.jpg/1920px-Camp_Nou_-_FC_Barcelona_-_Barcelona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "JaflaumS05 · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:-2009-04-18 Camp Nou stadium, Barcalona, Spain (8).JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/-2009-04-18_Camp_Nou_stadium%2C_Barcalona%2C_Spain_%288%29.JPG/1920px--2009-04-18_Camp_Nou_stadium%2C_Barcalona%2C_Spain_%288%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolfo · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Allianz arena daylight Richard Bartz.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Allianz_arena_daylight_Richard_Bartz.jpg/1920px-Allianz_arena_daylight_Richard_Bartz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Richard Bartz, Munich aka Makro Freak · CC BY-SA 2.5"
+   },
+   {
+    "title": "File:Allianz arena golden hour Richard Bartz.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Allianz_arena_golden_hour_Richard_Bartz.jpg/1920px-Allianz_arena_golden_hour_Richard_Bartz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Richard Bartz, Munich aka Makro Freak · CC BY-SA 2.5"
+   },
+   {
+    "title": "File:Allianz arena at night Richard Bartz.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Allianz_arena_at_night_Richard_Bartz.jpg/1920px-Allianz_arena_at_night_Richard_Bartz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Richard Bartz, Munich aka Makro Freak · CC BY-SA 2.5"
+   },
+   {
+    "title": "File:Allianz-Arena-München.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Allianz-Arena-M%C3%BCnchen.jpg/1920px-Allianz-Arena-M%C3%BCnchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tobias Alt, Tobi 87 · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Paris Parc des Princes 1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Paris_Parc_des_Princes_1.jpg/1920px-Paris_Parc_des_Princes_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Валерий Дед · CC BY 3.0"
+   },
+   {
+    "title": "File:Parc des Princes depuis le parcage visiteurs 24.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Parc_des_Princes_depuis_le_parcage_visiteurs_24.jpg/1920px-Parc_des_Princes_depuis_le_parcage_visiteurs_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zakarie Faibis · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Parc des princes - Ligue 1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Parc_des_princes_-_Ligue_1.jpg/1920px-Parc_des_princes_-_Ligue_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kilyac · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Parc des Princes depuis le parcage visiteurs 21.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Parc_des_Princes_depuis_le_parcage_visiteurs_21.jpg/1920px-Parc_des_Princes_depuis_le_parcage_visiteurs_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zakarie Faibis · CC BY-SA 4.0"
+   }
+  ],
+  "nba": [
+   {
+    "title": "File:NBA basketball, Raptors in Phoenix.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/NBA_basketball%2C_Raptors_in_Phoenix.jpg/1920px-NBA_basketball%2C_Raptors_in_Phoenix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Cltjames · CC0"
+   }
+  ],
+  "nfl": [
+   {
+    "title": "File:2026 NFL Madrid Game 1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/2026_NFL_Madrid_Game_1.jpg/1920px-2026_NFL_Madrid_Game_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Badefa · CC0"
+   },
+   {
+    "title": "File:2026 NFL Madrid Game 2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2026_NFL_Madrid_Game_2.jpg/1920px-2026_NFL_Madrid_Game_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Badefa · CC0"
+   },
+   {
+    "title": "File:2025 NFL Madrid Game 2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2025_NFL_Madrid_Game_2.jpg/1920px-2025_NFL_Madrid_Game_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Badefa · CC0"
+   },
+   {
+    "title": "File:2025 NFL Madrid Game 1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2025_NFL_Madrid_Game_1.jpg/1920px-2025_NFL_Madrid_Game_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Badefa · CC0"
+   },
+   {
+    "title": "File:Levi's Stadium 2015 (1846039).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Levi%27s_Stadium_2015_%281846039%29.jpg/1920px-Levi%27s_Stadium_2015_%281846039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Robert Hernandez Villalta · CC0"
+   },
+   {
+    "title": "File:061123Broncos-Chiefs02.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/061123Broncos-Chiefs02.jpg/1920px-061123Broncos-Chiefs02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Conman33 · CC BY-SA 3.0"
+   }
+  ],
+  "nhl": [],
+  "f1": [
+   {
+    "title": "File:2010 Malaysian GP opening lap.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2010_Malaysian_GP_opening_lap.jpg/1920px-2010_Malaysian_GP_opening_lap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Morio · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:2015 Malaysian GP opening lap.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2015_Malaysian_GP_opening_lap.jpg/1920px-2015_Malaysian_GP_opening_lap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Morio · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:First lap 2014 Bahrain Grand Prix (3).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/First_lap_2014_Bahrain_Grand_Prix_%283%29.jpg/1920px-First_lap_2014_Bahrain_Grand_Prix_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Habeed Hameed · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:2018 Austrian Grand Prix turn 1 (43147259711).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2018_Austrian_Grand_Prix_turn_1_%2843147259711%29.jpg/1920px-2018_Austrian_Grand_Prix_turn_1_%2843147259711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "https://www.flickr.com/photos/pedrik · CC BY 2.0"
+   },
+   {
+    "title": "File:2014 Formula 1 Gulf Air Bahrain Grand Prix (13712824774).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2014_Formula_1_Gulf_Air_Bahrain_Grand_Prix_%2813712824774%29.jpg/1920px-2014_Formula_1_Gulf_Air_Bahrain_Grand_Prix_%2813712824774%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Habeed Hameed · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:2014 Formula 1 Gulf Air Bahrain Grand Prix (13712608815).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2014_Formula_1_Gulf_Air_Bahrain_Grand_Prix_%2813712608815%29.jpg/1920px-2014_Formula_1_Gulf_Air_Bahrain_Grand_Prix_%2813712608815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Habeed Hameed · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:2014 Formula 1 Gulf Air Bahrain Grand Prix (13712828154).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2014_Formula_1_Gulf_Air_Bahrain_Grand_Prix_%2813712828154%29.jpg/1920px-2014_Formula_1_Gulf_Air_Bahrain_Grand_Prix_%2813712828154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Habeed Hameed · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:2018 Austrian Grand Prix start (29275475958).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/2018_Austrian_Grand_Prix_start_%2829275475958%29.jpg/1920px-2018_Austrian_Grand_Prix_start_%2829275475958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "https://www.flickr.com/photos/pedrik · CC BY 2.0"
+   },
+   {
+    "title": "File:F1 2013 Belgian Grand Prix - Start.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/F1_2013_Belgian_Grand_Prix_-_Start.jpg/1920px-F1_2013_Belgian_Grand_Prix_-_Start.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Malte89N · CC BY-SA 3.0"
+   }
+  ]
+ },
+ "venue": {
+  "chinnaswamy": [
+   {
+    "title": "File:Chinnaswamy Stadium during India vs New Zealand Test Match,October 2024 2.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_2.jpg/1920px-Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Raghavan2010 · CC0"
+   },
+   {
+    "title": "File:Chinnaswamy Stadium May 2014.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Chinnaswamy_Stadium_May_2014.jpg/1920px-Chinnaswamy_Stadium_May_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Visdaviva · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Chinnaswamy Stadium during India vs New Zealand Test Match,October 2024.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024.jpg/1920px-Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Raghavan2010 · CC0"
+   },
+   {
+    "title": "File:Chinnaswamy Stadium MI vs RCB.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Chinnaswamy_Stadium_MI_vs_RCB.jpg/1920px-Chinnaswamy_Stadium_MI_vs_RCB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ashwin Kumar · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Chinnaswamy Stadium during India vs New Zealand Test Match,October 2024 3.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_3.jpg/1920px-Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match%2COctober_2024_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Raghavan2010 · CC0"
+   }
+  ],
+  "wankhede": [
+   {
+    "title": "File:Wankhede ICC WCF.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Wankhede_ICC_WCF.jpg/1920px-Wankhede_ICC_WCF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "G patkar · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Wankhede Stadium (86312941).jpeg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Wankhede_Stadium_%2886312941%29.jpeg/1920px-Wankhede_Stadium_%2886312941%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anand Desai · CC BY 3.0"
+   },
+   {
+    "title": "File:Wankhede Stadium.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Wankhede_Stadium.jpg/1920px-Wankhede_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "G patkar · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Wankhede stadium.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Wankhede_stadium.jpg/1920px-Wankhede_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Manas46951 · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Wankhede Panoramic ICC WCF cropped.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Wankhede_Panoramic_ICC_WCF_cropped.jpg/1920px-Wankhede_Panoramic_ICC_WCF_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wankhede_Panoramic_ICC_WCF.jpg: G patkar derivative work: Ne · CC BY-SA 3.0"
+   }
+  ],
+  "eden": [
+   {
+    "title": "File:Eden Garden Stadium Kolkata MB01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Eden_Garden_Stadium_Kolkata_MB01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Marajozkee · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Eden Gardens Cricket Stadium.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Eden_Gardens_Cricket_Stadium.jpg/1920px-Eden_Gardens_Cricket_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hemang Rindani · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Eden Gardens.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Eden_Gardens.jpg/1920px-Eden_Gardens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chippu Abraham from Gurgaon, India · CC BY-SA 2.0"
+   }
+  ],
+  "ahmedabad": [
+   {
+    "title": "File:Motera Stadium Ahmedabad Panorama.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Motera_Stadium_Ahmedabad_Panorama.jpg/1920px-Motera_Stadium_Ahmedabad_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hardik jadeja · CC BY 3.0"
+   },
+   {
+    "title": "File:Narendra Modi Stadium view from the gallery.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Narendra_Modi_Stadium_view_from_the_gallery.jpg/1920px-Narendra_Modi_Stadium_view_from_the_gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "A Cricket Premi · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Narendra modi stadium 2023 Final between India and Australia.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg/1920px-Narendra_modi_stadium_2023_Final_between_India_and_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ishi6181 · CC0"
+   }
+  ],
+  "premadasa": [
+   {
+    "title": "File:The clouds roll in.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/The_clouds_roll_in.jpg/1920px-The_clouds_roll_in.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "James Harris · CC BY 2.0"
+   }
+  ],
+  "galle": [
+   {
+    "title": "File:Galle International Stadium (2).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Galle_International_Stadium_%282%29.jpg/1920px-Galle_International_Stadium_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ji-Elle · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Galle Fort galle international cricket stadium viewed from moon bastion (2182557756).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Galle_Fort_galle_international_cricket_stadium_viewed_from_moon_bastion_%282182557756%29.jpg/1920px-Galle_Fort_galle_international_cricket_stadium_viewed_from_moon_bastion_%282182557756%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Shehal Joseph from Kotte, Sri Lanka · CC BY 2.0"
+   },
+   {
+    "title": "File:Galle Stadium from Galle Fort.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Galle_Stadium_from_Galle_Fort.jpg/1920px-Galle_Stadium_from_Galle_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Price Zero · CC BY-SA 4.0"
+   }
+  ],
+  "mcg": [
+   {
+    "title": "File:Melbourne (AU), View from Eureka Tower, Melbourne Cricket Ground -- 2019 -- 1450.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg/1920px-Melbourne_%28AU%29%2C_View_from_Eureka_Tower%2C_Melbourne_Cricket_Ground_--_2019_--_1450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dietmar Rabich · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Melbourne Cricket Ground Panorama.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Melbourne_Cricket_Ground_Panorama.jpg/1920px-Melbourne_Cricket_Ground_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "[https://www.flickr.com/photos/richardmunckton/ Richard Munc · CC BY 2.0"
+   }
+  ],
+  "scg": [
+   {
+    "title": "File:Sydney Cricket Ground (24509044622).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Sydney_Cricket_Ground_%2824509044622%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Marc Dalmulder from Hamlyn Terrace, Australia · CC BY 2.0"
+   },
+   {
+    "title": "File:Sydney Cricket Ground, during the 2017-18 Ashes.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "www.davidmolloyphotography.com · CC BY 2.0"
+   },
+   {
+    "title": "File:Sydney Cricket Ground, during the 2017-18 Ashes-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sydney_Cricket_Ground%2C_during_the_2017-18_Ashes-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "www.davidmolloyphotography.com · CC BY 2.0"
+   },
+   {
+    "title": "File:Sydney Cricket Ground Members Pavilion 3 January 2020.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sydney_Cricket_Ground_Members_Pavilion_3_January_2020.jpg/1920px-Sydney_Cricket_Ground_Members_Pavilion_3_January_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Simeon King · CC BY-SA 4.0"
+   }
+  ],
+  "lords": [
+   {
+    "title": "File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Lords-Cricket-Ground-Pavilion-06-08-2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Yorkspotter · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Lords Cricket Ground, London (Ank Kumar) 02.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_02.jpg/1920px-Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Lords Cricket Ground, London (Ank Kumar) 08.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_08.jpg/1920px-Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Lords Cricket Ground, London (Ank Kumar) 01.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_01.jpg/1920px-Lords_Cricket_Ground%2C_London_%28Ank_Kumar%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar · CC BY-SA 4.0"
+   }
+  ],
+  "oval": [
+   {
+    "title": "File:Oval Cricket Ground - geograph.org.uk - 6374861.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Oval_Cricket_Ground_-_geograph.org.uk_-_6374861.jpg/1920px-Oval_Cricket_Ground_-_geograph.org.uk_-_6374861.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marathon · CC BY-SA 2.0"
+   }
+  ],
+  "anfield": [
+   {
+    "title": "File:Liverpool anfield road stadium.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/1920px-Liverpool_anfield_road_stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arne Müseler · CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:Anfield Stadium, Liverpool - geograph.org.uk - 5885062.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Anfield_Stadium%2C_Liverpool_-_geograph.org.uk_-_5885062.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Mike Pennington · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:The Kop at Anfield Stadium, Liverpool - geograph.org.uk - 5885064.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_Kop_at_Anfield_Stadium%2C_Liverpool_-_geograph.org.uk_-_5885064.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Mike Pennington · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Anfield stadium in May 2024.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Anfield_stadium_in_May_2024.jpg/1920px-Anfield_stadium_in_May_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "FYI2023 · CC0"
+   }
+  ],
+  "oldtrafford": [
+   {
+    "title": "File:Manchester United Old Trafford.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Manchester_United_Old_Trafford.jpg/1920px-Manchester_United_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arne Müseler · CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:Manchester , Trafford - Old Trafford Football Stadium - geograph.org.uk - 3725302.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Manchester_%2C_Trafford_-_Old_Trafford_Football_Stadium_-_geograph.org.uk_-_3725302.jpg/1920px-Manchester_%2C_Trafford_-_Old_Trafford_Football_Stadium_-_geograph.org.uk_-_3725302.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lewis Clarke · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Manchester , Trafford - Old Trafford Football Stadium - geograph.org.uk - 3725310.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Manchester_%2C_Trafford_-_Old_Trafford_Football_Stadium_-_geograph.org.uk_-_3725310.jpg/1920px-Manchester_%2C_Trafford_-_Old_Trafford_Football_Stadium_-_geograph.org.uk_-_3725310.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lewis Clarke · CC BY-SA 2.0"
+   }
+  ],
+  "etihad": [
+   {
+    "title": "File:City of Manchester Stadium 2023 cropped.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/City_of_Manchester_Stadium_2023_cropped.jpg/1920px-City_of_Manchester_Stadium_2023_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arne Müseler, cropped by Blackcat · CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:Etihad Stadium, Manchester City Football Club (Ank Kumar, Infosys) 16.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg/1920px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Etihad Stadium, Manchester City Football Club (Ank Kumar, Infosys) 12.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_12.jpg/1920px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank kumar · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Etihad Stadium, Manchester City Football Club (Ank Kumar, Infosys) 03.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_03.jpg/1920px-Etihad_Stadium%2C_Manchester_City_Football_Club_%28Ank_Kumar%2C_Infosys%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank kumar · CC BY-SA 4.0"
+   }
+  ],
+  "stamford": [
+   {
+    "title": "File:London Stamford Bridge.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/London_Stamford_Bridge.jpg/1920px-London_Stamford_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arne Müseler · CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:Stamford Bridge Stadium Football Pitch, 2.22.2013.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Stamford_Bridge_Stadium_Football_Pitch%2C_2.22.2013.jpg/1920px-Stamford_Bridge_Stadium_Football_Pitch%2C_2.22.2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "WorldTraveller101 · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Inside Stamford Bridge Stadium - Chelsea v Peterborough - geograph.org.uk - 5253336.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg/1920px-Inside_Stamford_Bridge_Stadium_-_Chelsea_v_Peterborough_-_geograph.org.uk_-_5253336.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Richard Humphrey · CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Stamford Bridge Stadium Tour (50298591908).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Stamford_Bridge_Stadium_Tour_%2850298591908%29.jpg/1920px-Stamford_Bridge_Stadium_Tour_%2850298591908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel from Glasgow, United Kingdom · CC BY 2.0"
+   },
+   {
+    "title": "File:Stamford Bridge Stadium Tour (50298592193).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Stamford_Bridge_Stadium_Tour_%2850298592193%29.jpg/1920px-Stamford_Bridge_Stadium_Tour_%2850298592193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Daniel from Glasgow, United Kingdom · CC BY 2.0"
+   }
+  ],
+  "spurs": [
+   {
+    "title": "File:London Tottenham Hotspur Stadium.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/1920px-London_Tottenham_Hotspur_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arne Müseler · CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:South stand of Tottenham Hotspur Stadium, December 2020.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/South_stand_of_Tottenham_Hotspur_Stadium%2C_December_2020.jpg/1920px-South_stand_of_Tottenham_Hotspur_Stadium%2C_December_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hzh · CC BY-SA 4.0"
+   }
+  ],
+  "bernabeu": [
+   {
+    "title": "File:Santiagobernabeupanoramav45.JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Santiagobernabeupanoramav45.JPG/1920px-Santiagobernabeupanoramav45.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "لا روسا · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Estadio Santiago Bernabéu Madrid.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Zoser · CC BY 4.0"
+   },
+   {
+    "title": "File:Real Madrid's Santiago Bernabéu Stadium, Madrid, Spain (Ank Kumar) 05.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Real_Madrid%27s_Santiago_Bernab%C3%A9u_Stadium%2C_Madrid%2C_Spain_%28Ank_Kumar%29_05.jpg/1920px-Real_Madrid%27s_Santiago_Bernab%C3%A9u_Stadium%2C_Madrid%2C_Spain_%28Ank_Kumar%29_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ank Kumar · CC BY-SA 4.0"
+   }
+  ],
+  "campnou": [
+   {
+    "title": "File:2014. Camp Nou. Més que un club. Barcelona B40.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg/1920px-2014._Camp_Nou._M%C3%A9s_que_un_club._Barcelona_B40.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Luis Miguel Bugallo Sánchez (Lmbuga) · CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Camp Nou aerial (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Camp_Nou_aerial_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Oh-Barcelona.com from Barcelona, Spain · CC BY 2.0"
+   },
+   {
+    "title": "File:Camp Nou - FC Barcelona - Barcelona.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Camp_Nou_-_FC_Barcelona_-_Barcelona.jpg/1920px-Camp_Nou_-_FC_Barcelona_-_Barcelona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "JaflaumS05 · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:-2009-04-18 Camp Nou stadium, Barcalona, Spain (8).JPG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/-2009-04-18_Camp_Nou_stadium%2C_Barcalona%2C_Spain_%288%29.JPG/1920px--2009-04-18_Camp_Nou_stadium%2C_Barcalona%2C_Spain_%288%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolfo · CC BY-SA 4.0"
+   }
+  ],
+  "allianz": [
+   {
+    "title": "File:Allianz arena daylight Richard Bartz.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Allianz_arena_daylight_Richard_Bartz.jpg/1920px-Allianz_arena_daylight_Richard_Bartz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Richard Bartz, Munich aka Makro Freak · CC BY-SA 2.5"
+   },
+   {
+    "title": "File:Allianz arena golden hour Richard Bartz.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Allianz_arena_golden_hour_Richard_Bartz.jpg/1920px-Allianz_arena_golden_hour_Richard_Bartz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Richard Bartz, Munich aka Makro Freak · CC BY-SA 2.5"
+   },
+   {
+    "title": "File:Allianz arena at night Richard Bartz.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Allianz_arena_at_night_Richard_Bartz.jpg/1920px-Allianz_arena_at_night_Richard_Bartz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Richard Bartz, Munich aka Makro Freak · CC BY-SA 2.5"
+   },
+   {
+    "title": "File:Allianz-Arena-München.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Allianz-Arena-M%C3%BCnchen.jpg/1920px-Allianz-Arena-M%C3%BCnchen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tobias Alt, Tobi 87 · CC BY-SA 4.0"
+   }
+  ],
+  "parc": [
+   {
+    "title": "File:Paris Parc des Princes 1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Paris_Parc_des_Princes_1.jpg/1920px-Paris_Parc_des_Princes_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Валерий Дед · CC BY 3.0"
+   },
+   {
+    "title": "File:Parc des Princes depuis le parcage visiteurs 24.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Parc_des_Princes_depuis_le_parcage_visiteurs_24.jpg/1920px-Parc_des_Princes_depuis_le_parcage_visiteurs_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zakarie Faibis · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Parc des princes - Ligue 1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Parc_des_princes_-_Ligue_1.jpg/1920px-Parc_des_princes_-_Ligue_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kilyac · CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Parc des Princes depuis le parcage visiteurs 21.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Parc_des_Princes_depuis_le_parcage_visiteurs_21.jpg/1920px-Parc_des_Princes_depuis_le_parcage_visiteurs_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Zakarie Faibis · CC BY-SA 4.0"
+   }
+  ]
+ },
+ "venueNames": {
+  "chinnaswamy": "chinnaswamy",
+  "wankhede": "wankhede",
+  "eden gardens": "eden",
+  "narendra modi": "ahmedabad",
+  "motera": "ahmedabad",
+  "premadasa": "premadasa",
+  "galle": "galle",
+  "melbourne cricket": "mcg",
+  "sydney cricket": "scg",
+  "lord's": "lords",
+  "lords": "lords",
+  "the oval": "oval",
+  "kennington": "oval",
+  "anfield": "anfield",
+  "old trafford": "oldtrafford",
+  "etihad": "etihad",
+  "city of manchester": "etihad",
+  "stamford bridge": "stamford",
+  "tottenham hotspur stadium": "spurs",
+  "bernab": "bernabeu",
+  "camp nou": "campnou",
+  "allianz arena": "allianz",
+  "parc des princes": "parc"
+ },
+ "team": {
+  "india": [
+   "wankhede",
+   "eden",
+   "ahmedabad",
+   "chinnaswamy"
+  ],
+  "sri lanka": [
+   "premadasa",
+   "galle"
+  ],
+  "australia": [
+   "mcg",
+   "scg"
+  ],
+  "england": [
+   "lords",
+   "oval"
+  ],
+  "liverpool": [
+   "anfield"
+  ],
+  "man united": [
+   "oldtrafford"
+  ],
+  "manchester united": [
+   "oldtrafford"
+  ],
+  "man city": [
+   "etihad"
+  ],
+  "manchester city": [
+   "etihad"
+  ],
+  "chelsea": [
+   "stamford"
+  ],
+  "tottenham": [
+   "spurs"
+  ],
+  "spurs": [
+   "spurs"
+  ],
+  "real madrid": [
+   "bernabeu"
+  ],
+  "barça": [
+   "campnou"
+  ],
+  "barcelona": [
+   "campnou"
+  ],
+  "bayern": [
+   "allianz"
+  ],
+  "psg": [
+   "parc"
+  ],
+  "paris saint": [
+   "parc"
+  ],
+  "mumbai indians": [
+   "wankhede"
+  ],
+  "kolkata knight riders": [
+   "eden"
+  ],
+  "royal challengers": [
+   "chinnaswamy"
+  ],
+  "gujarat titans": [
+   "ahmedabad"
+  ]
+ }
+}
