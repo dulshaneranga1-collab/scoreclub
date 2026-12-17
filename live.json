@@ -8,37 +8,73 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-17T03:55:40.709Z",
+ "footballAt": "2026-12-17T04:15:13.270Z",
  "cricket": [
   {
    "st": "done",
-   "comp": "12th Match · Group B",
-   "h": "Sri Lanka Women U19",
-   "a": "Nepal Women U19",
-   "hs": "176/3 (20)",
-   "as": "90/7 (20)",
-   "note": "Sri Lanka Women U19 won by 86 runs",
-   "t": "Result"
+   "comp": "85th Match · Group A",
+   "h": "Rajasthani Yodhas",
+   "a": "Karunada Gaja Pade",
+   "hs": "62/4 (6.1)",
+   "as": "61/10 (9)",
+   "note": "Rajasthani Yodhas won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-16T15:30:00"
   },
   {
    "st": "done",
-   "comp": "11th Match · Group B",
-   "h": "Bangladesh Women U19",
-   "a": "United Arab Emirates Women U19",
-   "hs": "114/7 (20)",
-   "as": "86/9 (20)",
-   "note": "Bangladesh Women U19 won by 28 runs",
-   "t": "Result"
+   "comp": "84th Match · Group A",
+   "h": "Chhattisgarh Cheetahs",
+   "a": "Uttara Raptors",
+   "hs": "54/9 (9)",
+   "as": "120/7 (9)",
+   "note": "Uttara Raptors won by 66 runs",
+   "t": "Result",
+   "d": "2026-12-16T13:30:00"
   },
   {
    "st": "done",
-   "comp": "4th T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "61/2 (9.1)",
-   "as": "60/10 (12)",
-   "note": "Gambia won by 8 wkts",
-   "t": "Result"
+   "comp": "83rd Match · Group A",
+   "h": "Karunada Gaja Pade",
+   "a": "Vidarbha Kesari",
+   "hs": "129/6 (9)",
+   "as": "50/10 (6.4)",
+   "note": "Karunada Gaja Pade won by 79 runs",
+   "t": "Result",
+   "d": "2026-12-16T11:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "82nd Match · Group A",
+   "h": "Mumbai Royals",
+   "a": "Kadhamba Kings Goa",
+   "hs": "96/6 (9)",
+   "as": "101/5 (9)",
+   "note": "Kadhamba Kings Goa won by 5 runs",
+   "t": "Result",
+   "d": "2026-12-16T09:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "1st ODI · India Women tour of South Africa",
+   "h": "South Africa Women",
+   "a": "India Women",
+   "hs": "206/10 (44.5)",
+   "as": "286/10 (48.2)",
+   "note": "India Women won by 80 runs",
+   "t": "Result",
+   "d": "2026-12-16T08:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
+   "h": "Sikkim",
+   "a": "Manipur",
+   "hs": "203/4 (45.5)",
+   "as": "197/10 (48.2)",
+   "note": "Sikkim won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -48,7 +84,8 @@
    "hs": "108/7 (19.1)",
    "as": "104/10 (19.4)",
    "note": "Bahrain won by 3 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T07:30:00"
   },
   {
    "st": "done",
@@ -58,7 +95,8 @@
    "hs": "182/3 (20)",
    "as": "166/10 (19.4)",
    "note": "Bahrain won by 16 runs",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -68,7 +106,8 @@
    "hs": "210/10 (49)",
    "as": "358/7 (50)",
    "note": "Hyderabad won by 148 runs",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -78,7 +117,8 @@
    "hs": "290/7 (44.1)",
    "as": "286/9 (50)",
    "note": "Gujarat won by 3 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -88,7 +128,8 @@
    "hs": "209/10 (46.3)",
    "as": "211/3 (28.2)",
    "note": "Mumbai won by 7 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -98,7 +139,8 @@
    "hs": "186/4 (23.3)",
    "as": "183/10 (40.3)",
    "note": "Baroda won by 6 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -108,7 +150,8 @@
    "hs": "200/10 (42)",
    "as": "277/9 (50)",
    "note": "Vidarbha won by 77 runs",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -118,7 +161,8 @@
    "hs": "290/8 (50)",
    "as": "332/7 (50)",
    "note": "Tamil Nadu won by 42 runs",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -128,7 +172,8 @@
    "hs": "282/8 (50)",
    "as": "285/4 (48)",
    "note": "Andhra won by 6 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -138,7 +183,8 @@
    "hs": "192/10 (42.5)",
    "as": "194/4 (38.3)",
    "note": "Jharkhand won by 6 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -148,7 +194,8 @@
    "hs": "329/5 (48.4)",
    "as": "325/9 (50)",
    "note": "Punjab won by 5 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -158,7 +205,8 @@
    "hs": "321/6 (49.1)",
    "as": "317/6 (50)",
    "note": "Assam won by 4 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -168,7 +216,8 @@
    "hs": "171/10 (40.2)",
    "as": "175/8 (49.3)",
    "note": "Kerala won by 2 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -178,7 +227,8 @@
    "hs": "313/6 (50)",
    "as": "318/5 (43.1)",
    "note": "Puducherry won by 5 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -188,7 +238,8 @@
    "hs": "348/8 (49)",
    "as": "355/7 (50)",
    "note": "Karnataka won by 1 run (VJD method)",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -198,7 +249,8 @@
    "hs": "338/6 (50)",
    "as": "257/10 (48.4)",
    "note": "Maharashtra won by 81 runs",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -208,7 +260,8 @@
    "hs": "220/10 (49.2)",
    "as": "247/10 (47.3)",
    "note": "Chhattisgarh won by 27 runs",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
@@ -218,11 +271,45 @@
    "hs": "242/10 (49)",
    "as": "244/5 (43)",
    "note": "Chandigarh won by 5 wkts",
-   "t": "Result"
+   "t": "Result",
+   "d": "2026-12-16T03:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "12th Match · Group B",
+   "h": "Sri Lanka Women U19",
+   "a": "Nepal Women U19",
+   "hs": "176/3 (20)",
+   "as": "90/7 (20)",
+   "note": "Sri Lanka Women U19 won by 86 runs",
+   "t": "Result",
+   "d": "2026-12-16T09:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "11th Match · Group B",
+   "h": "Bangladesh Women U19",
+   "a": "United Arab Emirates Women U19",
+   "hs": "114/7 (20)",
+   "as": "86/9 (20)",
+   "note": "Bangladesh Women U19 won by 28 runs",
+   "t": "Result",
+   "d": "2026-12-16T04:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "4th T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "61/2 (9.1)",
+   "as": "60/10 (12)",
+   "note": "Gambia won by 8 wkts",
+   "t": "Result",
+   "d": "2026-12-16T13:00:00"
   }
  ],
- "cricketAt": "2026-12-17T03:55:40.709Z",
- "updated": "2026-12-17T03:55:40.709Z",
+ "cricketAt": "2026-12-17T04:15:13.270Z",
+ "updated": "2026-12-17T04:15:13.270Z",
  "crestsAt": "2026-12-16T16:09:45.742Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
@@ -494,6 +581,11 @@
   "Bangladesh": "https://g.cricapi.com/iapi/9-637877074109248302.webp?w=48",
   "South Africa": "https://g.cricapi.com/iapi/82-637877071839088912.webp?w=48",
   "Abu Dhabi Knight Riders": "https://g.cricapi.com/iapi/4145-638110225298133133.webp?w=48",
-  "Desert Vipers": "https://g.cricapi.com/iapi/4212-638109569038938002.webp?w=48"
+  "Desert Vipers": "https://g.cricapi.com/iapi/4212-638109569038938002.webp?w=48",
+  "Thailand": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48",
+  "India Women": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=48",
+  "South Africa Women": "https://g.cricapi.com/iapi/83-637877067733114809.webp?w=48",
+  "Manipur": "https://g.cricapi.com/iapi/46-637897798559839649.png?w=48",
+  "Sikkim": "https://g.cricapi.com/iapi/81-637897804239198149.png?w=48"
  }
 }
