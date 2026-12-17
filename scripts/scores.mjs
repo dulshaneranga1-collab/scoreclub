@@ -83,7 +83,7 @@ if (CD && (!cache.listAt || now - new Date(cache.listAt) > 6 * 3600e3)) {
     .map(m => ({ comp: fmt(m), h: m.teams?.[0], a: m.teams?.[1], t: tstr(m.dateTimeGMT + 'Z') }));
   const L = existsSync('live.json') ? JSON.parse(readFileSync('live.json', 'utf8')) : {};
   const done = (L.cricket || []).filter(m => m.st === 'done' && (nat(m.h) && nat(m.a) || LEAGUES.test(m.comp)))
-    .map(m => { const w = (m.note || '').match(/^(.+?) won\b/)?.[1]; return { comp: m.comp, h: m.h, a: m.a, hs: m.hs, as: m.as, ...(w ? { w: w === m.h ? 'h' : 'a' } : {}), note: m.note, t: dstr(now.toISOString()) }; });
+    .map(m => { const w = (m.note || '').match(/^(.+?) won\b/)?.[1]; return { comp: m.comp, h: m.h, a: m.a, hs: m.hs, as: m.as, ...(w ? { w: w === m.h ? 'h' : 'a' } : {}), note: m.note, t: dstr(m.d ? m.d + 'Z' : now.toISOString()) }; });
   const isSL = m => /sri lanka/i.test(`${m.h} ${m.a}`);
   for (const [key, pick] of [['sri-lanka', isSL], ['cricket', m => !isSL(m)]]) {
     const s = sport(key); if (!s) continue;

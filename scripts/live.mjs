@@ -49,17 +49,21 @@ if (FD) {
 // Cricket: at most one call every 15 minutes, to stay inside 100 calls a day.
 if (CD && (!prev.cricketAt || now - new Date(prev.cricketAt) >= 15.5 * 60e3)) {
   try {
-    // currentMatches returns 25 matches per page. On busy days (many domestic games) internationals can sit on page 2,
-    // so alternate pages (still one call per run, inside the 100-a-day limit) and keep the other page's last data.
+    // currentMatches returns 25 matches per page. On busy days (many domestic games) internationals can sit on any page,
+    // so step through every page in turn (still one call per run, inside the 100-a-day limit) and keep the other pages' last data.
+    // The file also holds scores.mjs's schedule list (list, listAt), so keep every other key when writing it.
     const CACHE = 'cricket-cache.json', cache = existsSync(CACHE) ? JSON.parse(readFileSync(CACHE, 'utf8')) : {};
-    const off = cache.total > 25 && cache.off === 0 ? 25 : 0;
+    const pagesN = Math.max(1, Math.ceil((cache.total || 0) / 25));
+    const off = Number.isInteger(cache.off) ? (cache.off + 25) % (pagesN * 25) : 0;
     const j = await getJSON(`https://api.cricapi.com/v1/currentMatches?apikey=${encodeURIComponent(CD)}&offset=${off}`);
     if (j.status !== 'success') throw new Error(j.reason || j.status);
-    const total = j.info?.totalRows || 0, other = (cache.pages || {})[off ? 0 : 25] || [];
+    const total = j.info?.totalRows || 0;
     const keep = m => (m.matchStarted && !m.matchEnded) || (m.matchEnded && m.dateTimeGMT && recent(m.dateTimeGMT + 'Z', 30));
-    writeFileSync(CACHE, JSON.stringify({ off, total, pages: total > 25 ? { ...(cache.pages || {}), [off]: (j.data || []).filter(keep) } : {} }));
-    j.data = [...(j.data || []), ...(total > 25 ? other.filter(m => !(j.data || []).some(x => x.id === m.id)) : [])];
-    console.log(`Cricket feed: page ${off ? 2 : 1}, ${j.data.length} of ${total} matches`);
+    const pages = Object.fromEntries(Object.entries({ ...(cache.pages || {}), [off]: (j.data || []).filter(keep) }).filter(([k]) => +k < total));
+    writeFileSync(CACHE, JSON.stringify({ ...cache, off, total, pages }));
+    const ids = new Set((j.data || []).map(m => m.id));
+    j.data = [...(j.data || []), ...Object.entries(pages).filter(([k]) => +k !== off).flatMap(([, v]) => v).filter(m => !ids.has(m.id) && keep(m))];
+    console.log(`Cricket feed: page ${off / 25 + 1} of ${Math.ceil(total / 25)}, ${j.data.length} of ${total} matches`);
     const fmt = s => `${s.r}/${s.w}${s.o != null ? ` (${s.o})` : ''}`;
     // Give each innings to the team named in it; in one-innings games (T20/ODI) each side bats once.
     const split = m => {
@@ -82,7 +86,7 @@ if (CD && (!prev.cricketAt || now - new Date(prev.cricketAt) >= 15.5 * 60e3)) {
       if (!live && !done) return [];
       const [h, a] = m.teams || [];
       const parts = String(m.name || '').split(',').map(s => s.trim());
-      return [{ st: live ? 'live' : 'done', comp: parts.slice(1, 3).join(' · ') || String(m.matchType || '').toUpperCase(), h, a, ...split(m), note: m.status, t: live ? 'LIVE' : 'Result' }];
+      return [{ st: live ? 'live' : 'done', comp: parts.slice(1, 3).join(' · ') || String(m.matchType || '').toUpperCase(), h, a, ...split(m), note: m.status, t: live ? 'LIVE' : 'Result', d: m.dateTimeGMT }];
     });
     out.cricketAt = now.toISOString();
   } catch (e) { console.log('Cricket skipped:', e.message); }
