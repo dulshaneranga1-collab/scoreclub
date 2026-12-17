@@ -40,5 +40,35 @@
   "note": "Background photo is a cricket stadium, wrong sport for an NFL Colts injury story",
   "by": "Juno",
   "at": "2026-12-17T14:05:00Z"
+ },
+ "ft:cricket:Adelaide Strikers|Sydney Thunder:2026-12-18": {
+  "ok": true,
+  "note": "Scores, overs and 18-run margin match data.json; both crests now correct, layout clean, caption fine",
+  "by": "Juno",
+  "at": "2026-12-17T20:05:00Z"
+ },
+ "ft:cricket:India|Sri Lanka:2026-12-18": {
+  "ok": true,
+  "note": "Scores, overs and 96-run margin match data.json; India and Sri Lanka flags correct, layout clean, caption fine",
+  "by": "Juno",
+  "at": "2026-12-17T20:05:00Z"
+ },
+ "ft:cricket:Brisbane Heat|Hobart Hurricanes:2026-12-18": {
+  "ok": false,
+  "note": "Duplicate: this result was already approved and posted under the 2026-12-17 key",
+  "by": "Juno",
+  "at": "2026-12-17T20:05:00Z"
+ },
+ "ft:cricket:Italy|Kuwait:2026-12-18": {
+  "ok": false,
+  "note": "Duplicate: this result was already approved and posted under the 2026-12-17 key",
+  "by": "Juno",
+  "at": "2026-12-17T20:05:00Z"
+ },
+ "ft:cricket:Canada|Jersey:2026-12-18": {
+  "ok": false,
+  "note": "Jersey badge still a low-quality pixelated image with black corners; large background version looks broken",
+  "by": "Juno",
+  "at": "2026-12-17T20:05:00Z"
  }
 }
