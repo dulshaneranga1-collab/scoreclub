@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:52:17.856Z",
+ "updated": "2026-12-17T03:11:09.346Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,46 @@
   }
  },
  "items": [
+  {
+   "sport": "nba",
+   "id": "4UguZeBTmZ0",
+   "title": "CAVALIERS at MAGIC | FULL GAME HIGHLIGHTS | December 16, 2026",
+   "published": "2026-12-17T02:43:59+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "aUTDvQ41Yok",
+   "title": "Devin Booker Erupted for 40 PTS vs Pistons | December 16, 2026",
+   "published": "2026-12-17T02:42:22+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "62z9oaf2LtE",
+   "title": "WARRIORS at PACERS | FULL GAME HIGHLIGHTS | December 16, 2026",
+   "published": "2026-12-17T02:41:39+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "61HFtGpPtgo",
+   "title": "SUNS at PISTONS | FULL GAME HIGHLIGHTS | December 16, 2026",
+   "published": "2026-12-17T02:40:07+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nfl",
+   "id": "LdvH6Z3VOlY",
+   "title": "Power Rankings + Anthony Barr Joins the Show! | Lots To Say",
+   "published": "2026-12-17T02:30:06+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
   {
    "sport": "nfl",
    "id": "mMqGCQFU9sQ",
@@ -140,14 +180,6 @@
    "channel": "NFL"
   },
   {
-   "sport": "nfl",
-   "id": "sXPXvGBeSMo",
-   "title": "Indianapolis Colts vs Tennessee Titans | 2026 Week 15 Game Preview",
-   "published": "2026-12-16T18:54:38+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
    "sport": "serie-a",
    "id": "nzVahz9VC6U",
    "title": "TOP SAVES 🧤 From the Serie A Round 15 | 2026/27",
@@ -162,14 +194,6 @@
    "published": "2026-12-16T17:30:32+00:00",
    "shorts": false,
    "channel": "FORMULA 1"
-  },
-  {
-   "sport": "nba",
-   "id": "G_4AszRg4rA",
-   "title": "NBA Rooks Episode 2: “Dinner With The Acuffs\"",
-   "published": "2026-12-16T17:00:26+00:00",
-   "shorts": false,
-   "channel": "NBA"
   },
   {
    "sport": "la-liga",
@@ -268,30 +292,6 @@
    "channel": "Premier League"
   },
   {
-   "sport": "nba",
-   "id": "c7hNG3kjfdQ",
-   "title": "NBA's Nightly Recap | December 15, 2026",
-   "published": "2026-12-16T09:22:24+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "hbsKKP82kXg",
-   "title": "NBA's Top Plays of the Night | December 15, 2026",
-   "published": "2026-12-16T08:11:39+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "pUZyUhQgXNI",
-   "title": "NUGGETS at TRAIL BLAZERS | FULL GAME HIGHLIGHTS | December 15, 2026",
-   "published": "2026-12-16T07:19:21+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
    "sport": "serie-a",
    "id": "K__w-Wzb8nc",
    "title": "LAZIO WIN THE DERBY DELLA CAPITALE 🤩 | LAZIO-ROMA CINEMATIC HIGHLIGHTS | Serie A 2026/27",
@@ -314,22 +314,6 @@
    "published": "2026-12-16T05:11:54+00:00",
    "shorts": false,
    "channel": "NHL"
-  },
-  {
-   "sport": "nba",
-   "id": "vRX9vIsr50w",
-   "title": "SPURS at CAVALIERS | FULL GAME HIGHLIGHTS | December 15, 2026",
-   "published": "2026-12-16T04:15:04+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "gflR8BLUlcE",
-   "title": "Victor Wembanyama GOES NUCLEAR for 39 PTS | December 15, 2026",
-   "published": "2026-12-16T04:12:10+00:00",
-   "shorts": false,
-   "channel": "NBA"
   },
   {
    "sport": "serie-a",
