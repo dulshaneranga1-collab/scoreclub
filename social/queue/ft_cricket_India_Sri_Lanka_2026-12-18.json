@@ -1,0 +1,23 @@
+{
+ "key": "ft:cricket:India|Sri Lanka:2026-12-18",
+ "kind": "ft",
+ "caption": "🏏 India won by 96 runs!\nIndia 397/8 (50) · Sri Lanka 301/10 (39.4)\n2nd ODI · Sri Lanka tour of India\n\nFull scorecard on scoreclub.xyz\n\n#Cricket #CricketLive #India #SriLanka #ScoreClub",
+ "drafted": "2026-12-17T18:31:13.345Z",
+ "expires": "2026-12-18T06:31:13.345Z",
+ "facts": {
+  "head": "India win!",
+  "comp": "2nd ODI · Sri Lanka tour of India",
+  "h": {
+   "name": "India",
+   "score": "397/8",
+   "overs": "50 overs"
+  },
+  "a": {
+   "name": "Sri Lanka",
+   "score": "301/10",
+   "overs": "39.4 overs"
+  },
+  "note": "India won by 96 runs",
+  "photo": "site photo"
+ }
+}
