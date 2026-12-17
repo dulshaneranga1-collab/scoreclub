@@ -95,7 +95,7 @@ const COL = { 'sri lanka': ['#1d4fb8', '#0a1f5c'], india: ['#1f6fe0', '#f58220']
   'gujarat titans': ['#1b2133', '#c8a464'], 'lucknow super giants': ['#00a3e0', '#a72056'],
   oilers: ['#041e42', '#ff4c00'], kings: ['#111111', '#a2aaad'], 'maple leafs': ['#00205b', '#001033'], bruins: ['#fcb514', '#111111'], rangers: ['#0038a8', '#ce1126'] };
 const colOf = n => COL[lc(n).replace(/\s+women$/, '').trim()];
-const team = (k, n, extra = {}) => ({ name: n, ...(colOf(n) ? { col: colOf(n) } : {}), ...(k === 'cricket' && flag(n) ? { flag: flag(n) } : crest(k, n) ? { logo: hiRes(crest(k, n)) } : {}), ...extra });
+const team = (k, n, extra = {}) => ({ name: n, ...(colOf(n) ? { col: colOf(n) } : {}), ...(k === 'cricket' && (flag(n) || crest(k, n)) ? { flag: flag(n) || hiRes(crest(k, n)) } : crest(k, n) ? { logo: hiRes(crest(k, n)) } : {}), ...extra });
 const cs = s => { const m = String(s || '').match(/^(\d+\/\d+|\d+)(?:\s*\(([\d.]+)\))?/); return m ? { score: m[1], overs: m[2] ? `${m[2]} overs` : '' } : null; };
 const TAGS = { cricket: '#Cricket #CricketLive', 'premier-league': '#PremierLeague #PL #Football', 'champions-league': '#UCL #ChampionsLeague #Football',
   nba: '#NBA #Basketball', nfl: '#NFL #Football', nhl: '#NHL #Hockey', f1: '#F1 #Formula1' };
@@ -410,6 +410,7 @@ for (const e of events) {
   const bgData = ph && await inline(ph.url);
   if (bgData) { e.p.bg = bgData; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
   for (const t of [e.p.h, e.p.a]) if (t?.logo) { const d = await inline(t.logo); if (d) t.logo = d; else delete t.logo; }
+  for (const t of [e.p.h, e.p.a]) if (/^https?:/.test(t?.flag || '')) { const d = await inline(t.flag); if (d) t.flag = d; else delete t.flag; }
   await page.evaluate(p => window.draw(p), e.p);
   await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))]));
   await page.waitForTimeout(300);
