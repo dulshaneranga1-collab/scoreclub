@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:43:39.757Z",
+ "updated": "2026-12-17T06:57:23.340Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -52,110 +52,6 @@
  },
  "items": [
   {
-   "sport": "nba",
-   "id": "k335WJWOLKo",
-   "title": "Final 3:36 WILD ENDING Lakers at Timberwolves | December 16, 2026",
-   "published": "2026-12-17T05:35:25+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "1spaRRJSMa0",
-   "title": "LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 16, 2026",
-   "published": "2026-12-17T05:33:24+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nhl",
-   "id": "BhQOruO8_5A",
-   "title": "Toffoli fools Hill from the Blue Line!",
-   "published": "2026-12-17T05:33:01+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "JMoNoWjLWDM",
-   "title": "Islanders vs. Avalanche | NHL Highlights | Dec 16, 2026",
-   "published": "2026-12-17T05:18:27+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "9FE5r6EGYr8",
-   "title": "Canucks vs. Ducks | NHL Highlights | Dec 16, 2026",
-   "published": "2026-12-17T05:15:14+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "judmQJIirtU",
-   "title": "FIRST Career Hat Trick and on ZERO SHOTS!",
-   "published": "2026-12-17T04:50:39+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nba",
-   "id": "fVa_IpcG0ng",
-   "title": "BUCKS at ROCKETS | FULL GAME HIGHLIGHTS | December 16, 2026",
-   "published": "2026-12-17T04:31:13+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "mRATc2Sa08o",
-   "title": "Anthony Davis (31 PTS) & Jayson Tatum (36 PTS) Battled in Boston | December 16, 2026",
-   "published": "2026-12-17T04:29:33+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "q1wyJSp0ARg",
-   "title": "Cooper Flagg Drops 35+ for the 10th Time, Extending His NBA Teen Scoring Record! | December 16, 2026",
-   "published": "2026-12-17T04:07:43+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "w6pxzBESaMs",
-   "title": "Final 5:02 INSANE ENDING Wizards vs Celtics | December 16, 2026",
-   "published": "2026-12-17T04:04:47+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "1bL-rn-Is6E",
-   "title": "KNICKS at PELICANS | FULL GAME HIGHLIGHTS | December 16, 2026",
-   "published": "2026-12-17T04:02:45+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "28dD2byA4sk",
-   "title": "KINGS at THUNDER | FULL GAME HIGHLIGHTS | December 16, 2026",
-   "published": "2026-12-17T03:59:33+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nhl",
-   "id": "drRrfhYUUi0",
-   "title": "Rangers vs. Flyers | NHL Highlights | Dec 16, 2026",
-   "published": "2026-12-17T03:32:58+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nfl",
    "id": "LdvH6Z3VOlY",
    "title": "Power Rankings + Anthony Barr Joins the Show! | Lots To Say",
@@ -196,28 +92,12 @@
    "channel": "NFL"
   },
   {
-   "sport": "nhl",
-   "id": "GywskS1HR_Y",
-   "title": "Dan and Chris from Empty Netters join Never Offside  | Season 3, Episode 12",
-   "published": "2026-12-16T22:12:10+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nfl",
    "id": "8lNHuM-TyDo",
    "title": "Why Finding a Franchise Quarterback Is Getting Harder | 40s and Free Agents",
    "published": "2026-12-16T22:00:17+00:00",
    "shorts": false,
    "channel": "NFL"
-  },
-  {
-   "sport": "la-liga",
-   "id": "MY996J5MxAk",
-   "title": "VINI JR: ¿COMPRA FANTASY O VENTA? | LALIGA FANTASY SHOW #14",
-   "published": "2026-12-16T21:10:14+00:00",
-   "shorts": false,
-   "channel": "LALIGA EA SPORTS"
   },
   {
    "sport": "nfl",
@@ -250,22 +130,6 @@
    "published": "2026-12-16T18:00:14+00:00",
    "shorts": false,
    "channel": "Serie A"
-  },
-  {
-   "sport": "f1",
-   "id": "qh_ThKx5EZE",
-   "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
-   "published": "2026-12-16T17:30:32+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "la-liga",
-   "id": "kEMNn-S332o",
-   "title": "OYARZABAL lo hace TODO en la REAL SOCIEDAD",
-   "published": "2026-12-16T17:00:24+00:00",
-   "shorts": false,
-   "channel": "LALIGA EA SPORTS"
   },
   {
    "sport": "ligue-1",
@@ -348,14 +212,6 @@
    "channel": "Bundesliga"
   },
   {
-   "sport": "premier-league",
-   "id": "vqIV75vENHA",
-   "title": "Liverpool Win The Title In Style! | Liverpool v Tottenham Hotspur 2024/25",
-   "published": "2026-12-16T11:00:17+00:00",
-   "shorts": false,
-   "channel": "Premier League"
-  },
-  {
    "sport": "serie-a",
    "id": "K__w-Wzb8nc",
    "title": "LAZIO WIN THE DERBY DELLA CAPITALE 🤩 | LAZIO-ROMA CINEMATIC HIGHLIGHTS | Serie A 2026/27",
@@ -380,14 +236,6 @@
    "channel": "Serie A"
   },
   {
-   "sport": "champions-league",
-   "id": "fJR1ThiEWpY",
-   "title": "Can Kevin De Bruyne Recognise These ICONIC Champions League Goals?",
-   "published": "2026-12-15T17:00:29+00:00",
-   "shorts": false,
-   "channel": "UEFA"
-  },
-  {
    "sport": "serie-a",
    "id": "MrSnLE1V7SE",
    "title": "INTER-TORINO 3-3 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
@@ -404,14 +252,6 @@
    "channel": "UFC"
   },
   {
-   "sport": "f1",
-   "id": "R4rFolPz_sc",
-   "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
-   "published": "2026-12-15T15:00:18+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
    "sport": "serie-a",
    "id": "4zK-bwkZaF0",
    "title": "NAPOLI-MILAN 1-1 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
@@ -420,92 +260,12 @@
    "channel": "Serie A"
   },
   {
-   "sport": "la-liga",
-   "id": "9UhySK5jOYA",
-   "title": "REFCAM Real Madrid vs CA Osasuna",
-   "published": "2026-12-15T14:00:35+00:00",
-   "shorts": false,
-   "channel": "LALIGA EA SPORTS"
-  },
-  {
-   "sport": "premier-league",
-   "id": "7O9W_ovcKiw",
-   "title": "BEST Outside of the Boot Goals in the Premier League!",
-   "published": "2026-12-15T14:00:18+00:00",
-   "shorts": false,
-   "channel": "Premier League"
-  },
-  {
-   "sport": "f1",
-   "id": "7WNQ7gfnv6E",
-   "title": "Fred Vasseur Departs Ferrari | All Nine Victories As Team Principal",
-   "published": "2026-12-14T18:03:44+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "premier-league",
-   "id": "6ftyCHMniuA",
-   "title": "Szoboszlai OVER Haaland?! EA FC 27 TEAM OF THE YEAR Debate",
-   "published": "2026-12-14T17:45:07+00:00",
-   "shorts": false,
-   "channel": "Premier League"
-  },
-  {
-   "sport": "f1",
-   "id": "1hAWuKaGkyI",
-   "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
-   "published": "2026-12-14T14:15:35+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "f1",
-   "id": "8O9FVa-OE-s",
-   "title": "Ugo Ugochukwu's Road To Glory! | 2026 FIA Formula 3 Championship",
-   "published": "2026-12-14T14:00:24+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
    "sport": "ufc",
    "id": "0zwSyGgYq3o",
    "title": "GREATEST KNOCKOUTS From 2026! 🧨",
    "published": "2026-12-14T12:45:13+00:00",
    "shorts": false,
    "channel": "UFC"
-  },
-  {
-   "sport": "premier-league",
-   "id": "TFIhX9GYG6k",
-   "title": "EVERY Goal From The Weekend’s Matches | 2026/27 Premier League Highlights",
-   "published": "2026-12-14T00:44:37+00:00",
-   "shorts": false,
-   "channel": "Premier League"
-  },
-  {
-   "sport": "f1",
-   "id": "-IQaTiYfF54",
-   "title": "F1 2026 Season Montage",
-   "published": "2026-12-13T17:00:24+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "f1",
-   "id": "vEg5tEG0kSw",
-   "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
-   "published": "2026-12-13T15:00:34+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "champions-league",
-   "id": "7Ue4rrHAxp4",
-   "title": "INCREDIBLE Saves Made In The Europa League & Conference League MD6",
-   "published": "2026-12-13T15:00:09+00:00",
-   "shorts": false,
-   "channel": "UEFA"
   },
   {
    "sport": "ufc",
@@ -554,30 +314,6 @@
    "published": "2026-12-13T06:19:47+00:00",
    "shorts": false,
    "channel": "UFC"
-  },
-  {
-   "sport": "champions-league",
-   "id": "T2uS7r3Fkms",
-   "title": "UEFA eEURO Finals 2026",
-   "published": "2026-12-13T05:04:53+00:00",
-   "shorts": false,
-   "channel": "UEFA"
-  },
-  {
-   "sport": "f1",
-   "id": "jVLBTdbMxzs",
-   "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
-   "published": "2026-12-12T17:00:08+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "cricket",
-   "id": "f3rc1D1H7fs",
-   "title": "Six teams want it, but only one will wear it 🥼The #ChampionsTrophy jacket by Anamika Khanna 🙌",
-   "published": "2026-12-04T05:16:39+00:00",
-   "shorts": false,
-   "channel": "ICC"
   }
  ]
 }
