@@ -1,6 +1,20 @@
 {
- "updated": "Wed 16 Dec 2026, 4:00 PM (Colombo)",
+ "updated": "Thu 17 Dec 2026, 7:55 AM (Colombo)",
  "items": [
+  {
+   "sport": "champions-league",
+   "title": "PSG retain Intercontinental Cup",
+   "summary": "Paris Saint-Germain beat Mamelodi Sundowns 2–0 in Doha to win the FIFA Intercontinental Cup for a second year running.",
+   "body": "Ferran Torres put PSG ahead just before half-time, turning in a cross from Nuno Mendes for the 100th goal of his club career. Substitute Quentin Ndjantou sealed the win late on. Sundowns had become only the third African club to reach a FIFA club final after knocking out Palmeiras on penalties.",
+   "facts": [
+    "PSG 2–0 Mamelodi Sundowns",
+    "Torres 44', Ndjantou 87'",
+    "PSG's second straight Intercontinental Cup"
+   ],
+   "source": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50800613/2026-intercontinental-cup-final-psg-mamelodi-sundowns",
+   "time": "Wed 16 Dec"
+  },
   {
    "sport": "cricket",
    "title": "Joon sets uncapped IPL auction record",
@@ -14,7 +28,7 @@
    ],
    "source": "Business Standard",
    "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-siddharth-joon-most-expensive-uncapped-player-lsg-rs-19-75-crore-126121600748_1.html",
-   "time": "Today",
+   "time": "Wed 16 Dec",
    "social": true,
    "label": "RECORD",
    "teams": [
@@ -28,18 +42,46 @@
    ]
   },
   {
-   "sport": "champions-league",
-   "title": "PSG face Sundowns for world crown",
-   "summary": "Holders Paris Saint-Germain meet African champions Mamelodi Sundowns in the FIFA Intercontinental Cup final in Qatar tonight.",
-   "body": "Luis Enrique admitted he was surprised to be facing Sundowns, but warned his players that their shootout win over Palmeiras proved there are no sure things in football. Sundowns captain Ronwen Williams made seven saves in that game and two more in the shootout. PSG will be without Khvicha Kvaratskhelia and Désiré Doué, who travelled to Doha but are still recovering from knee injuries.",
+   "sport": "sri-lanka",
+   "title": "Rohit's 179 levels series v Sri Lanka",
+   "summary": "Rohit Sharma smashed 179 as India piled up 397 for 8 and beat Sri Lanka by 96 runs in Bengaluru to make the ODI series 1–1.",
+   "body": "Rohit hit 11 sixes in his second hundred in a row, with Ishan Kishan and Shubman Gill adding half-centuries. Sri Lanka went hard at the chase, led by a fast knock from Dunith Wellalage that ended just short of a hundred, but they were bowled out in under 40 overs. Mohammed Siraj took three wickets. The series decider is on Saturday.",
    "facts": [
-    "Final: Wed 16 Dec, 9:30 PM",
-    "Venue: Ahmad bin Ali Stadium, Al Rayyan",
-    "First competitive meeting between the clubs"
+    "India 397/8 beat Sri Lanka by 96 runs",
+    "Rohit 179 off 122 balls",
+    "Series level 1–1, decider Saturday"
    ],
-   "source": "ESPN",
-   "url": "https://www.espn.com/soccer/story/_/id/50791035/intercontinental-cup-final-2026-psg-mamelodi-sundowns",
-   "time": "Today"
+   "source": "IANS",
+   "url": "https://ianslive.in/2nd-odi-rohits-179-sirajs-three-for-power-india-to-96-run-win-over-sri-lanka--20261216222418",
+   "time": "Wed 16 Dec"
+  },
+  {
+   "sport": "f1",
+   "title": "Ferrari keep Horner door open",
+   "summary": "Interim Ferrari boss Benedetto Vigna refused to rule out Christian Horner as the team's next team principal after Fred Vasseur's exit.",
+   "body": "Speaking at Ferrari's Christmas media lunch, Vigna would not comment on any names and said the team needs leadership rather than a big name. Italian reports say Aprilia chief Massimo Rivola is the frontrunner, with Antonello Coletta also in the frame. Ferrari say a permanent appointment will be made before the 2027 season.",
+   "facts": [
+    "Vasseur resigned Mon 14 Dec",
+    "Vigna running the team for now",
+    "Rivola reported as frontrunner"
+   ],
+   "source": "RacingNews365",
+   "url": "https://racingnews365.com/ferrari-refuse-to-rule-out-christian-horner-as-new-team-principal",
+   "time": "Wed 16 Dec"
+  },
+  {
+   "sport": "premier-league",
+   "title": "Timber stunner sends Palace into semis",
+   "summary": "Quinten Timber's long-range strike gave Crystal Palace a 1–0 win over Sunderland and a place in the Carabao Cup semi-finals.",
+   "body": "Timber's shot from around 30 yards skipped off the wet surface and beat the keeper shortly before half-time at Selhurst Park. Sunderland's Eddie Nketiah hit the post early on, but Palace held on as they chase silverware for a third season in a row. Liverpool also booked their place in the last four by beating Bournemouth, and the semi-final draw follows on Thursday.",
+   "facts": [
+    "Crystal Palace 1–0 Sunderland",
+    "Timber winner just before half-time",
+    "Semi-final draw on Thursday"
+   ],
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/crystal-palace-squeak-carabao-cup-234911176.html",
+   "time": "Thu 17 Dec"
   },
   {
    "sport": "nba",
@@ -53,21 +95,21 @@
    ],
    "source": "Associated Press",
    "url": "https://www.ksat.com/sports/2026/12/16/victor-wembanyama-takes-control-in-4th-quarter-as-spurs-rally-for-117-113-victory-over-cavaliers/",
-   "time": "Today"
+   "time": "Wed 16 Dec"
   },
   {
-   "sport": "premier-league",
-   "title": "Cherki inspires City past Bradford",
-   "summary": "Manchester City thrashed ten-man Bradford City 5–0 at the Etihad to reach the Carabao Cup semi-finals.",
-   "body": "Bradford's Matthew Pennington was sent off after seven minutes for fouling Antoine Semenyo, and Nico O'Reilly headed City in front soon after. Rico Lewis, Rayan Ait-Nouri and Rayan Cherki also scored before a late own goal completed the rout. Cherki set up three goals and scored one, even though City made eight changes and Phil Foden had an early penalty saved.",
+   "sport": "serie-a",
+   "title": "Fiorentina knock Napoli out on penalties",
+   "summary": "Fiorentina won a shoot-out 5–4 after a 1–1 draw at the Maradona to dump Napoli out of the Coppa Italia in the last 16.",
+   "body": "The tie finished level after 90 minutes in Naples, and both sides ended with ten men after red cards deep into stoppage time, including one for Scott McTominay. Fiorentina then held their nerve from the spot. They will play the winner of Atalanta against Udinese in the quarter-finals.",
    "facts": [
-    "Man City 5–0 Bradford City",
-    "Cherki: 1 goal, 3 assists",
-    "Pennington sent off after 7 minutes"
+    "Napoli 1–1 Fiorentina (pens 4–5)",
+    "Red cards for both sides in stoppage time",
+    "Next: Atalanta or Udinese in the QFs"
    ],
-   "source": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/soccer/articles/match-report-player-ratings-manchester-215900641.html",
-   "time": "Today"
+   "source": "Football Italia",
+   "url": "https://football-italia.net/coppa-italia-r16-liveblog-napoli-vs-fiorentina/",
+   "time": "Thu 17 Dec"
   },
   {
    "sport": "cricket",
@@ -97,34 +139,6 @@
    ]
   },
   {
-   "sport": "sri-lanka",
-   "title": "Rohit hits second straight ton v Sri Lanka",
-   "summary": "Rohit Sharma followed his Vizag century with another hundred as India took control of the second ODI against Sri Lanka in Bengaluru.",
-   "body": "Rohit reached three figures off just 72 balls after an opening stand of more than 100 with Shubman Gill, who made a half-century before Sri Lanka finally broke through. India were 180 for 1 midway through their innings at the Chinnaswamy Stadium. Sri Lanka, who chose to bowl, need a win to seal their first ODI series victory in India.",
-   "facts": [
-    "India 180/1 after 24.1 overs",
-    "Rohit's hundred came off 72 balls",
-    "Sri Lanka lead the series 1–0"
-   ],
-   "source": "VAVEL",
-   "url": "https://www.vavel.com/en/cricket/2026/12/16/1283936-india-vs-sri-lanka-2nd-odi-cricket-live-latest-score-wickets-and-updates.html",
-   "time": "Wed 16 Dec, 3:55 PM"
-  },
-  {
-   "sport": "f1",
-   "title": "Hamilton pays tribute to Vasseur",
-   "summary": "Lewis Hamilton said his Formula 1 story would not be the same without Fred Vasseur, a day after the Frenchman quit as Ferrari team principal.",
-   "body": "Hamilton recalled winning junior titles with Vasseur's teams in F3 and GP2 before Vasseur brought him to Ferrari. Ferrari CEO Benedetto Vigna is running the team on an interim basis, and the club says a permanent successor will be in place before the 2027 season. Christian Horner, Andrea Stella and Aprilia's Massimo Rivola are among the names linked with the job.",
-   "facts": [
-    "Vasseur resigned Mon 14 Dec",
-    "Hamilton finished 5th in 2026",
-    "2027 season opens in Bahrain, 14 Mar"
-   ],
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/f1/news/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal",
-   "time": "Tue 15 Dec"
-  },
-  {
    "sport": "la-liga",
    "title": "Jesus double sends Barça through",
    "summary": "A rotated Barcelona side won 3–0 at third-tier Real Zaragoza to reach the last 16 of the Copa del Rey.",
@@ -136,7 +150,7 @@
    ],
    "source": "101 Great Goals",
    "url": "https://www.101greatgoals.com/football/real-zaragoza-0-3-barcelona-report-result-goals/",
-   "time": "Today"
+   "time": "Wed 16 Dec"
   },
   {
    "sport": "nfl",
@@ -164,21 +178,7 @@
    ],
    "source": "NHL.com",
    "url": "https://www.nhl.com/news/new-york-rangers-new-jersey-devils-game-recap-december-15-2026",
-   "time": "Today"
-  },
-  {
-   "sport": "serie-a",
-   "title": "Skorupski shoot-out heroics for Bologna",
-   "summary": "Łukasz Skorupski saved four penalties as Bologna edged Serie B leaders Palermo in a shoot-out to reach the Coppa Italia quarter-finals.",
-   "body": "Samuel Mbangula gave Bologna the lead before half-time, but Alessandro Gabrielloni equalised for Filippo Inzaghi's Palermo in the second half. Skorupski also made a double save late in normal time to keep the tie level. Bologna, who played without suspended coach Raffaele Palladino on the bench, will face Inter in the last eight.",
-   "facts": [
-    "Bologna 1–1 Palermo (pens 3–2)",
-    "Mbangula 35', Gabrielloni 62'",
-    "Quarter-final opponent: Inter"
-   ],
-   "source": "Football Italia",
-   "url": "https://football-italia.net/coppa-italia-bologna-palermo-pens/",
-   "time": "Today"
+   "time": "Wed 16 Dec"
   },
   {
    "sport": "bundesliga",
@@ -206,7 +206,7 @@
    ],
    "source": "SB Nation",
    "url": "https://sports.yahoo.com/mma/articles/ufc-kazakhstan-announced-2027-220000416.html",
-   "time": "Today"
+   "time": "Wed 16 Dec"
   },
   {
    "sport": "ligue-1",
