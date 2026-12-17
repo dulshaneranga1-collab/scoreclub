@@ -1,5 +1,5 @@
 {
- "updated": "Thu 17 Dec 2026, 7:55 AM (Colombo)",
+ "updated": "Thu 17 Dec 2026, 8:55 AM (Colombo)",
  "items": [
   {
    "sport": "champions-league",
@@ -42,18 +42,18 @@
    ]
   },
   {
-   "sport": "sri-lanka",
-   "title": "Rohit's 179 levels series v Sri Lanka",
-   "summary": "Rohit Sharma smashed 179 as India piled up 397 for 8 and beat Sri Lanka by 96 runs in Bengaluru to make the ODI series 1–1.",
-   "body": "Rohit hit 11 sixes in his second hundred in a row, with Ishan Kishan and Shubman Gill adding half-centuries. Sri Lanka went hard at the chase, led by a fast knock from Dunith Wellalage that ended just short of a hundred, but they were bowled out in under 40 overs. Mohammed Siraj took three wickets. The series decider is on Saturday.",
+   "sport": "la-liga",
+   "title": "Ortiz hits four as Atlético cruise",
+   "summary": "Arnau Ortiz scored four goals as Atlético Madrid won 5–0 away at Arosa to reach the next round of the Copa del Rey.",
+   "body": "Atlético were in control from early on in Galicia and Ortiz did most of the damage against the lower-league hosts. Real Sociedad also went through, coming from a goal down at half-time to win 2–1 at Reus Reddis. The night's upset came from Rayo Majadahonda, who knocked out Osasuna.",
    "facts": [
-    "India 397/8 beat Sri Lanka by 96 runs",
-    "Rohit 179 off 122 balls",
-    "Series level 1–1, decider Saturday"
+    "Arosa 0–5 Atlético Madrid",
+    "Four goals for Arnau Ortiz",
+    "Osasuna knocked out by Rayo Majadahonda"
    ],
-   "source": "IANS",
-   "url": "https://ianslive.in/2nd-odi-rohits-179-sirajs-three-for-power-india-to-96-run-win-over-sri-lanka--20261216222418",
-   "time": "Wed 16 Dec"
+   "source": "AFP via Arab News",
+   "url": "https://www.arabnews.com/football/atletico-stroll-in-spanish-cup-as-rayo-majadahonda-stun-osasuna-3016782",
+   "time": "Thu 17 Dec"
   },
   {
    "sport": "f1",
@@ -67,6 +67,20 @@
    ],
    "source": "RacingNews365",
    "url": "https://racingnews365.com/ferrari-refuse-to-rule-out-christian-horner-as-new-team-principal",
+   "time": "Wed 16 Dec"
+  },
+  {
+   "sport": "sri-lanka",
+   "title": "Rohit's 179 levels series v Sri Lanka",
+   "summary": "Rohit Sharma smashed 179 as India piled up 397 for 8 and beat Sri Lanka by 96 runs in Bengaluru to make the ODI series 1–1.",
+   "body": "Rohit hit 11 sixes in his second hundred in a row, with Ishan Kishan and Shubman Gill adding half-centuries. Sri Lanka went hard at the chase, led by a fast knock from Dunith Wellalage that ended just short of a hundred, but they were bowled out in under 40 overs. Mohammed Siraj took three wickets. The series decider is on Saturday.",
+   "facts": [
+    "India 397/8 beat Sri Lanka by 96 runs",
+    "Rohit 179 off 122 balls",
+    "Series level 1–1, decider Saturday"
+   ],
+   "source": "IANS",
+   "url": "https://ianslive.in/2nd-odi-rohits-179-sirajs-three-for-power-india-to-96-run-win-over-sri-lanka--20261216222418",
    "time": "Wed 16 Dec"
   },
   {
@@ -207,20 +221,6 @@
    "source": "SB Nation",
    "url": "https://sports.yahoo.com/mma/articles/ufc-kazakhstan-announced-2027-220000416.html",
    "time": "Wed 16 Dec"
-  },
-  {
-   "sport": "ligue-1",
-   "title": "Gouiri double wins Olympico for Marseille",
-   "summary": "Amine Gouiri scored twice against his former club as Marseille won 2–1 at Lyon to tighten their grip on second place before the winter break.",
-   "body": "Gouiri opened the scoring with a fine finish and, after Zachary Athekame equalised, put Marseille back in front from the penalty spot before half-time. Lyon had more of the ball but could not find a second goal. Leaders PSG beat Paris FC 2–0 in the same round to stay 11 points clear at the top.",
-   "facts": [
-    "Lyon 1–2 Marseille",
-    "Gouiri 18', 35' pen; Athekame 27'",
-    "PSG 35 pts, 11 clear of Marseille"
-   ],
-   "source": "ESPN",
-   "url": "https://www.espn.com.sg/football/match/_/gameId/401876368",
-   "time": "Mon 14 Dec"
   }
  ]
 }
