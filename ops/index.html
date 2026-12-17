@@ -252,8 +252,11 @@ function renderPosts() {
   const st = bad(S.state) ? {} : S.state, rv = bad(S.review) ? {} : S.review, q = S.queueItems || [], pubd = st.published || {};
   const pub = Object.entries(pubd).map(([k, t]) => ({k, t, s:'Live', g:'ok'}));
   const dec = Object.entries(rv).filter(([k]) => !pubd[k] && !q.some(m => m.key === k)).map(([k, r]) => ({k, t: Date.parse(r.at), s: r.ok ? 'Approved' : 'Rejected', g: r.ok ? 'ok' : 'bad', note: r.note}));
-  const seen = Object.entries(st.seen || {}).filter(([k]) => !pubd[k] && !rv[k]).map(([k, t]) => ({k, t, s:'Live', g:'ok', note:'before reviews began'}));
-  S.pub24 = [...pub, ...seen].filter(p => Date.now() - p.t < DAY).length;
+  const fails = st.fail || {};
+  const seen = Object.entries(st.seen || {}).filter(([k]) => !pubd[k] && !rv[k]).map(([k, t]) => fails[k] >= 3 ? {k, t, s:'Not posted', g:'bad', note:'drawing or posting failed 3 times', skip:1} : {k, t, s:'Live', g:'ok', note:'before reviews began'});
+  S.pub24 = [...pub, ...seen].filter(p => !p.skip && Date.now() - p.t < DAY).length;
+  const gaveUp = seen.filter(p => p.skip && Date.now() - p.t < DAY);
+  if (gaveUp.length) alert('bad', `${gaveUp.length} post${gaveUp.length > 1 ? 's' : ''} could not be made in the last 24 hours`, gaveUp.map(p => nice(p.k).kind + ': ' + nice(p.k).text).join(', ') + '. The picture or the posting failed 3 times.');
   S.rej24 = dec.filter(d => d.s === 'Rejected' && Date.now() - d.t < DAY).length;
   S.qn = q.length;
   $('postnote').textContent = `${st.count ?? 0} of 30 daily posts used`;
@@ -264,7 +267,7 @@ function renderPosts() {
   const live = (S.postedItems || []).sort((a, b) => Date.parse(b.published) - Date.parse(a.published)), withImg = new Set(live.map(m => m.key));
   $('live').innerHTML = live.length ? `<div class="qstrip">${live.map(m => { const n = nice(m.key), fb = /^\d+_\d+$/.test(m.fb || '') ? 'https://www.facebook.com/' + m.fb : '';
     return `<div class="q">${img('posted', m, n.kind + ' post: ' + n.text)}<div><div class="mt">${esc(n.kind)} · ${esc(dshort(Date.parse(m.published)))}</div><div class="kk">${esc(n.text)}</div><span class="chip ok">Live${m.ig ? ' on Facebook and Instagram' : ' on Facebook'}</span>${fb ? `<div class="mt" style="margin-top:6px"><a href="${esc(fb)}" style="color:var(--cyan)">Open on Facebook</a></div>` : ''}${capBox(m.caption)}</div></div>`; }).join('')}</div>`
-    : '<div class="empty">Pictures of live posts appear here from the next post that goes out.</div>';
+    : '<div class="empty">No pictures yet. Posts that went out before 17 Dec, 12:50 PM were not saved; pictures start with the next post.</div>';
   const rows = [...pub, ...dec, ...seen].filter(r => !withImg.has(r.k)).sort((a, b) => b.t - a.t).slice(0, 12);
   $('posted').innerHTML = rows.map(r => { const n = nice(r.k); return `<li><span class="tm">${esc(dshort(r.t))}</span><span class="what"><b>${esc(n.text)}</b><span>${esc(n.kind)}${r.note ? ' · ' + esc(r.note) : ''}</span></span><span class="chip ${r.g}">${esc(r.s)}</span></li>`; }).join('');
   const waiting = q.filter(m => !rv[m.key] && Date.now() - Date.parse(m.drafted) > 75*MIN).length, expired = q.filter(m => Date.parse(m.expires) < Date.now() && !rv[m.key]?.ok).length;
