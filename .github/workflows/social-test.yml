@@ -19,7 +19,7 @@ jobs:
       - name: Draw sample posts without posting
         run: |
           echo '{"seen":{},"day":"","count":0}' > social/state.json
-          if [ "${{ inputs.real }}" = "yes" ]; then DRY_RUN=1 node scripts/social.mjs; else node scripts/social-sample.mjs; NOW_MS=1797408000000 DRY_RUN=1 TEST_EVENTS=1 node scripts/social.mjs; fi
+          if [ "${{ inputs.real }}" = "yes" ]; then DRY_RUN=1 node scripts/social.mjs; else node scripts/social-sample.mjs; NOW_MS=1797408000000 DRY_RUN=1 TEST_EVENTS=1 LIVE_PHOTO_SEARCH=1 node scripts/social.mjs; fi
           ls social/out || mkdir -p social/out
       - name: Push the images to the social-preview branch
         run: |

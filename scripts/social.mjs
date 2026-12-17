@@ -250,6 +250,8 @@ async function photo(k, seed, names = [], venue = '') {
   return null;
 }
 const sportOf = key => key.split(':')[1];
+// Live photo search is off until the hand-checked photo set (social/photos.json) is in place.
+const CURATED = existsSync('social/photos.json') || !!process.env.LIVE_PHOTO_SEARCH;
 // Download an image ourselves and embed it, so the drawing never depends on a remote site letting the browser load it.
 const UA = { 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36 ScoreClubBot/1.0 (https://scoreclub.xyz)', Accept: 'image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8' };
 async function inline(url) {
@@ -291,7 +293,7 @@ async function gfetch(path, opts = {}) {
 let me = null;
 for (const e of events) {
   if (state.count >= DAILY_CAP && e.prio > 1) { console.log('Daily cap reached, skipping', e.key); state.seen[e.key] = now; continue; }
-  const ph = DRY && process.env.LOCAL_PHOTOS ? null : await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue);
+  const ph = (DRY && process.env.LOCAL_PHOTOS) || !CURATED ? null : await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue);
   const bgData = ph && await inline(ph.url);
   if (bgData) { e.p.bg = bgData; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
   for (const t of [e.p.h, e.p.a]) if (t?.logo) { const d = await inline(t.logo); if (d) t.logo = d; else delete t.logo; }
