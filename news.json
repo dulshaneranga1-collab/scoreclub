@@ -1,5 +1,5 @@
 {
- "updated": "Thu 17 Dec 2026, 1:00 PM (Colombo)",
+ "updated": "Thu 17 Dec 2026, 2:00 PM (Colombo)",
  "items": [
   {
    "sport": "cricket",
@@ -56,6 +56,34 @@
    ]
   },
   {
+   "sport": "nba",
+   "title": "Nuggets trade Gordon to Clippers",
+   "summary": "Denver have agreed to send Aaron Gordon to the LA Clippers in a deal that brings Rui Hachimura, Derrick Jones Jr. and Kris Dunn to the Nuggets.",
+   "body": "The Nuggets reshaped their roster on Wednesday night, moving Gordon, Zeke Nnaji and draft picks to Los Angeles. In return Denver add three rotation players, led by sharp-shooting forward Hachimura. The move also takes the Nuggets below the second tax apron, cutting their luxury tax bill sharply, while the Clippers rebuild their stock of picks.",
+   "facts": [
+    "Nuggets get Hachimura, Jones Jr., Dunn",
+    "Clippers get Gordon, Nnaji and two picks",
+    "Denver are 14-10 in the West"
+   ],
+   "source": "NBA.com (AP)",
+   "url": "https://www.nba.com/news/nuggets-clippers-aaron-gordon-trade",
+   "time": "Thu 17 Dec",
+   "social": true,
+   "label": "NBA TRADE",
+   "headline": "Gordon to Clippers",
+   "teams": [
+    "Denver Nuggets",
+    "LA Clippers"
+   ],
+   "tags": [
+    "NBA",
+    "Nuggets",
+    "Clippers",
+    "AaronGordon",
+    "NBATrade"
+   ]
+  },
+  {
    "sport": "champions-league",
    "title": "PSG retain Intercontinental Cup",
    "summary": "Paris Saint-Germain beat Mamelodi Sundowns 2–0 in Doha to win the FIFA Intercontinental Cup for a second year running.",
@@ -82,32 +110,6 @@
    "source": "IANS",
    "url": "https://ianslive.in/2nd-odi-rohits-179-sirajs-three-for-power-india-to-96-run-win-over-sri-lanka--20261216222418",
    "time": "Wed 16 Dec"
-  },
-  {
-   "sport": "cricket",
-   "title": "Joon sets uncapped IPL auction record",
-   "headline": "Uncapped <span>₹19.75 cr</span>",
-   "summary": "Lucknow Super Giants made 20-year-old Delhi wicketkeeper-batter Siddharth Joon the most expensive uncapped player in IPL history at ₹19.75 crore.",
-   "body": "Joon entered the Goa auction at a base price of ₹30 lakh, but Lucknow and Delhi Capitals drove the bidding up before Lucknow won out. The old uncapped mark of ₹14.2 crore had stood for only a year. Sunrisers Hyderabad also spent big on an uncapped player, paying ₹15.25 crore for Bailapudi Yeswanth.",
-   "facts": [
-    "LSG paid ₹19.75 crore, base price ₹30 lakh",
-    "Old uncapped record: ₹14.2 crore (2025)",
-    "LSG beat Delhi Capitals in bidding war"
-   ],
-   "source": "Business Standard",
-   "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-siddharth-joon-most-expensive-uncapped-player-lsg-rs-19-75-crore-126121600748_1.html",
-   "time": "Wed 16 Dec",
-   "social": true,
-   "label": "RECORD",
-   "teams": [
-    "Lucknow Super Giants"
-   ],
-   "tags": [
-    "IPL",
-    "IPLAuction",
-    "LSG",
-    "SiddharthJoon"
-   ]
   },
   {
    "sport": "nba",
