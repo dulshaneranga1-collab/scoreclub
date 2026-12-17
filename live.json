@@ -8,63 +8,8 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-17T10:56:48.403Z",
+ "footballAt": "2026-12-17T11:13:04.572Z",
  "cricket": [
-  {
-   "st": "live",
-   "comp": "4th Match · Big Bash League 2026-27",
-   "h": "Hobart Hurricanes",
-   "a": "Brisbane Heat",
-   "hs": "157/8 (20)",
-   "as": "72/4 (9.4)",
-   "note": "Brisbane Heat need 86 runs in 62 balls",
-   "t": "LIVE",
-   "d": "2026-12-17T08:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "3rd Match · Big Bash League 2026-27",
-   "h": "Sydney Thunder",
-   "a": "Adelaide Strikers",
-   "hs": "205/8 (20)",
-   "as": "223/3 (20)",
-   "note": "Adelaide Strikers won by 18 runs",
-   "t": "Result",
-   "d": "2026-12-16T08:15:00"
-  },
-  {
-   "st": "live",
-   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Mpumalanga Rhinos",
-   "a": "Limpopo",
-   "hs": "",
-   "as": "",
-   "note": "Limpopo opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Northern Cape",
-   "a": "KwaZulu-Natal Inland Tuskers",
-   "hs": "",
-   "as": "",
-   "note": "Northern Cape opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Border",
-   "a": "Eastern Storm",
-   "hs": "",
-   "as": "",
-   "note": "Eastern Storm opt to bowl",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
   {
    "st": "done",
    "comp": "4th Match · Bhutan T20I Tri-Series",
@@ -284,10 +229,65 @@
    "note": "Day 3: Stumps - Central Districts need 29 runs",
    "t": "LIVE",
    "d": "2026-12-15T21:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "4th Match · Big Bash League 2026-27",
+   "h": "Hobart Hurricanes",
+   "a": "Brisbane Heat",
+   "hs": "157/8 (20)",
+   "as": "72/4 (9.4)",
+   "note": "Brisbane Heat need 86 runs in 62 balls",
+   "t": "LIVE",
+   "d": "2026-12-17T08:15:00"
+  },
+  {
+   "st": "done",
+   "comp": "3rd Match · Big Bash League 2026-27",
+   "h": "Sydney Thunder",
+   "a": "Adelaide Strikers",
+   "hs": "205/8 (20)",
+   "as": "223/3 (20)",
+   "note": "Adelaide Strikers won by 18 runs",
+   "t": "Result",
+   "d": "2026-12-16T08:15:00"
+  },
+  {
+   "st": "live",
+   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Mpumalanga Rhinos",
+   "a": "Limpopo",
+   "hs": "",
+   "as": "",
+   "note": "Limpopo opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Northern Cape",
+   "a": "KwaZulu-Natal Inland Tuskers",
+   "hs": "",
+   "as": "",
+   "note": "Northern Cape opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Border",
+   "a": "Eastern Storm",
+   "hs": "",
+   "as": "",
+   "note": "Eastern Storm opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-17T10:56:48.403Z",
- "updated": "2026-12-17T10:56:48.403Z",
+ "cricketAt": "2026-12-17T11:13:04.572Z",
+ "updated": "2026-12-17T11:13:04.572Z",
  "crestsAt": "2026-12-16T16:09:45.742Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
