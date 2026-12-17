@@ -4,274 +4,329 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0B1120">
 <title>ScoreClub control room</title>
 <link rel="icon" href="../favicon-64.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0B1120;--card:#141d33;--card2:#1a2542;--ink:#f1f5ff;--mute:#9aa7c0;--line:#26324d;--acc:#CCFF00;--cyan:#00D2FF;--amber:#FFB800;--bad:#ff4d5a}
+:root{--bg:#070c18;--p:#0f1729;--p2:#162039;--ink:#f1f5ff;--mute:#8d9ab5;--line:#1f2b47;--acc:#CCFF00;--cyan:#00D2FF;--amber:#FFB800;--bad:#ff4d5a;--st:var(--acc)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
-a{color:var(--cyan)}
-h1,h2{font-family:"Barlow Condensed",Inter,sans-serif;margin:0;line-height:1.05}
-h1{font-size:clamp(30px,5vw,46px)}
-h2{font-size:24px;margin-bottom:12px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
-header{background:linear-gradient(180deg,#13203d,var(--bg));border-bottom:1px solid var(--line);padding:22px 0 18px}
-.top{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between}
-.verdict{font-size:17px;margin-top:6px;color:var(--mute)}
-.verdict b{color:var(--ink)}
-.meta{color:var(--mute);font-size:13px;text-align:right}
-button{font:inherit;background:var(--acc);color:#0B1120;border:0;border-radius:8px;padding:10px 16px;min-height:44px;font-weight:600;cursor:pointer}
-button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-section{padding:22px 0;border-bottom:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px}
-.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:relative}
-.card .k{color:var(--mute);font-size:13px}
-.card .v{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:700;line-height:1.1}
-.card .s{color:var(--mute);font-size:13px}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle;background:var(--mute)}
-.ok .dot,.dot.ok{background:var(--acc)}.warn .dot,.dot.warn{background:var(--amber)}.bad .dot,.dot.bad{background:var(--bad)}
-.card.bad{border-color:#6b2730}.card.warn{border-color:#6b5520}
-.pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--card2);color:var(--mute);margin:2px 4px 2px 0}
-.pill.ok{color:#0B1120;background:var(--acc)}.pill.bad{background:var(--bad);color:#fff}.pill.warn{background:var(--amber);color:#0B1120}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--mute);font-weight:500;font-size:13px}
-.scroll{overflow-x:auto}
-.issues li{margin:6px 0}
-.issues{padding-left:20px;margin:0}
-.post{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:start}
-.post img{width:110px;border-radius:8px;background:var(--card2);aspect-ratio:1;object-fit:cover}
-.cap{white-space:pre-wrap;font-size:13px;color:var(--mute);max-height:5.5em;overflow:hidden}
-pre.note{white-space:pre-wrap;font:13px/1.5 Inter,sans-serif;color:var(--mute);margin:8px 0 0;max-height:12em;overflow:auto}
-details summary{cursor:pointer;color:var(--cyan);font-size:13px;margin-top:6px}
-.small{font-size:13px;color:var(--mute)}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-input{font:16px Inter,sans-serif;background:var(--card2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;min-height:44px;flex:1 1 240px}
-.err{color:var(--bad)}
-footer{padding:22px 0 40px;color:var(--mute);font-size:13px}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}.meta{text-align:left}}
-@media(prefers-reduced-motion:no-preference){.spin{animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+.banner{background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--st) 26%,transparent),transparent 60%),#0b1222;border-bottom:1px solid var(--line)}
+.bar1{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.brand img{width:30px;height:30px;border-radius:8px}
+.brand span{color:var(--mute);font-weight:500}
+.now{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:13px;flex-wrap:wrap;justify-content:flex-end}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 0 var(--acc)}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:pu 2s infinite}@keyframes pu{70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}}
+button{font:600 14px Inter,sans-serif;background:var(--p2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:0 14px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--mute)}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:end;padding:18px 0 26px}
+.state{font-size:15px;color:var(--st);font-weight:600;display:flex;align-items:center;gap:8px}
+.state i{width:12px;height:12px;border-radius:50%;background:var(--st)}
+h1{font:800 clamp(38px,6vw,64px)/1 "Barlow Condensed",sans-serif;margin:8px 0 10px}
+.sub{color:var(--mute);max-width:56ch;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.kpi{background:#0d1528;padding:14px 14px 12px}
+.kpi b{display:block;font:700 40px/1 "Barlow Condensed",sans-serif}
+.kpi span{font-size:12.5px;color:var(--mute);display:block;margin-top:6px;line-height:1.3}
+.kpi.bad b{color:var(--bad)}.kpi.warn b{color:var(--amber)}.kpi.ok b{color:var(--acc)}
+.alerts{display:flex;flex-direction:column;gap:8px;margin:20px 0 0}
+.alert{padding:12px 14px;border-radius:12px;background:var(--p);border:1px solid var(--line);border-left:4px solid var(--amber)}
+.alert.bad{border-left-color:var(--bad)}
+.alert .t{font-weight:600}.alert .d{color:var(--mute);font-size:13.5px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:20px 0}
+.panel{background:var(--p);border:1px solid var(--line);border-radius:16px;padding:18px}
+.panel+.panel{margin-top:20px}
+.ph{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+h2{font:700 26px/1 "Barlow Condensed",sans-serif;margin:0}
+.ph small{color:var(--mute);font-size:12.5px}
+.fr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-top:1px solid var(--line)}
+.fr:first-child{border-top:0;padding-top:0}
+.fr .n{font-weight:600}
+.fr .a{font:700 20px/1 "Barlow Condensed",sans-serif;text-align:right;align-self:center}
+.fr .h{grid-column:1/-1;color:var(--mute);font-size:12.5px}
+.track{grid-column:1/-1;height:6px;border-radius:9px;background:var(--p2);overflow:hidden;margin-top:4px;position:relative}
+.track i{display:block;height:100%;border-radius:9px;background:var(--acc)}
+.warn .track i{background:var(--amber)}.bad .track i{background:var(--bad)}.idle .track i{background:#3a4a70}
+.warn .a{color:var(--amber)}.bad .a{color:var(--bad)}.ok .a{color:var(--acc)}.idle .a{color:var(--mute)}
+.mem{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.mem:first-child{border-top:0;padding-top:0}
+.av{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:700 22px "Barlow Condensed",sans-serif;background:var(--p2);border:2px solid #3a4a70}
+.ok .av{border-color:var(--acc)}.warn .av{border-color:var(--amber)}.bad .av{border-color:var(--bad)}
+.mem .nm{font-weight:700}.mem .rl{color:var(--mute);font-weight:500;font-size:13px}
+.mem .lw{font-size:13px;color:var(--mute)}.mem .lw a{color:var(--cyan);text-decoration:none}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--p2);color:var(--mute);white-space:nowrap}
+.chip.ok{background:color-mix(in srgb,var(--acc) 16%,transparent);color:var(--acc)}.chip.warn{background:color-mix(in srgb,var(--amber) 18%,transparent);color:var(--amber)}.chip.bad{background:color-mix(in srgb,var(--bad) 18%,transparent);color:#ff8a93}
+.mem details{grid-column:2/-1}
+summary{cursor:pointer;color:var(--cyan);font-size:13px;list-style:none;display:inline-block;min-height:24px}
+summary::-webkit-details-marker{display:none}
+pre.note{white-space:pre-wrap;font:13px/1.55 Inter,sans-serif;color:#c6d0e6;margin:8px 0 0;max-height:16em;overflow:auto;background:var(--bg);border-radius:10px;padding:10px 12px}
+.qstrip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.q{flex:0 0 min(78%,240px);scroll-snap-align:start;background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.q img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--p2)}
+.q div{padding:10px 12px}
+.q .kk{font-weight:600;font-size:13.5px}
+.q .mt{color:var(--mute);font-size:12.5px}
+.empty{color:var(--mute);background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:18px;text-align:center}
+.tl{list-style:none;margin:16px 0 0;padding:0}
+.tl li{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:10px;padding:8px 0;border-top:1px solid var(--line);align-items:center;font-size:14px}
+.tl .tm{color:var(--mute);font-size:12.5px}
+.tl .what b{font-weight:600}
+.tl .what span{color:var(--mute);display:block;font-size:12.5px}
+.runstrip{display:flex;gap:3px;flex-wrap:wrap;margin:4px 0 12px}
+.runstrip i{width:14px;height:22px;border-radius:3px;background:var(--acc)}
+.runstrip i.f{background:var(--bad)}.runstrip i.r{background:var(--cyan)}.runstrip i.c{background:#3a4a70}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--mute);font-size:12.5px;margin-bottom:12px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fact{background:var(--bg);border-radius:12px;padding:12px}
+.fact b{display:block;font:700 24px/1.1 "Barlow Condensed",sans-serif}
+.fact span{color:var(--mute);font-size:12.5px}
+.fact.bad b{color:var(--bad)}.fact.ok b{color:var(--acc)}.fact.warn b{color:var(--amber)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:var(--p2);border:1px solid var(--line);text-decoration:none;font-size:14px;font-weight:500}
+.links a:hover{border-color:var(--acc)}
+input{font:16px Inter,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px;flex:1 1 220px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.small{color:var(--mute);font-size:13px}
+footer{color:var(--mute);font-size:12.5px;padding:6px 0 40px}
+@media(max-width:900px){.hero,.cols{grid-template-columns:minmax(0,1fr)}.hero{gap:18px}}
+@media(max-width:520px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.facts{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:minmax(0,1fr) auto}.tl .tm{grid-column:1/-1}.brand span{display:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap top">
-  <div><h1>ScoreClub control room</h1><div class="verdict" id="verdict">Loading live data…</div></div>
-  <div class="meta"><div id="clock"></div><div id="lastload"></div><div class="row" style="justify-content:flex-end;margin-top:8px"><button id="refresh">Refresh now</button></div></div>
-</div></header>
+<div class="banner"><div class="wrap">
+  <div class="bar1">
+    <div class="brand"><img src="../icon-180.png" alt="">ScoreClub <span>control room</span></div>
+    <div class="now"><span class="pulse" aria-hidden="true"></span><span id="clock"></span><button id="refresh">Refresh</button></div>
+  </div>
+  <div class="hero">
+    <div>
+      <div class="state" id="state"><i></i><span>Checking</span></div>
+      <h1 id="headline">Reading the site…</h1>
+      <p class="sub" id="subline">Scores, news, posts and your team, read live from the ScoreClub repository.</p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</div></div>
 <main class="wrap">
-  <section id="issues-sec"><h2>Needs attention</h2><ul class="issues" id="issues"><li class="small">Checking…</li></ul></section>
-  <section id="fresh-sec"><h2>How old is each update</h2><div class="grid" id="fresh"></div></section>
-  <section id="team-sec"><h2>Your team</h2><div class="grid wide" id="team"></div></section>
-  <section id="posts-sec"><h2>Social posts</h2>
-    <div class="grid" id="poststats"></div>
-    <h2 style="font-size:20px;margin-top:20px">About to go live (in the review queue)</h2><div class="grid wide" id="queue"></div>
-    <h2 style="font-size:20px;margin-top:20px">Went live and recent decisions</h2><div class="scroll"><table class="stack" id="posted"><thead><tr><th>When (Colombo)</th><th>Post</th><th>Status</th></tr></thead><tbody></tbody></table></div>
-  </section>
-  <section id="runs-sec"><h2>Site automation runs</h2><div class="grid" id="runstats"></div><div class="scroll" style="margin-top:12px"><table class="stack" id="runs"><thead><tr><th>Started (Colombo)</th><th>Workflow</th><th>Result</th><th>Took</th></tr></thead><tbody></tbody></table></div></section>
-  <section id="audit-sec"><h2>Latest nightly audit</h2><div class="card"><pre class="note" id="audit" style="max-height:24em">Loading…</pre></div></section>
-  <section id="links-sec"><h2>Quick links</h2><div class="row">
-    <a href="https://scoreclub.xyz/">scoreclub.xyz</a> ·
-    <a href="https://www.facebook.com/scoreclublive">Facebook Page</a> ·
-    <a href="https://www.instagram.com/scoreclublive/">Instagram</a> ·
-    <a href="https://github.com/dulshaneranga1-collab/scoreclub/actions">GitHub Actions</a> ·
-    <a href="https://github.com/dulshaneranga1-collab/scoreclub/commits/main">All changes</a>
-  </div></section>
-  <section id="settings-sec"><details><summary>Settings: GitHub token (optional)</summary>
-    <p class="small">Without a token, GitHub allows about 60 lookups an hour from your network, which is enough for one open dashboard (it checks GitHub every 5 minutes). If you see a "GitHub limit" message, paste a read-only fine-grained token here. It is kept only in this browser.</p>
-    <div class="row"><input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub token"><button id="savetok" class="ghost">Save</button></div>
-  </details></section>
+  <div class="alerts" id="alerts"></div>
+  <div class="cols">
+    <div>
+      <section class="panel" id="fresh-sec"><div class="ph"><h2>How fresh is the site</h2><small>The bar fills as an update gets late</small></div><div id="fresh"></div></section>
+      <section class="panel" id="team-sec"><div class="ph"><h2>Your team</h2><small>Last work seen in the repository</small></div><div id="team"></div></section>
+    </div>
+    <div>
+      <section class="panel" id="posts-sec"><div class="ph"><h2>Social posts</h2><small id="postnote"></small></div>
+        <div class="small" style="margin-bottom:8px">About to go live</div><div id="queue"></div>
+        <ul class="tl" id="posted"></ul></section>
+      <section class="panel" id="runs-sec"><div class="ph"><h2>Automation</h2><small>Last 40 runs, newest on the right</small></div>
+        <div class="runstrip" id="strip"></div>
+        <div class="legend"><span><i style="background:var(--acc)"></i>Worked</span><span><i style="background:var(--bad)"></i>Failed</span><span><i style="background:var(--cyan)"></i>Running</span><span><i style="background:#3a4a70"></i>Cancelled</span></div>
+        <div class="facts" id="runfacts"></div></section>
+      <section class="panel" id="audit-sec"><div class="ph"><h2>Nightly audit</h2><small id="auditwhen"></small></div><div class="small" id="auditsum"></div><details id="auditbox"><summary>Read the latest report</summary><pre class="note" id="audit"></pre></details></section>
+      <section class="panel" id="links-sec"><div class="ph"><h2>Jump to</h2></div><div class="links">
+        <a href="https://scoreclub.xyz/">Website</a><a href="https://www.facebook.com/scoreclublive">Facebook</a><a href="https://www.instagram.com/scoreclublive/">Instagram</a><a href="https://github.com/dulshaneranga1-collab/scoreclub/actions">Automation runs</a><a href="https://github.com/dulshaneranga1-collab/scoreclub/commits/main">All changes</a>
+      </div>
+      <details style="margin-top:14px"><summary>GitHub token (optional)</summary>
+        <p class="small">GitHub allows about 60 lookups an hour per network without one, enough for one open dashboard. Paste a read-only token if you see a "GitHub limit" alert. It stays in this browser only.</p>
+        <div class="row"><input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub token"><button id="savetok">Save</button></div>
+      </details></section>
+    </div>
+  </div>
 </main>
-<footer class="wrap">Reads the public ScoreClub repository live: site files every minute, GitHub runs and changes every 5 minutes. Times are Sri Lanka time. Team activity is read from each member's commits and notes in the repository.</footer>
+<footer class="wrap" id="foot">Times are Sri Lanka time.</footer>
 <script>
 {
 const REPO = 'dulshaneranga1-collab/scoreclub', RAW = `https://raw.githubusercontent.com/${REPO}/main/`, API = `https://api.github.com/repos/${REPO}/`;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const MIN = 6e4, HR = 36e5, DAY = 864e5;
-const tz = {timeZone: 'Asia/Colombo'};
-const fmt = t => t ? new Date(t).toLocaleString('en-GB', {...tz, weekday:'short', day:'numeric', month:'short', hour:'numeric', minute:'2-digit'}) : '—';
-const ago = t => { if (!t) return 'never'; const d = Date.now() - t; if (d < 0) return 'just now'; if (d < MIN) return 'just now'; if (d < HR) return Math.round(d/MIN) + ' min ago'; if (d < 2*DAY) { const h = Math.floor(d/HR), m = Math.round((d%HR)/MIN); return h + ' h' + (m && h < 6 ? ' ' + m + ' min' : '') + ' ago'; } return Math.round(d/DAY) + ' days ago'; };
+const MIN = 6e4, HR = 36e5, DAY = 864e5, tz = {timeZone: 'Asia/Colombo'};
+const fmt = t => t ? new Date(t).toLocaleString('en-GB', {...tz, weekday:'short', day:'numeric', month:'short', hour:'numeric', minute:'2-digit', hour12:true}) : '—';
+const hm = t => t ? new Date(t).toLocaleString('en-GB', {...tz, hour:'numeric', minute:'2-digit', hour12:true}) : '—';
+const dshort = t => new Date(t).toLocaleDateString('en-CA', tz) === new Date().toLocaleDateString('en-CA', tz) ? 'Today ' + hm(t) : new Date(t).toLocaleString('en-GB', {...tz, day:'numeric', month:'short'}) + ', ' + hm(t);
+const ago = t => { if (!t) return '—'; const d = Date.now() - t; if (d < MIN) return 'now'; if (d < HR) return Math.round(d/MIN) + 'm'; if (d < 2*DAY) { const h = Math.floor(d/HR), m = Math.round((d%HR)/MIN); return h + 'h' + (h < 10 && m ? ' ' + m + 'm' : ''); } return Math.round(d/DAY) + 'd'; };
+const agoL = t => !t ? 'never' : ago(t) === 'now' ? 'just now' : ago(t) + ' ago';
 const grade = (t, warn, bad) => !t ? 'bad' : Date.now() - t > bad ? 'bad' : Date.now() - t > warn ? 'warn' : 'ok';
 const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-// "Thu 17 Dec 2026, 8:55 AM (Colombo)" -> ms
-const colombo = s => { const m = String(s||'').match(/(\d{1,2}) (\w{3}) (\d{4}),? (\d{1,2}):(\d{2}) ?(AM|PM)/i); if (!m) return null; let h = +m[4] % 12 + (/pm/i.test(m[6]) ? 12 : 0); return Date.UTC(+m[3], MON.indexOf(m[2]), +m[1], h, +m[5]) - 5.5*HR; };
-const S = {}; let issues = [];
+const colombo = s => { const m = String(s||'').match(/(\d{1,2}) (\w{3}) (\d{4}),? (\d{1,2}):(\d{2}) ?(AM|PM)/i); if (!m) return null; const h = +m[4] % 12 + (/pm/i.test(m[6]) ? 12 : 0); return Date.UTC(+m[3], MON.indexOf(m[2]), +m[1], h, +m[5]) - 5.5*HR; };
+const S = {}; let alerts = [];
 let token = ''; try { token = localStorage.getItem('sc_tok') || ''; } catch {}
+
+// The team. A member is found by how their commit messages start (current and earlier names both count).
+const TEAM = [
+  {name:'Juno', role:'Post reviewer and news', when:'every hour at :25', match:['Juno:', 'Anthony:', 'Hourly news'], files:['.team/juno.md', '.team/anthony.md'], warn:1.6*HR, bad:3*HR},
+  {name:'Ravi', role:'Manager', when:'7:41 AM and 5:41 PM', match:['Ravi:', 'Dasun:'], files:['.team/ravi.md', '.team/dasun.md'], warn:13*HR, bad:26*HR},
+  {name:'Theo', role:'Developer', when:'every night at midnight', match:['Theo:', 'Dharshana:'], files:['.team/theo.md', '.team/dharshana.md'], warn:26*HR, bad:50*HR},
+  {name:'Mira', role:'SEO', when:'Mondays 10:37 AM', match:['Mira:', 'Kasun:'], files:['.team/mira.md', '.team/kasun.md'], warn:8*DAY, bad:15*DAY},
+  {name:'Sana', role:'Analytics', when:'Mondays 10:37 AM', match:['Sana:', 'Drake:'], files:['.team/sana.md', '.team/drake.md'], warn:8*DAY, bad:15*DAY},
+];
+const MANAGER = TEAM[1], REVIEWER = TEAM[0], DEV = TEAM[2];
+const hits = (msg, m) => m.some(p => msg.startsWith(p));
 
 async function raw(path) { const r = await fetch(RAW + path + '?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) throw new Error(r.status === 404 ? 'missing' : 'HTTP ' + r.status); return path.endsWith('.json') ? r.json() : r.text(); }
 async function api(path) {
   const r = await fetch(API + path, {headers: token ? {Authorization: 'Bearer ' + token} : {}, cache:'no-store'});
-  if (r.status === 403 || r.status === 429) { const reset = +r.headers.get('x-ratelimit-reset') * 1000; S.limit = reset || Date.now() + HR; throw new Error('GitHub limit'); }
+  if (r.status === 403 || r.status === 429) { S.limit = (+r.headers.get('x-ratelimit-reset') * 1000) || Date.now() + HR; throw new Error('GitHub limit'); }
   if (!r.ok) throw new Error(r.status === 404 ? 'missing' : 'HTTP ' + r.status);
   return r.json();
 }
-const safe = async (p, f) => { try { return await f(); } catch (e) { return {__err: e.message, path: p}; } };
+const safe = async f => { try { return await f(); } catch (e) { return {__err: e.message}; } };
 const bad = x => !x || x.__err;
+const firstOk = async paths => { let last; for (const p of paths) { last = await safe(() => raw(p)); if (!bad(last)) return last; } return last; };
 
 async function loadFiles() {
-  const [data, live, news, videos, state, review, insights, audit] = await Promise.all(
-    ['data.json','live.json','news.json','videos.json','social/state.json','social/review.json','social/insights.json','.audit/latest.md'].map(p => safe(p, () => raw(p))));
-  Object.assign(S, {data, live, news, videos, state, review, insights, audit, filesAt: Date.now()});
+  const P = ['data.json','live.json','news.json','videos.json','social/state.json','social/review.json','.audit/latest.md'];
+  const [data, live, news, videos, state, review, audit] = await Promise.all(P.map(p => safe(() => raw(p))));
+  Object.assign(S, {data, live, news, videos, state, review, audit, filesAt: Date.now()});
 }
 async function loadApi() {
   if (S.limit && Date.now() < S.limit) return;
   S.limit = 0;
-  const [runs, commits, dataCommits, queue] = await Promise.all([
-    safe('runs', () => api('actions/runs?per_page=40')),
-    safe('commits', () => api('commits?per_page=100')),
-    safe('dataCommits', () => api('commits?path=data.json&per_page=100')),
-    safe('queue', () => api('contents/social/queue'))]);
+  const [runs, commits, dataCommits, queue] = await Promise.all(['actions/runs?per_page=40', 'commits?per_page=100', 'commits?path=data.json&per_page=100', 'contents/social/queue'].map(p => safe(() => api(p))));
   Object.assign(S, {runs, commits, dataCommits, queue, apiAt: Date.now()});
-  // queued post details
-  S.queueItems = [];
-  if (Array.isArray(queue)) {
-    const metas = queue.filter(f => f.name.endsWith('.json'));
-    S.queueItems = (await Promise.all(metas.map(f => safe(f.name, () => raw('social/queue/' + f.name))))).map((m, i) => ({...m, file: metas[i].name}));
-  }
-  // team members whose last commit is older than the 100 recent ones: look up their notes file
+  const metas = Array.isArray(queue) ? queue.filter(f => f.name.endsWith('.json')) : [];
+  S.queueItems = (await Promise.all(metas.map(f => safe(() => raw('social/queue/' + f.name))))).map((m, i) => ({...m, file: metas[i].name})).filter(m => !m.__err);
+  // Weekly members can fall outside the last 100 changes: look up their notes file, at most every 30 min.
   S.teamPath = S.teamPath || {};
   for (const t of TEAM) {
     if (findCommit(t.match)) continue;
-    const c = S.teamPath[t.name];
-    if (c && Date.now() - c.at < 30*MIN) continue;
-    const r = await safe(t.file, () => api('commits?per_page=1&path=' + encodeURIComponent(t.file)));
-    S.teamPath[t.name] = {at: Date.now(), commit: Array.isArray(r) ? r[0] : null};
+    const c = S.teamPath[t.name]; if (c && Date.now() - c.at < 30*MIN) continue;
+    let commit = null;
+    for (const f of t.files) { const r = await safe(() => api('commits?per_page=1&path=' + encodeURIComponent(f))); if (Array.isArray(r) && r[0]) { commit = r[0]; break; } }
+    S.teamPath[t.name] = {at: Date.now(), commit};
   }
-  S.teamNotes = Object.fromEntries(await Promise.all(TEAM.map(async t => [t.name, await safe(t.file, () => raw(t.file))])));
+  S.notes = Object.fromEntries(await Promise.all(TEAM.map(async t => [t.name, await firstOk(t.files)])));
 }
-
-const TEAM = [
-  {name:'Anthony', role:'Post review and news, every hour', match:/^(Anthony:|Hourly news)/, file:'.team/anthony.md', warn:1.6*HR, bad:3*HR},
-  {name:'Dasun', role:'Manager: US sports, F1, UFC, headline, team check, 7:41 AM and 5:41 PM', match:/^Dasun:/, file:'.team/dasun.md', warn:13*HR, bad:26*HR},
-  {name:'Dharshana', role:'Developer: nightly audit and fixes, midnight', match:/^Dharshana:/, file:'.team/dharshana.md', warn:26*HR, bad:50*HR},
-  {name:'Kasun', role:'SEO, Mondays 10:37 AM', match:/^Kasun:/, file:'.team/kasun.md', warn:8*DAY, bad:15*DAY},
-  {name:'Drake', role:'Analytics, Mondays 10:37 AM', match:/^Drake:/, file:'.team/drake.md', warn:8*DAY, bad:15*DAY},
-];
-const findCommit = (re, list = S.commits) => Array.isArray(list) ? list.find(c => re.test(c.commit.message)) : null;
+const findCommit = (m, list = S.commits) => Array.isArray(list) ? list.find(c => hits(c.commit.message, m)) : null;
 const cTime = c => c ? Date.parse(c.commit.committer.date) : null;
-
-function card({k, v, s, g, extra = ''}) { return `<div class="card ${g||''}"><div class="k">${g ? '<span class="dot"></span>' : ''}${esc(k)}</div><div class="v">${esc(v)}</div><div class="s">${s}</div>${extra}</div>`; }
+const alert = (g, t, d = '') => alerts.push({g, t, d});
 
 function renderFresh() {
-  const L = S.live, D = S.data, out = [];
-  const dasun = findCommit(/^Dasun:/, S.dataCommits);
-  const row = (k, t, warn, badT, how, err) => { const g = err ? 'bad' : grade(t, warn, badT); out.push(card({k, v: err ? 'Could not read' : ago(t), s: esc(err ? err : fmt(t)) + ' · ' + esc(how), g})); if (g !== 'ok') issues.push({g, t: `${k}: last updated ${ago(t)} (${how}).`}); };
-  row('Live football scores', bad(L) ? null : Date.parse(L.footballAt), 30*MIN, 90*MIN, 'expected every 5–10 min', bad(L) && L.__err);
-  row('Live cricket scores', bad(L) ? null : Date.parse(L.cricketAt), 45*MIN, 2*HR, 'expected about every 15 min', bad(L) && L.__err);
-  row('Football results, fixtures, tables', bad(D) ? null : Date.parse(D.updatedIso), 90*MIN, 3*HR, 'expected every 30 min', bad(D) && D.__err);
-  row('Cricket results and fixtures', bad(D) ? null : Date.parse(D.updatedIso), 90*MIN, 3*HR, 'expected every 30 min', bad(D) && D.__err);
-  const dt = cTime(dasun);
-  if (dasun || bad(S.dataCommits)) row('NBA, NFL, NHL, F1, UFC and headline', dt, 13*HR, 26*HR, 'Dasun, twice a day', bad(S.dataCommits) ? 'GitHub not reachable' : '');
-  else out.push(card({k:'NBA, NFL, NHL, F1, UFC and headline', v:'Waiting for Dasun', s:'No Dasun update yet. He runs at 7:41 AM and 5:41 PM.'}));
-  row('News', bad(S.news) ? null : colombo(S.news.updated), 2*HR, 4*HR, 'Anthony, every hour', bad(S.news) && S.news.__err);
-  row('Videos', bad(S.videos) ? null : Date.parse(S.videos.updated), 6*HR, 24*HR, 'expected every hour', bad(S.videos) && S.videos.__err);
-  $('fresh').innerHTML = out.join('');
-  // live counts
-  if (!bad(L)) { const n = (L.football||[]).filter(x => x.st === 'live').length + (L.cricket||[]).filter(x => x.st === 'live').length; $('fresh').insertAdjacentHTML('beforeend', card({k:'Live matches on the site now', v: String(n), s: `${(L.football||[]).length} football and ${(L.cricket||[]).length} cricket items in the live feed`})); }
+  const L = S.live, D = S.data, rows = [];
+  const add = (n, t, warn, badT, how, err, idle) => {
+    const g = idle ? 'idle' : err ? 'bad' : grade(t, warn, badT);
+    const pct = idle ? 0 : !t ? 100 : Math.min(100, (Date.now() - t) / badT * 100);
+    rows.push(`<div class="fr ${g}"><div class="n">${esc(n)}</div><div class="a">${esc(idle ? 'waiting' : err ? 'error' : ago(t))}</div><div class="track"><i style="width:${Math.max(3, pct).toFixed(1)}%"></i></div><div class="h">${esc(idle || err || ('Updated ' + fmt(t)))} · ${esc(how)}</div></div>`);
+    if (!idle && g !== 'ok') alert(g, `${n}: ${err ? 'could not be read' : 'last updated ' + agoL(t)}`, `Expected ${how}.${err ? ' ' + err : ''}`);
+    return t;
+  };
+  S.liveAges = [
+    add('Live football', bad(L) ? null : Date.parse(L.footballAt), 30*MIN, 90*MIN, 'every 5–10 min', bad(L) && L.__err),
+    add('Live cricket', bad(L) ? null : Date.parse(L.cricketAt), 45*MIN, 2*HR, 'every 15 min', bad(L) && L.__err)];
+  add('Football and cricket results, fixtures, tables', bad(D) ? null : Date.parse(D.updatedIso), 90*MIN, 3*HR, 'every 30 min', bad(D) && D.__err);
+  const m = findCommit(MANAGER.match, S.dataCommits);
+  add('NBA, NFL, NHL, F1, UFC and the top headline', cTime(m), 13*HR, 26*HR, `${MANAGER.name}, ${MANAGER.when}`, bad(S.dataCommits) ? 'GitHub not reachable' : '', !bad(S.dataCommits) && !m ? `Waiting for ${MANAGER.name}'s first update` : '');
+  add('News', bad(S.news) ? null : colombo(S.news.updated), 2*HR, 4*HR, `${REVIEWER.name}, every hour`, bad(S.news) && S.news.__err);
+  add('Videos', bad(S.videos) ? null : Date.parse(S.videos.updated), 6*HR, 24*HR, 'every hour', bad(S.videos) && S.videos.__err);
+  $('fresh').innerHTML = rows.join('');
 }
 
 function renderTeam() {
-  const out = [];
-  for (const t of TEAM) {
-    const c = findCommit(t.match) || S.teamPath?.[t.name]?.commit, at = cTime(c), g = bad(S.commits) || !c ? '' : grade(at, t.warn, t.bad);
-    const note = S.teamNotes?.[t.name];
-    const noteTxt = bad(note) ? (note?.__err === 'missing' ? 'No notes written yet.' : 'Notes not readable.') : note.split(/\n(?=#{1,3} |\*\*?\d{4}-|\d{4}-\d\d-\d\d)/).slice(0, 2).join('\n').trim().slice(0, 1500);
-    const msg = c ? c.commit.message.split('\n')[0] : 'Not run yet. First run: ' + t.role.split(',').pop().trim();
-    out.push(`<div class="card ${g}"><div class="k">${g ? '<span class="dot"></span>' : ''}${esc(t.role)}</div><div class="v">${esc(t.name)}</div>
-      <div class="s">Last work: <b>${esc(ago(at))}</b> · ${esc(fmt(at))}<br>${c ? `<a href="${esc(c.html_url)}">${esc(msg)}</a>` : esc(msg)}</div>
-      <details><summary>Latest notes</summary><pre class="note">${esc(noteTxt)}</pre></details></div>`);
-    if (g && g !== 'ok') issues.push({g, t: `${t.name} has not reported since ${at ? ago(at) : 'it was set up'} (${t.role.split(',').pop().trim()}).`});
-  }
-  $('team').innerHTML = out.join('');
+  $('team').innerHTML = TEAM.map(t => {
+    const c = findCommit(t.match) || S.teamPath?.[t.name]?.commit, at = cTime(c);
+    const g = !c || bad(S.commits) ? 'idle' : grade(at, t.warn, t.bad);
+    const chip = !c ? 'Not run yet' : g === 'ok' ? 'On track' : g === 'warn' ? 'Late' : 'Missed';
+    const note = S.notes?.[t.name];
+    const nt = bad(note) ? (note?.__err === 'missing' ? 'No notes yet.' : 'Notes not readable.') : note.split(/\n(?=#{1,3} |\*\*?\d{4}-|\d{4}-\d\d-\d\d)/).slice(0, 2).join('\n').trim().slice(0, 1800);
+    if (c && g !== 'ok') alert(g, `${t.name} (${t.role}) is ${g === 'bad' ? 'overdue' : 'running late'}`, `Last work ${agoL(at)}. Runs ${t.when}.`);
+    const last = c ? `Last work ${esc(agoL(at))} · <a href="${esc(c.html_url)}">${esc(c.commit.message.split('\n')[0].slice(0, 60))}</a>` : `First run ${esc(t.when)}`;
+    return `<div class="mem ${g}"><div class="av" aria-hidden="true">${esc(t.name[0])}</div><div><div class="nm">${esc(t.name)} <span class="rl">· ${esc(t.role)}</span></div><div class="lw">${last}</div></div><span class="chip ${g}">${chip}</span>
+      <details><summary>Notes</summary><pre class="note">${esc(nt)}</pre></details></div>`;
+  }).join('');
 }
 
+const KIND = {pre:'Pre-match', ft:'Result', brk:'Break', news:'News'};
+const nice = k => { const [kind, ...rest] = String(k).split(':'); const body = rest.join(':'); const m = body.match(/^[\w-]+:(.+?)\|(.+?)(?::\d{4}-\d\d-\d\d)?$/); return {kind: KIND[kind] || kind, text: m ? `${m[1]} v ${m[2]}` : body.replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()).replace(/\bipl\b/gi, 'IPL')}; };
 function renderPosts() {
-  const st = bad(S.state) ? {} : S.state, rv = bad(S.review) ? {} : S.review, q = S.queueItems || [];
-  const today = new Date().toLocaleDateString('en-CA', tz);
-  const pub = Object.entries(st.published || {}).map(([k, t]) => ({k, t, s:'Published'}));
-  const seen = Object.entries(st.seen || {}).filter(([k]) => !(st.published||{})[k]).map(([k, t]) => ({k, t, s: 'Posted (or noted)'}));
-  const decided = Object.entries(rv).filter(([k, r]) => !(st.published||{})[k] && !q.some(m => m.key === k)).map(([k, r]) => ({k, t: Date.parse(r.at), s: r.ok ? 'Approved' : 'Rejected', note: r.note}));
-  const pub24 = pub.filter(p => Date.now() - p.t < DAY).length, rej24 = decided.filter(d => d.s === 'Rejected' && Date.now() - d.t < DAY).length;
-  const ins = bad(S.insights) ? null : S.insights, snap = Array.isArray(ins?.days) ? ins.days.at(-1) : Array.isArray(ins) ? ins.at(-1) : ins;
-  const fol = (o, ...ks) => { for (const k of ks) { const v = k.split('.').reduce((a, b) => a?.[b], o); if (v != null) return v; } return null; };
-  $('poststats').innerHTML = [
-    card({k:'Waiting for review', v: bad(S.queue) && S.queue?.__err !== 'missing' ? '?' : String(q.length), s: q.length ? 'Anthony reviews at :25 past every hour' : 'Queue is empty'}),
-    card({k:'Published in last 24 h', v: String(pub24), s: `Posts counted today (${esc(st.day || today)}): ${esc(st.count ?? 0)} of 30 max`}),
-    card({k:'Rejected in last 24 h', v: String(rej24), s: 'by Anthony\'s review'}),
-    card({k:'Facebook followers', v: String(fol(snap, 'facebook.followers', 'fb.followers', 'fbFollowers') ?? '—'), s: snap ? 'from the daily social stats' : 'No social stats file yet'}),
-    card({k:'Instagram followers', v: String(fol(snap, 'instagram.followers', 'ig.followers', 'igFollowers') ?? '—'), s: snap ? 'from the daily social stats' : 'No social stats file yet'}),
-  ].join('');
-  $('queue').innerHTML = q.length ? q.map(m => { const r = rv[m.key], exp = Date.parse(m.expires), left = exp - Date.now();
-    const status = r ? (r.ok ? '<span class="pill ok">Approved, going out within ~5 min</span>' : '<span class="pill bad">Rejected</span>') : '<span class="pill warn">Waiting for Anthony</span>';
-    return `<div class="card"><div class="post"><img alt="Queued post image" loading="lazy" src="${RAW}social/queue/${esc(encodeURIComponent(m.file.replace(/\.json$/, '.jpg')))}?t=${S.apiAt}">
-      <div><div class="k">${esc(m.kind || '')} · drafted ${esc(ago(Date.parse(m.drafted)))}</div><div><b>${esc(m.key)}</b></div>${status}
-      <div class="small">${left > 0 ? 'Expires in ' + esc(Math.round(left/MIN)) + ' min' : 'Expired, will be dropped'}</div>${r?.note ? `<div class="small">Note: ${esc(r.note)}</div>` : ''}
-      <div class="cap">${esc(m.caption || '')}</div></div></div></div>`; }).join('')
-    : `<div class="small">${bad(S.queue) && S.queue.__err !== 'missing' ? 'Could not read the queue: ' + esc(S.queue.__err) : 'Nothing queued right now. New posts are drafted automatically when matches start, end or big news breaks.'}</div>`;
-  const rows = [...pub, ...decided, ...seen].sort((a, b) => b.t - a.t).slice(0, 40);
-  $('posted').tBodies[0].innerHTML = rows.length ? rows.map(r => `<tr><td>${esc(fmt(r.t))}</td><td>${esc(r.k.replace(/^(\w+):/, (_, a) => ({pre:'Pre-match', ft:'Result', brk:'Break', news:'News'}[a] || a) + ': '))}</td><td><span class="pill ${r.s === 'Published' || r.s === 'Approved' ? 'ok' : r.s === 'Rejected' ? 'bad' : ''}">${esc(r.s)}</span>${r.note ? ' <span class="small">' + esc(r.note) + '</span>' : ''}</td></tr>`).join('') : '<tr><td colspan="3" class="small">No posts yet.</td></tr>';
-  const expired = q.filter(m => Date.parse(m.expires) < Date.now() && !(rv[m.key]?.ok));
-  const waitingLong = q.filter(m => !rv[m.key] && Date.now() - Date.parse(m.drafted) > 75*MIN);
-  if (waitingLong.length) issues.push({g:'warn', t:`${waitingLong.length} post(s) waiting more than 75 min for Anthony's review.`});
-  if (expired.length) issues.push({g:'warn', t:`${expired.length} queued post(s) expired before approval.`});
-  if (rej24) issues.push({g:'warn', t:`${rej24} post(s) rejected in the last 24 h. See "Went live and recent decisions".`});
+  const st = bad(S.state) ? {} : S.state, rv = bad(S.review) ? {} : S.review, q = S.queueItems || [], pubd = st.published || {};
+  const pub = Object.entries(pubd).map(([k, t]) => ({k, t, s:'Live', g:'ok'}));
+  const dec = Object.entries(rv).filter(([k]) => !pubd[k] && !q.some(m => m.key === k)).map(([k, r]) => ({k, t: Date.parse(r.at), s: r.ok ? 'Approved' : 'Rejected', g: r.ok ? 'ok' : 'bad', note: r.note}));
+  const seen = Object.entries(st.seen || {}).filter(([k]) => !pubd[k] && !rv[k]).map(([k, t]) => ({k, t, s:'Live', g:'ok', note:'before reviews began'}));
+  S.pub24 = [...pub, ...seen].filter(p => Date.now() - p.t < DAY).length;
+  S.rej24 = dec.filter(d => d.s === 'Rejected' && Date.now() - d.t < DAY).length;
+  S.qn = q.length;
+  $('postnote').textContent = `${st.count ?? 0} of 30 daily posts used`;
+  $('queue').innerHTML = q.length ? `<div class="qstrip">${q.map(m => { const r = rv[m.key], left = Date.parse(m.expires) - Date.now(), n = nice(m.key);
+    const chip = r ? (r.ok ? '<span class="chip ok">Approved, posting soon</span>' : '<span class="chip bad">Rejected</span>') : `<span class="chip warn">Waiting for ${esc(REVIEWER.name)}</span>`;
+    return `<div class="q"><img alt="${esc(n.kind + ' post: ' + n.text)}" loading="lazy" src="${RAW}social/queue/${esc(encodeURIComponent(m.file.replace(/\.json$/, '.jpg')))}?t=${S.apiAt}"><div><div class="mt">${esc(n.kind)}</div><div class="kk">${esc(n.text)}</div>${chip}<div class="mt" style="margin-top:6px">${left > 0 ? 'Expires in ' + esc(ago(Date.now() - left)) : 'Expired'}${r?.note ? ' · ' + esc(r.note) : ''}</div></div></div>`; }).join('')}</div>`
+    : `<div class="empty">${bad(S.queue) && S.queue.__err !== 'missing' ? 'Could not read the queue (' + esc(S.queue.__err) + ')' : 'Nothing waiting. Posts are drafted when matches start or finish, or big news breaks.'}</div>`;
+  const rows = [...pub, ...dec, ...seen].sort((a, b) => b.t - a.t).slice(0, 12);
+  $('posted').innerHTML = rows.map(r => { const n = nice(r.k); return `<li><span class="tm">${esc(dshort(r.t))}</span><span class="what"><b>${esc(n.text)}</b><span>${esc(n.kind)}${r.note ? ' · ' + esc(r.note) : ''}</span></span><span class="chip ${r.g}">${esc(r.s)}</span></li>`; }).join('');
+  const waiting = q.filter(m => !rv[m.key] && Date.now() - Date.parse(m.drafted) > 75*MIN).length, expired = q.filter(m => Date.parse(m.expires) < Date.now() && !rv[m.key]?.ok).length;
+  if (waiting) alert('warn', `${waiting} post${waiting > 1 ? 's have' : ' has'} waited over 75 min for review`, `${REVIEWER.name} reviews ${REVIEWER.when}.`);
+  if (expired) alert('warn', `${expired} queued post${expired > 1 ? 's' : ''} expired before approval`);
+  if (S.rej24) alert('warn', `${S.rej24} post${S.rej24 > 1 ? 's' : ''} rejected in the last 24 hours`, 'The reasons are under Social posts.');
 }
 
 function renderRuns() {
-  const R = S.runs; if (bad(R)) { $('runs').tBodies[0].innerHTML = `<tr><td colspan="4" class="small">${esc(R?.__err || 'Not loaded')}</td></tr>`; return; }
+  const R = S.runs; if (bad(R)) { $('runfacts').innerHTML = `<div class="small">${esc(R?.__err || 'Not loaded yet')}</div>`; return; }
   const runs = R.workflow_runs || [], day = runs.filter(r => Date.now() - Date.parse(r.created_at) < DAY);
-  const failed = day.filter(r => r.conclusion === 'failure' || r.conclusion === 'timed_out' || r.conclusion === 'startup_failure');
-  const liveRuns = runs.filter(r => r.name === 'Live scores'), lastLive = liveRuns[0];
-  const pages = runs.find(r => /pages/i.test(r.name) && r.status === 'completed' && r.conclusion !== 'cancelled');
-  $('runstats').innerHTML = [
-    card({k:'Live scores workflow', v: lastLive ? (lastLive.status === 'completed' ? (lastLive.conclusion === 'success' ? 'Finished OK' : lastLive.conclusion) : 'Running') : '—', s: lastLive ? 'Started ' + esc(ago(Date.parse(lastLive.created_at))) : 'No recent run', g: !lastLive ? 'bad' : lastLive.status !== 'completed' || lastLive.conclusion === 'success' ? grade(Date.parse(lastLive.created_at), 75*MIN, 2.5*HR) : 'bad'}),
-    card({k:'Website publish (GitHub Pages)', v: pages ? (pages.conclusion === 'success' ? 'Live' : pages.conclusion) : '—', s: pages ? 'Last publish ' + esc(ago(Date.parse(pages.updated_at))) : '', g: pages ? (pages.conclusion === 'success' ? 'ok' : 'bad') : ''}),
-    card({k:'Failed runs in last 24 h', v: String(failed.length), s: `${day.length} runs in total`, g: failed.length ? 'bad' : 'ok'}),
-  ].join('');
-  if (failed.length) issues.push({g:'bad', t:`${failed.length} automation run(s) failed in the last 24 h: ${[...new Set(failed.map(f => f.name))].join(', ')}.`});
-  if (lastLive && lastLive.status === 'completed' && lastLive.conclusion !== 'success') issues.push({g:'bad', t:`The last Live scores run ended "${lastLive.conclusion}".`});
-  if (pages && pages.conclusion !== 'success') issues.push({g:'bad', t:'The last website publish failed, so the site may show old data.'});
-  $('runs').tBodies[0].innerHTML = runs.filter(r => !/pages build/i.test(r.name)).slice(0, 12).map(r => { const res = r.status !== 'completed' ? 'Running' : r.conclusion; const took = r.status === 'completed' ? Math.round((Date.parse(r.updated_at) - Date.parse(r.run_started_at || r.created_at))/MIN) + ' min' : '';
-    return `<tr><td>${esc(fmt(Date.parse(r.created_at)))}</td><td><a href="${esc(r.html_url)}">${esc(r.name)}</a></td><td><span class="pill ${res === 'success' ? 'ok' : res === 'failure' || res === 'timed_out' ? 'bad' : res === 'Running' ? 'warn' : ''}">${esc(res)}</span></td><td>${esc(took)}</td></tr>`; }).join('');
+  const isF = r => ['failure', 'timed_out', 'startup_failure'].includes(r.conclusion);
+  $('strip').innerHTML = runs.slice().reverse().map(r => `<i class="${r.status !== 'completed' ? 'r' : isF(r) ? 'f' : r.conclusion === 'success' ? '' : 'c'}" title="${esc(r.name + ' · ' + fmt(Date.parse(r.created_at)) + ' · ' + (r.status !== 'completed' ? 'running' : r.conclusion))}"></i>`).join('');
+  const failed = day.filter(isF); S.fail24 = failed.length;
+  const live = runs.find(r => r.name === 'Live scores'), pages = runs.find(r => /pages/i.test(r.name) && r.status === 'completed' && r.conclusion !== 'cancelled');
+  const lg = !live ? 'bad' : live.status !== 'completed' || live.conclusion === 'success' ? grade(Date.parse(live.created_at), 75*MIN, 2.5*HR) : 'bad';
+  $('runfacts').innerHTML = [
+    `<div class="fact ${lg}"><b>${live ? (live.status !== 'completed' ? 'Running' : live.conclusion === 'success' ? 'Worked' : esc(live.conclusion)) : '—'}</b><span>Live scores job, started ${esc(live ? agoL(Date.parse(live.created_at)) : '—')}</span></div>`,
+    `<div class="fact ${pages ? (pages.conclusion === 'success' ? 'ok' : 'bad') : ''}"><b>${pages ? (pages.conclusion === 'success' ? 'Published' : esc(pages.conclusion)) : '—'}</b><span>Website, ${esc(pages ? agoL(Date.parse(pages.updated_at)) : '')}</span></div>`,
+    `<div class="fact ${failed.length ? 'bad' : 'ok'}"><b>${failed.length}</b><span>failed in 24 h, of ${day.length} runs</span></div>`].join('');
+  if (failed.length) alert('bad', `${failed.length} automation run${failed.length > 1 ? 's' : ''} failed in the last 24 hours`, [...new Set(failed.map(f => f.name))].join(', '));
+  if (live && live.status === 'completed' && isF(live)) alert('bad', 'The live scores job failed on its last run', 'Scores may stop updating until it runs again.');
+  else if (lg !== 'ok' && live) alert(lg, 'The live scores job has not started for a while', 'Last start ' + agoL(Date.parse(live.created_at)) + '.');
+  if (pages && pages.conclusion !== 'success') alert('bad', 'The last website publish failed', 'Visitors may be seeing old data.');
 }
 
 function renderAudit() {
   const a = S.audit;
-  $('audit').textContent = bad(a) ? (a?.__err === 'missing' ? 'No audit report yet. Dharshana writes the first one tonight at midnight (Colombo).' : 'Could not read the audit: ' + a.__err) : a.slice(0, 6000);
-  if (!bad(a)) { const m = a.match(/needs your decision[^\n]*\n([\s\S]*?)(\n#|\n\*\*[A-Z]|$)/i); if (m && /\S/.test(m[1]) && !/^\s*[-*]?\s*(nothing|none)/i.test(m[1])) issues.push({g:'warn', t:'The nightly audit has items that need your decision (see "Latest nightly audit").'}); }
+  if (bad(a)) { $('auditbox').hidden = true; $('auditsum').textContent = a?.__err === 'missing' ? `No report yet. ${DEV.name} writes the first one ${DEV.when}.` : 'Could not read the report.'; $('auditwhen').textContent = ''; return; }
+  $('auditbox').hidden = false; $('audit').textContent = a.slice(0, 8000);
+  const t = a.match(/audit\s*·\s*([^\n(]+)/i); $('auditwhen').textContent = t ? t[1].trim() : '';
+  const sec = n => { const m = a.match(new RegExp('#+\\s*' + n + '[^\\n]*\\n([\\s\\S]*?)(?=\\n#|$)', 'i')); return m ? m[1].trim() : ''; };
+  const fixed = sec('Fixed'), need = sec('Needs your decision'), open = need && !/^[-*\s]*(nothing|none)/i.test(need);
+  $('auditsum').textContent = (fixed ? 'Fixed: ' + fixed.split('\n').filter(Boolean).length + ' item(s). ' : '') + (open ? 'Needs your decision: ' + need.split('\n').filter(Boolean).length + ' item(s).' : 'Nothing needs your decision.');
+  if (open) alert('warn', 'The nightly audit needs your decision', need.split('\n').filter(Boolean)[0].replace(/^[-*\d.\s]+/, '').slice(0, 160));
 }
 
-async function siteUp() {
-  try { await fetch('https://scoreclub.xyz/?ping=' + Date.now(), {mode:'no-cors', cache:'no-store'}); S.up = true; } catch { S.up = false; }
-  if (!S.up) issues.push({g:'bad', t:'scoreclub.xyz did not answer from this browser.'});
-}
+async function siteUp() { try { await fetch('https://scoreclub.xyz/?ping=' + Date.now(), {mode:'no-cors', cache:'no-store'}); S.up = true; } catch { S.up = false; } }
 
 function render() {
-  issues = [];
-  for (const f of [renderFresh, renderTeam, renderPosts, renderRuns, renderAudit]) { try { f(); } catch (e) { console.error(e); issues.push({g:'warn', t:'Part of the dashboard could not be drawn: ' + e.message}); } }
-  if (S.up === false) issues.push({g:'bad', t:'scoreclub.xyz did not answer from this browser.'});
-  if (S.limit) issues.push({g:'warn', t:`GitHub limit reached for this network; runs, team and queue resume at ${fmt(S.limit)}. Add a token in Settings to avoid this.`});
-  const nb = issues.filter(i => i.g === 'bad').length, nw = issues.filter(i => i.g === 'warn').length;
-  issues.sort((a, b) => (a.g === 'bad' ? 0 : 1) - (b.g === 'bad' ? 0 : 1));
-  $('issues').innerHTML = issues.length ? issues.map(i => `<li class="${i.g}"><span class="dot"></span>${esc(i.t)}</li>`).join('') : '<li class="ok"><span class="dot"></span>Everything looks healthy.</li>';
-  $('verdict').innerHTML = nb ? `<b>${nb} problem${nb > 1 ? 's' : ''}</b> and ${nw} warning${nw === 1 ? '' : 's'} right now` : nw ? `<b>Running</b>, with ${nw} thing${nw > 1 ? 's' : ''} to keep an eye on` : '<b>All systems healthy</b>';
-  $('lastload').textContent = 'Site files read ' + ago(S.filesAt) + (S.apiAt ? ' · GitHub read ' + ago(S.apiAt) : '');
+  alerts = [];
+  for (const f of [renderFresh, renderTeam, renderPosts, renderRuns, renderAudit]) { try { f(); } catch (e) { console.error(e); alert('warn', 'Part of the dashboard could not be drawn', e.message); } }
+  if (S.up === false) alert('bad', 'scoreclub.xyz did not answer', 'The site may be down, or this network blocks it.');
+  if (S.limit) alert('warn', 'GitHub limit reached on this network', `Runs, team and queue pause until ${hm(S.limit)}. Add a token under Jump to.`);
+  alerts.sort((a, b) => (a.g === 'bad' ? 0 : 1) - (b.g === 'bad' ? 0 : 1));
+  const nb = alerts.filter(a => a.g === 'bad').length, nw = alerts.length - nb, st = nb ? 'bad' : nw ? 'warn' : 'ok';
+  document.documentElement.style.setProperty('--st', st === 'bad' ? 'var(--bad)' : st === 'warn' ? 'var(--amber)' : 'var(--acc)');
+  $('state').innerHTML = `<i></i><span>${st === 'bad' ? 'Needs you now' : st === 'warn' ? 'Keep an eye on it' : 'All systems healthy'}</span>`;
+  const la = S.liveAges.filter(Boolean), worst = la.length ? Math.max(...la.map(t => Date.now() - t)) : null;
+  $('headline').textContent = nb ? `${nb} problem${nb > 1 ? 's' : ''} to fix` : nw ? `Running, ${nw} thing${nw > 1 ? 's' : ''} to watch` : 'Everything is running';
+  $('subline').textContent = `Live scores are at most ${worst == null ? '?' : agoL(Date.now() - worst).replace(' ago', '')} old. ${S.pub24 ?? 0} post${S.pub24 === 1 ? '' : 's'} went live in the last 24 hours and ${S.qn ?? 0} ${S.qn === 1 ? 'is' : 'are'} waiting for review.`;
+  $('kpis').innerHTML = [
+    {v: worst == null ? '—' : ago(Date.now() - worst), l:'Oldest live score', g: worst == null || worst > 90*MIN ? 'bad' : worst > 30*MIN ? 'warn' : 'ok'},
+    {v: S.pub24 ?? 0, l:'Posts live, last 24 h', g:''},
+    {v: S.qn ?? '–', l:'Posts waiting', g: S.qn ? 'warn' : ''},
+    {v: S.fail24 ?? '–', l:'Failed runs, 24 h', g: S.fail24 ? 'bad' : 'ok'}].map(k => `<div class="kpi ${k.g}"><b>${esc(k.v)}</b><span>${esc(k.l)}</span></div>`).join('');
+  $('alerts').innerHTML = alerts.map(a => `<div class="alert ${a.g}"><div class="t">${esc(a.t)}</div>${a.d ? `<div class="d">${esc(a.d)}</div>` : ''}</div>`).join('');
+  $('foot').textContent = `Times are Sri Lanka time. Site files read ${agoL(S.filesAt)}${S.apiAt ? ', GitHub ' + agoL(S.apiAt) : ''}. Refreshes every minute.`;
 }
 
 let busy = false;
 async function tick(full) {
   if (busy) return; busy = true; $('refresh').textContent = 'Refreshing…';
-  try { await Promise.all([loadFiles(), full ? loadApi() : null, siteUp()]); } finally { busy = false; $('refresh').textContent = 'Refresh now'; }
+  try { await Promise.all([loadFiles(), full ? loadApi() : null, siteUp()]); } finally { busy = false; $('refresh').textContent = 'Refresh'; }
   render();
 }
 $('refresh').addEventListener('click', () => tick(true));
 $('tok').value = token;
 $('savetok').addEventListener('click', () => { token = $('tok').value.trim(); try { token ? localStorage.setItem('sc_tok', token) : localStorage.removeItem('sc_tok'); } catch {} S.limit = 0; tick(true); });
-const clock = () => { $('clock').textContent = new Date().toLocaleString('en-GB', {...tz, weekday:'long', day:'numeric', month:'short', hour:'numeric', minute:'2-digit'}) + ' (Colombo)'; if (S.filesAt) $('lastload').textContent = 'Site files read ' + ago(S.filesAt) + (S.apiAt ? ' · GitHub read ' + ago(S.apiAt) : ''); };
+const clock = () => { $('clock').textContent = new Date().toLocaleString('en-GB', {...tz, weekday:'short', day:'numeric', month:'short', hour:'numeric', minute:'2-digit', hour12:true}); };
 clock(); setInterval(clock, 15e3);
 tick(true);
 let n = 0; setInterval(() => { if (document.hidden) return; n++; tick(n % 5 === 0); }, 60e3);
