@@ -29,12 +29,35 @@ body{width:1080px;height:1350px;overflow:hidden;background:#0B1120;font-family:I
 .facts{position:absolute;top:830px;left:90px;right:90px}.facts div{display:flex;gap:22px;align-items:flex-start;padding:16px 0;border-bottom:2px solid rgba(255,255,255,.1);font:600 36px/1.3 IN;color:#e8edf8}.facts div:before{content:'';flex:none;width:16px;height:16px;margin-top:14px;border-radius:50%;background:#CCFF00}
 .foot{position:absolute;bottom:48px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;font:600 28px IN;color:#9fb0cf}
 .foot .u{font:800 italic 46px BC;color:#0B1120;background:#CCFF00;padding:6px 30px;border-radius:99px}
-</style></head><body><img id="bg" alt=""><div class="sh"></div><div id="root"></div>
+
+/* Team-colour design: each half in a team's colours, with its flag or crest as a large watermark */
+#split{position:absolute;inset:0;display:none;overflow:hidden}
+body.teams #split{display:block} body.teams #bg,body.teams .sh{display:none}
+#split .half{position:absolute;top:0;bottom:0;width:62%}
+#split .l{left:0;clip-path:polygon(0 0,100% 0,62% 100%,0 100%)}
+#split .r{right:0;clip-path:polygon(38% 0,100% 0,100% 100%,0 100%)}
+#split .wm{position:absolute;top:120px;width:640px;height:640px;opacity:.22;object-fit:contain;filter:saturate(1.1)}
+#split .l .wm{left:-120px;transform:rotate(-12deg)} #split .r .wm{right:-120px;transform:rotate(12deg)}
+#split .wm.flag{border-radius:50%;object-fit:cover}
+#split .seam{position:absolute;top:-10%;bottom:-10%;left:50%;width:14px;background:#CCFF00;transform:translateX(-50%) skewX(-13.5deg);box-shadow:0 0 40px rgba(204,255,0,.5)}
+#split .fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,17,32,.35) 0%,rgba(11,17,32,0) 20%,rgba(11,17,32,0) 45%,rgba(11,17,32,.92) 72%,#0B1120 100%)}
+#split .grain{position:absolute;inset:0;opacity:.07;background-image:repeating-linear-gradient(135deg,#fff 0 2px,transparent 2px 12px)}
+body.teams .tm .b{width:170px;height:170px;background:rgba(11,17,32,.55);border:4px solid rgba(255,255,255,.85);box-shadow:0 10px 40px rgba(0,0,0,.45)}
+body.teams .tm .b img{width:120px;height:120px} body.teams .tm .b img.fl{width:100%;height:100%}
+body.teams .mt{top:520px} body.teams .kick{top:915px} body.teams .kick h1{font-size:112px}
+body.teams .note{top:1150px}
+body.teams .tm .s{font-size:46px} body.teams .tm .n{font-size:52px}
+</style></head><body><img id="bg" alt=""><div id="split"><div class="half l"><img class="wm" alt=""></div><div class="half r"><img class="wm" alt=""></div><div class="seam"></div><div class="grain"></div><div class="fade"></div></div><div class="sh"></div><div id="root"></div>
 <script>
 const CODE={'sri lanka':'SL','india':'IND','australia':'AUS','england':'ENG','pakistan':'PAK','new zealand':'NZ','south africa':'SA','west indies':'WI','bangladesh':'BAN','afghanistan':'AFG','zimbabwe':'ZIM','ireland':'IRE'};const ini=n=>{const k=n.toLowerCase();if(CODE[k])return CODE[k];const w=n.split(/\s+/);return (w.length>1?w.map(x=>x[0]).join(''):n.slice(0,3)).slice(0,3).toUpperCase()};
 function team(t,w){return `<div class="tm ${w===false?'lose':''}"><div class="b">${t.flag?`<img class="fl" src="${t.flag}">`:t.logo?`<img src="${t.logo}">`:ini(t.name)}</div><div class="n">${t.name}</div>${t.score?`<div class="s">${t.score}</div>`:''}${t.overs?`<div class="o">${t.overs}</div>`:''}</div>`}
 window.draw=function(p){document.fonts&&document.fonts.ready;
- document.getElementById('bg').src=p.bg;
+ document.body.classList.toggle('teams', p.design==='teams' && !!(p.h&&p.a));
+ if(p.design==='teams'&&p.h&&p.a){const L=document.querySelector('#split .l'),R=document.querySelector('#split .r');
+  const g=c=>`linear-gradient(160deg,${c[0]} 0%,${c[1]||c[0]} 100%)`;
+  L.style.background=g(p.h.col||['#1b2a4a','#0B1120']);R.style.background=g(p.a.col||['#123b4a','#0B1120']);
+  const set=(el,t)=>{const i=el.querySelector('.wm');i.className='wm'+(t.flag?' flag':'');i.src=t.flag||t.logo||'';i.style.display=(t.flag||t.logo)?'':'none'};set(L,p.h);set(R,p.a);}
+ else document.getElementById('bg').src=p.bg;
  const pill={news:[p.label||'NEWS','live'],pre:[p.preLabel||'MATCH DAY',''],brk:[p.breakLabel||'INNINGS BREAK','live'],ft:[p.ftLabel||'RESULT','ft']}[p.kind];
  document.getElementById('root').innerHTML=`
  <div class="top"><img src="logo-white.png"><div class="pill ${pill[1]}">${pill[0]}</div></div>

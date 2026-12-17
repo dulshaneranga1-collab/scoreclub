@@ -76,7 +76,18 @@ const NBA_AB = { Hawks: 'atl', Celtics: 'bos', Nets: 'bkn', Hornets: 'cha', Bull
   Clippers: 'lac', Lakers: 'lal', Grizzlies: 'mem', Heat: 'mia', Bucks: 'mil', Timberwolves: 'min', Pelicans: 'no', Knicks: 'ny', Thunder: 'okc', Magic: 'orl', '76ers': 'phi', Suns: 'phx', 'Trail Blazers': 'por', Kings: 'sac', Spurs: 'sa', Raptors: 'tor', Jazz: 'utah', Wizards: 'wsh' };
 const crest = (k, n) => k === 'nba' && NBA_AB[n] ? `https://a.espncdn.com/i/teamlogos/nba/500/${NBA_AB[n]}.png` : (k === 'nba' || k === 'nfl' || k === 'nhl') ? LOGO[k]?.[n] : (L.crests || {})[n];
 const flag = n => { const f = lc(n).replace(/\s+women$/, '').trim().replace(/\s+/g, '-') + '.svg'; return existsSync(f) ? '../' + f : null; };
-const team = (k, n, extra = {}) => ({ name: n, ...(k === 'cricket' ? (flag(n) ? { flag: flag(n) } : {}) : crest(k, n) ? { logo: crest(k, n) } : {}), ...extra });
+// Team colours for the team-colour design: [main, deep]. Unknown teams fall back to ScoreClub navy tones.
+const COL = { 'sri lanka': ['#1d4fb8', '#0a1f5c'], india: ['#1f6fe0', '#f58220'], australia: ['#f6c700', '#00663a'], england: ['#c8102e', '#0b2341'], pakistan: ['#0f7a3a', '#013220'],
+  'new zealand': ['#2b2b2b', '#050505'], 'south africa': ['#00804a', '#ffb81c'], 'west indies': ['#7b1c2e', '#3a0a14'], afghanistan: ['#0066b3', '#d32011'], bangladesh: ['#006a4e', '#f42a41'], ireland: ['#169b62', '#0b4d31'], zimbabwe: ['#d40000', '#1f7a1f'],
+  arsenal: ['#ef0107', '#7a0004'], chelsea: ['#034694', '#011f45'], liverpool: ['#c8102e', '#5e0715'], 'man city': ['#6cabdd', '#1c2c5b'], 'man united': ['#da291c', '#5c0f09'], tottenham: ['#132257', '#060c24'], newcastle: ['#3a3a3a', '#0a0a0a'],
+  'aston villa': ['#670e36', '#95bfe5'], brentford: ['#e30613', '#5a0207'], 'brighton hove': ['#0057b8', '#002a5c'], everton: ['#003399', '#001a4d'], fulham: ['#2a2a2a', '#cc0000'], bournemouth: ['#da291c', '#111111'], 'crystal palace': ['#1b458f', '#c4122e'],
+  'leeds united': ['#ffcd00', '#1d428a'], sunderland: ['#eb172b', '#111111'], nottingham: ['#dd0000', '#5a0000'], 'hull city': ['#f5a12d', '#111111'], 'ipswich town': ['#0044a9', '#001f4d'], 'coventry city': ['#58c3ff', '#003a66'],
+  'real madrid': ['#febe10', '#00529f'], 'barça': ['#a50044', '#004d98'], atleti: ['#cb3524', '#272e61'], bayern: ['#dc052d', '#0066b2'], dortmund: ['#fde100', '#111111'], psg: ['#004170', '#da291c'], inter: ['#0068a8', '#111111'], milan: ['#fb090b', '#111111'], juventus: ['#2b2b2b', '#050505'], napoli: ['#12a0d7', '#003c82'],
+  lakers: ['#552583', '#fdb927'], celtics: ['#007a33', '#033d1c'], warriors: ['#1d428a', '#ffc72c'], knicks: ['#006bb6', '#f58426'], heat: ['#98002e', '#111111'], bulls: ['#ce1141', '#111111'], spurs: ['#8a8d8f', '#111111'], timberwolves: ['#0c2340', '#236192'], grizzlies: ['#5d76a9', '#12173f'],
+  chiefs: ['#e31837', '#5c0a16'], bills: ['#00338d', '#c60c30'], '49ers': ['#aa0000', '#b3995d'], chargers: ['#0080c6', '#ffc20e'], packers: ['#203731', '#ffb612'], eagles: ['#004c54', '#a5acaf'], cowboys: ['#003594', '#869397'],
+  oilers: ['#041e42', '#ff4c00'], kings: ['#111111', '#a2aaad'], 'maple leafs': ['#00205b', '#001033'], bruins: ['#fcb514', '#111111'], rangers: ['#0038a8', '#ce1126'] };
+const colOf = n => COL[lc(n).replace(/\s+women$/, '').trim()];
+const team = (k, n, extra = {}) => ({ name: n, ...(colOf(n) ? { col: colOf(n) } : {}), ...(k === 'cricket' ? (flag(n) ? { flag: flag(n) } : {}) : crest(k, n) ? { logo: crest(k, n) } : {}), ...extra });
 const cs = s => { const m = String(s || '').match(/^(\d+\/\d+|\d+)(?:\s*\(([\d.]+)\))?/); return m ? { score: m[1], overs: m[2] ? `${m[2]} overs` : '' } : null; };
 const TAGS = { cricket: '#Cricket #CricketLive', 'premier-league': '#PremierLeague #PL #Football', 'champions-league': '#UCL #ChampionsLeague #Football',
   nba: '#NBA #Basketball', nfl: '#NFL #Football', nhl: '#NHL #Hockey', f1: '#F1 #Formula1' };
@@ -378,6 +389,7 @@ for (const e of events) {
   const bgData = ph && await inline(ph.url);
   if (bgData) { e.p.bg = bgData; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
   for (const t of [e.p.h, e.p.a]) if (t?.logo) { const d = await inline(t.logo); if (d) t.logo = d; else delete t.logo; }
+  if (process.env.DESIGN !== 'photo' && e.p.h && e.p.a) e.p.design = 'teams';
   await page.evaluate(p => window.draw(p), e.p);
   await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))]));
   await page.waitForTimeout(300);
