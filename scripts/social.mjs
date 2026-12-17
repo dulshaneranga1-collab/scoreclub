@@ -385,11 +385,11 @@ await page.goto('file://' + resolve('social/post.html'));
 for (const e of events) {
   if (state.count >= DAILY_CAP && e.prio > 1) { console.log('Daily cap reached, skipping', e.key); state.seen[e.key] = now; continue; }
   const sk = e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key);
-  const ph = DRY && process.env.LOCAL_PHOTOS ? null : (await pexelsPhoto(sk, e.key)) || (PH ? curatedPhoto(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : process.env.LIVE_PHOTO_SEARCH ? await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : null);
+  if (process.env.DESIGN !== 'photo' && e.p.h && e.p.a) e.p.design = 'teams';
+  const ph = (DRY && process.env.LOCAL_PHOTOS) || e.p.design === 'teams' ? null : (await pexelsPhoto(sk, e.key)) || (PH ? curatedPhoto(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : process.env.LIVE_PHOTO_SEARCH ? await photo(e.key.startsWith('news:') ? (e.p.sk || 'cricket') : sportOf(e.key), e.key, [e.p.h?.name, e.p.a?.name, ...(e.p.names || []), e.key.startsWith('news:') ? '' : e.p.race].filter(Boolean), e.p.venue) : null);
   const bgData = ph && await inline(ph.url);
   if (bgData) { e.p.bg = bgData; e.p.credit = ph.credit; e.caption = e.caption.replace(/\n\n(#[^\n]*)$/, `\n\n${ph.caption}\n\n$1`); }
   for (const t of [e.p.h, e.p.a]) if (t?.logo) { const d = await inline(t.logo); if (d) t.logo = d; else delete t.logo; }
-  if (process.env.DESIGN !== 'photo' && e.p.h && e.p.a) e.p.design = 'teams';
   await page.evaluate(p => window.draw(p), e.p);
   await page.evaluate(() => Promise.all([document.fonts.ready, ...[...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))]));
   await page.waitForTimeout(300);
