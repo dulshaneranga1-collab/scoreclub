@@ -70,7 +70,7 @@ pre.note{white-space:pre-wrap;font:13px/1.55 Inter,sans-serif;color:#c6d0e6;marg
 .qstrip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
 .q{flex:0 0 min(78%,240px);scroll-snap-align:start;background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .q img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--p2)}
-.q div{padding:10px 12px}
+.q>div{padding:10px 12px}
 .q .kk{font-weight:600;font-size:13.5px}
 .q .mt{color:var(--mute);font-size:12.5px}
 .empty{color:var(--mute);background:var(--bg);border:1px dashed var(--line);border-radius:12px;padding:18px;text-align:center}
@@ -125,7 +125,8 @@ footer{color:var(--mute);font-size:12.5px;padding:6px 0 40px}
     <div>
       <section class="panel" id="posts-sec"><div class="ph"><h2>Social posts</h2><small id="postnote"></small></div>
         <div class="small" style="margin-bottom:8px">About to go live</div><div id="queue"></div>
-        <ul class="tl" id="posted"></ul></section>
+        <div class="small" style="margin:18px 0 8px">Went live</div><div id="live"></div>
+        <div class="small" style="margin:18px 0 0">Earlier posts and decisions</div><ul class="tl" id="posted"></ul></section>
       <section class="panel" id="runs-sec"><div class="ph"><h2>Automation</h2><small>Last 40 runs, newest on the right</small></div>
         <div class="runstrip" id="strip"></div>
         <div class="legend"><span><i style="background:var(--acc)"></i>Worked</span><span><i style="background:var(--bad)"></i>Failed</span><span><i style="background:var(--cyan)"></i>Running</span><span><i style="background:#3a4a70"></i>Cancelled</span></div>
@@ -189,10 +190,11 @@ async function loadFiles() {
 async function loadApi() {
   if (S.limit && Date.now() < S.limit) return;
   S.limit = 0;
-  const [runs, commits, dataCommits, queue] = await Promise.all(['actions/runs?per_page=40', 'commits?per_page=100', 'commits?path=data.json&per_page=100', 'contents/social/queue'].map(p => safe(() => api(p))));
-  Object.assign(S, {runs, commits, dataCommits, queue, apiAt: Date.now()});
-  const metas = Array.isArray(queue) ? queue.filter(f => f.name.endsWith('.json')) : [];
-  S.queueItems = (await Promise.all(metas.map(f => safe(() => raw('social/queue/' + f.name))))).map((m, i) => ({...m, file: metas[i].name})).filter(m => !m.__err);
+  const [runs, commits, dataCommits, queue, posted] = await Promise.all(['actions/runs?per_page=40', 'commits?per_page=100', 'commits?path=data.json&per_page=100', 'contents/social/queue', 'contents/social/posted'].map(p => safe(() => api(p))));
+  Object.assign(S, {runs, commits, dataCommits, queue, posted, apiAt: Date.now()});
+  const metas = dir => Array.isArray(S[dir]) ? S[dir].filter(f => f.name.endsWith('.json')) : [];
+  const read = async (dir, folder) => { const ms = metas(dir); return (await Promise.all(ms.map(f => safe(() => raw(folder + f.name))))).map((m, i) => ({...m, file: ms[i].name})).filter(m => !m.__err); };
+  [S.queueItems, S.postedItems] = await Promise.all([read('queue', 'social/queue/'), read('posted', 'social/posted/')]);
   // Weekly members can fall outside the last 100 changes: look up their notes file, at most every 30 min.
   S.teamPath = S.teamPath || {};
   for (const t of TEAM) {
@@ -244,6 +246,8 @@ function renderTeam() {
 
 const KIND = {pre:'Pre-match', ft:'Result', brk:'Break', news:'News'};
 const nice = k => { const [kind, ...rest] = String(k).split(':'); const body = rest.join(':'); const m = body.match(/^[\w-]+:(.+?)\|(.+?)(?::\d{4}-\d\d-\d\d)?$/); return {kind: KIND[kind] || kind, text: m ? `${m[1]} v ${m[2]}` : body.replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()).replace(/\bipl\b/gi, 'IPL')}; };
+const img = (folder, m, alt) => `<img alt="${esc(alt)}" loading="lazy" src="${RAW}social/${folder}/${esc(encodeURIComponent(m.file.replace(/\.json$/, '.jpg')))}">`;
+const capBox = c => c ? `<details><summary>Caption</summary><pre class="note">${esc(c)}</pre></details>` : '';
 function renderPosts() {
   const st = bad(S.state) ? {} : S.state, rv = bad(S.review) ? {} : S.review, q = S.queueItems || [], pubd = st.published || {};
   const pub = Object.entries(pubd).map(([k, t]) => ({k, t, s:'Live', g:'ok'}));
@@ -255,9 +259,13 @@ function renderPosts() {
   $('postnote').textContent = `${st.count ?? 0} of 30 daily posts used`;
   $('queue').innerHTML = q.length ? `<div class="qstrip">${q.map(m => { const r = rv[m.key], left = Date.parse(m.expires) - Date.now(), n = nice(m.key);
     const chip = r ? (r.ok ? '<span class="chip ok">Approved, posting soon</span>' : '<span class="chip bad">Rejected</span>') : `<span class="chip warn">Waiting for ${esc(REVIEWER.name)}</span>`;
-    return `<div class="q"><img alt="${esc(n.kind + ' post: ' + n.text)}" loading="lazy" src="${RAW}social/queue/${esc(encodeURIComponent(m.file.replace(/\.json$/, '.jpg')))}?t=${S.apiAt}"><div><div class="mt">${esc(n.kind)}</div><div class="kk">${esc(n.text)}</div>${chip}<div class="mt" style="margin-top:6px">${left > 0 ? 'Expires in ' + esc(ago(Date.now() - left)) : 'Expired'}${r?.note ? ' · ' + esc(r.note) : ''}</div></div></div>`; }).join('')}</div>`
+    return `<div class="q">${img('queue', m, n.kind + ' post: ' + n.text)}<div><div class="mt">${esc(n.kind)}</div><div class="kk">${esc(n.text)}</div>${chip}<div class="mt" style="margin-top:6px">${left > 0 ? 'Expires in ' + esc(ago(Date.now() - left)) : 'Expired'}${r?.note ? ' · ' + esc(r.note) : ''}</div>${capBox(m.caption)}</div></div>`; }).join('')}</div>`
     : `<div class="empty">${bad(S.queue) && S.queue.__err !== 'missing' ? 'Could not read the queue (' + esc(S.queue.__err) + ')' : 'Nothing waiting. Posts are drafted when matches start or finish, or big news breaks.'}</div>`;
-  const rows = [...pub, ...dec, ...seen].sort((a, b) => b.t - a.t).slice(0, 12);
+  const live = (S.postedItems || []).sort((a, b) => Date.parse(b.published) - Date.parse(a.published)), withImg = new Set(live.map(m => m.key));
+  $('live').innerHTML = live.length ? `<div class="qstrip">${live.map(m => { const n = nice(m.key), fb = /^\d+_\d+$/.test(m.fb || '') ? 'https://www.facebook.com/' + m.fb : '';
+    return `<div class="q">${img('posted', m, n.kind + ' post: ' + n.text)}<div><div class="mt">${esc(n.kind)} · ${esc(dshort(Date.parse(m.published)))}</div><div class="kk">${esc(n.text)}</div><span class="chip ok">Live${m.ig ? ' on Facebook and Instagram' : ' on Facebook'}</span>${fb ? `<div class="mt" style="margin-top:6px"><a href="${esc(fb)}" style="color:var(--cyan)">Open on Facebook</a></div>` : ''}${capBox(m.caption)}</div></div>`; }).join('')}</div>`
+    : '<div class="empty">Pictures of live posts appear here from the next post that goes out.</div>';
+  const rows = [...pub, ...dec, ...seen].filter(r => !withImg.has(r.k)).sort((a, b) => b.t - a.t).slice(0, 12);
   $('posted').innerHTML = rows.map(r => { const n = nice(r.k); return `<li><span class="tm">${esc(dshort(r.t))}</span><span class="what"><b>${esc(n.text)}</b><span>${esc(n.kind)}${r.note ? ' · ' + esc(r.note) : ''}</span></span><span class="chip ${r.g}">${esc(r.s)}</span></li>`; }).join('');
   const waiting = q.filter(m => !rv[m.key] && Date.now() - Date.parse(m.drafted) > 75*MIN).length, expired = q.filter(m => Date.parse(m.expires) < Date.now() && !rv[m.key]?.ok).length;
   if (waiting) alert('warn', `${waiting} post${waiting > 1 ? 's have' : ' has'} waited over 75 min for review`, `${REVIEWER.name} reviews ${REVIEWER.when}.`);
@@ -329,7 +337,7 @@ $('savetok').addEventListener('click', () => { token = $('tok').value.trim(); tr
 const clock = () => { $('clock').textContent = new Date().toLocaleString('en-GB', {...tz, weekday:'short', day:'numeric', month:'short', hour:'numeric', minute:'2-digit', hour12:true}); };
 clock(); setInterval(clock, 15e3);
 tick(true);
-let n = 0; setInterval(() => { if (document.hidden) return; n++; tick(n % 5 === 0); }, 60e3);
+let n = 0; setInterval(() => { if (document.hidden) return; n++; tick(n % 6 === 0); }, 60e3);
 document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - (S.filesAt || 0) > 2*MIN) tick(Date.now() - (S.apiAt || 0) > 5*MIN); });
 }
 </script>

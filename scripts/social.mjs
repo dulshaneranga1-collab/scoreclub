@@ -2,7 +2,7 @@
 // drawn with social/post.html and posted to the Facebook Page and Instagram.
 // Needs the GitHub secret META_PAGE_TOKEN (a Page access token). Without it, nothing is posted.
 // DRY_RUN=1 renders the images into social/out/ without posting.
-import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, unlinkSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, unlinkSync, copyFileSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { resolve } from 'node:path';
 
@@ -227,7 +227,8 @@ async function publish(jpg, caption, key) {
   console.log('Facebook posted', key, fb.post_id || fb.id);
   state.count++;
   const ig = me.instagram_business_account?.id;
-  if (!ig) { console.log('No Instagram account linked to the Page yet, Facebook only'); return; }
+  const out = { fb: fb.post_id || fb.id };
+  if (!ig) { console.log('No Instagram account linked to the Page yet, Facebook only'); return out; }
   try {
     const img = await gfetch(`/${fb.id}?fields=images&access_token=${encodeURIComponent(TOKEN)}`);
     const url = (img.images || []).sort((a, b) => b.width - a.width)[0]?.source;
@@ -240,7 +241,9 @@ async function publish(jpg, caption, key) {
     }
     const p2 = await gfetch(`/${ig}/media_publish`, { method: 'POST', body: new URLSearchParams({ creation_id: c.id, access_token: TOKEN }) });
     console.log('Instagram posted', key, p2.id);
+    out.ig = p2.id;
   } catch (e) { console.log('Instagram failed for', key, '-', e.message, '(Facebook post is up)'); }
+  return out;
 }
 
 // ---- Review queue: posts are drafted into social/queue and only published after the reviewer approves them ----
@@ -252,6 +255,15 @@ const EXPIRE = { pre: 80, brk: 70, ft: 12 * 60, news: 12 * 60 };
   const review = existsSync('social/review.json') ? JSON.parse(readFileSync('social/review.json', 'utf8')) : {};
   const metas = existsSync(QDIR) ? readdirSync(QDIR).filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(`${QDIR}/${f}`, 'utf8'))) : [];
   const drop = m => { for (const x of ['.json', '.jpg']) { try { unlinkSync(`${QDIR}/${safe(m.key)}${x}`); } catch {} } };
+  // Keep a copy of each published post (image + caption) in social/posted for the control room, newest 40 only.
+  const PDIR = 'social/posted';
+  const keep = (m, ids = {}) => { try {
+    mkdirSync(PDIR, { recursive: true });
+    copyFileSync(`${QDIR}/${safe(m.key)}.jpg`, `${PDIR}/${safe(m.key)}.jpg`);
+    writeFileSync(`${PDIR}/${safe(m.key)}.json`, JSON.stringify({ key: m.key, kind: m.kind, caption: m.caption, published: new Date(now).toISOString(), ...ids }, null, 1));
+    const old = readdirSync(PDIR).filter(f => f.endsWith('.json')).map(f => ({ f, t: Date.parse(JSON.parse(readFileSync(`${PDIR}/${f}`, 'utf8')).published) || 0 })).sort((a, b) => b.t - a.t).slice(40);
+    for (const o of old) for (const x of ['.json', '.jpg']) { try { unlinkSync(`${PDIR}/${o.f.replace(/\.json$/, x)}`); } catch {} }
+  } catch (e) { console.log('Could not keep a copy of', m.key, '-', e.message); } };
   for (const m of metas) {
     const r = review[m.key];
     if (r && r.ok === false) { console.log('Rejected by reviewer:', m.key, '-', r.note || ''); drop(m); continue; }
@@ -259,7 +271,7 @@ const EXPIRE = { pre: 80, brk: 70, ft: 12 * 60, news: 12 * 60 };
     if (!r || r.ok !== true) { console.log('Waiting for review:', m.key); continue; }
     if (DRY || !TOKEN) continue;
     if (state.count >= DAILY_CAP) { console.log('Daily cap reached, holding', m.key); continue; }
-    try { await publish(readFileSync(`${QDIR}/${safe(m.key)}.jpg`), m.caption, m.key); drop(m); state.published = { ...(state.published || {}), [m.key]: now }; }
+    try { const ids = await publish(readFileSync(`${QDIR}/${safe(m.key)}.jpg`), m.caption, m.key); keep(m, ids); drop(m); state.published = { ...(state.published || {}), [m.key]: now }; }
     catch (e) { m.tries = (m.tries || 0) + 1; console.log('Publish failed for', m.key, '-', e.message); if (m.tries >= 3) drop(m); else writeFileSync(`${QDIR}/${safe(m.key)}.json`, JSON.stringify(m, null, 1)); }
   }
 }
