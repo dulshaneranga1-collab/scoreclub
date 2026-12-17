@@ -8,51 +8,117 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-17T07:52:28.597Z",
+ "footballAt": "2026-12-17T08:08:40.776Z",
  "cricket": [
   {
    "st": "done",
-   "comp": "85th Match · Group A",
-   "h": "Rajasthani Yodhas",
-   "a": "Karunada Gaja Pade",
-   "hs": "62/4 (6.1)",
-   "as": "61/10 (9)",
-   "note": "Rajasthani Yodhas won by 6 wkts",
+   "comp": "1st ODI · India Women tour of South Africa",
+   "h": "South Africa Women",
+   "a": "India Women",
+   "hs": "206/10 (44.5)",
+   "as": "286/10 (48.2)",
+   "note": "India Women won by 80 runs",
    "t": "Result",
-   "d": "2026-12-16T15:30:00"
+   "d": "2026-12-16T08:00:00"
   },
   {
    "st": "done",
-   "comp": "84th Match · Group A",
-   "h": "Chhattisgarh Cheetahs",
-   "a": "Uttara Raptors",
-   "hs": "54/9 (9)",
-   "as": "120/7 (9)",
-   "note": "Uttara Raptors won by 66 runs",
+   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
+   "h": "Sikkim",
+   "a": "Manipur",
+   "hs": "203/4 (45.5)",
+   "as": "197/10 (48.2)",
+   "note": "Sikkim won by 6 wkts",
    "t": "Result",
-   "d": "2026-12-16T13:30:00"
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
-   "comp": "83rd Match · Group A",
-   "h": "Karunada Gaja Pade",
-   "a": "Vidarbha Kesari",
-   "hs": "129/6 (9)",
-   "as": "50/10 (6.4)",
-   "note": "Karunada Gaja Pade won by 79 runs",
+   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
+   "h": "Meghalaya",
+   "a": "Mizoram",
+   "hs": "239/6 (46.4)",
+   "as": "238/9 (50)",
+   "note": "Meghalaya won by 4 wkts",
    "t": "Result",
-   "d": "2026-12-16T11:30:00"
+   "d": "2026-12-16T03:30:00"
   },
   {
    "st": "done",
-   "comp": "82nd Match · Group A",
-   "h": "Mumbai Royals",
-   "a": "Kadhamba Kings Goa",
-   "hs": "96/6 (9)",
-   "as": "101/5 (9)",
-   "note": "Kadhamba Kings Goa won by 5 runs",
+   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
+   "h": "Nagaland",
+   "a": "Arunachal Pradesh",
+   "hs": "225/5 (36.5)",
+   "as": "221/10 (49)",
+   "note": "Nagaland won by 5 wkts",
    "t": "Result",
-   "d": "2026-12-16T09:30:00"
+   "d": "2026-12-16T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "1st Test · England tour of South Africa",
+   "h": "South Africa",
+   "a": "England",
+   "hs": "",
+   "as": "3/0 (1.2)",
+   "note": "Day 1: 1st Session - England opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "2nd ODI · Sri Lanka tour of India",
+   "h": "India",
+   "a": "Sri Lanka",
+   "hs": "397/8 (50)",
+   "as": "301/10 (39.4)",
+   "note": "India won by 96 runs",
+   "t": "Result",
+   "d": "2026-12-16T08:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "Qualifier 1 · International League T20 2026",
+   "h": "Gulf Giants",
+   "a": "Abu Dhabi Knight Riders",
+   "hs": "182/5 (20)",
+   "as": "220/6 (20)",
+   "note": "Abu Dhabi Knight Riders won by 38 runs",
+   "t": "Result",
+   "d": "2026-12-16T14:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "2nd Test · New Zealand tour of Australia",
+   "h": "Australia",
+   "a": "New Zealand",
+   "hs": "",
+   "as": "240/4 (86)",
+   "note": "Day 1: Stumps - New Zealand opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T00:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "10th Match · Plunket Shield 2026-27",
+   "h": "Central Districts",
+   "a": "Auckland",
+   "hs": "127/10 (36.5) & 253/7 (96)",
+   "as": "147/10 (47.4) & 261/10 (83.1)",
+   "note": "Day 3: Stumps - Central Districts need 29 runs",
+   "t": "LIVE",
+   "d": "2026-12-15T21:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "3rd Match · Big Bash League 2026-27",
+   "h": "Sydney Thunder",
+   "a": "Adelaide Strikers",
+   "hs": "205/8 (20)",
+   "as": "223/3 (20)",
+   "note": "Adelaide Strikers won by 18 runs",
+   "t": "Result",
+   "d": "2026-12-16T08:15:00"
   },
   {
    "st": "done",
@@ -298,84 +364,51 @@
   },
   {
    "st": "done",
-   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
-   "h": "Meghalaya",
-   "a": "Mizoram",
-   "hs": "239/6 (46.4)",
-   "as": "238/9 (50)",
-   "note": "Meghalaya won by 4 wkts",
+   "comp": "85th Match · Group A",
+   "h": "Rajasthani Yodhas",
+   "a": "Karunada Gaja Pade",
+   "hs": "62/4 (6.1)",
+   "as": "61/10 (9)",
+   "note": "Rajasthani Yodhas won by 6 wkts",
    "t": "Result",
-   "d": "2026-12-16T03:30:00"
+   "d": "2026-12-16T15:30:00"
   },
   {
    "st": "done",
-   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
-   "h": "Nagaland",
-   "a": "Arunachal Pradesh",
-   "hs": "225/5 (36.5)",
-   "as": "221/10 (49)",
-   "note": "Nagaland won by 5 wkts",
+   "comp": "84th Match · Group A",
+   "h": "Chhattisgarh Cheetahs",
+   "a": "Uttara Raptors",
+   "hs": "54/9 (9)",
+   "as": "120/7 (9)",
+   "note": "Uttara Raptors won by 66 runs",
    "t": "Result",
-   "d": "2026-12-16T03:30:00"
+   "d": "2026-12-16T13:30:00"
   },
   {
    "st": "done",
-   "comp": "2nd ODI · Sri Lanka tour of India",
-   "h": "India",
-   "a": "Sri Lanka",
-   "hs": "397/8 (50)",
-   "as": "301/10 (39.4)",
-   "note": "India won by 96 runs",
+   "comp": "83rd Match · Group A",
+   "h": "Karunada Gaja Pade",
+   "a": "Vidarbha Kesari",
+   "hs": "129/6 (9)",
+   "as": "50/10 (6.4)",
+   "note": "Karunada Gaja Pade won by 79 runs",
    "t": "Result",
-   "d": "2026-12-16T08:30:00"
+   "d": "2026-12-16T11:30:00"
   },
   {
    "st": "done",
-   "comp": "Qualifier 1 · International League T20 2026",
-   "h": "Gulf Giants",
-   "a": "Abu Dhabi Knight Riders",
-   "hs": "182/5 (20)",
-   "as": "220/6 (20)",
-   "note": "Abu Dhabi Knight Riders won by 38 runs",
+   "comp": "82nd Match · Group A",
+   "h": "Mumbai Royals",
+   "a": "Kadhamba Kings Goa",
+   "hs": "96/6 (9)",
+   "as": "101/5 (9)",
+   "note": "Kadhamba Kings Goa won by 5 runs",
    "t": "Result",
-   "d": "2026-12-16T14:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "2nd Test · New Zealand tour of Australia",
-   "h": "Australia",
-   "a": "New Zealand",
-   "hs": "",
-   "as": "215/3 (71.1)",
-   "note": "Day 1: 3rd Session - New Zealand opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-17T00:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "10th Match · Plunket Shield 2026-27",
-   "h": "Central Districts",
-   "a": "Auckland",
-   "hs": "127/10 (36.5) & 253/7 (96)",
-   "as": "147/10 (47.4) & 261/10 (83.1)",
-   "note": "Day 3: Stumps - Central Districts need 29 runs",
-   "t": "LIVE",
-   "d": "2026-12-15T21:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "3rd Match · Big Bash League 2026-27",
-   "h": "Sydney Thunder",
-   "a": "Adelaide Strikers",
-   "hs": "205/8 (20)",
-   "as": "223/3 (20)",
-   "note": "Adelaide Strikers won by 18 runs",
-   "t": "Result",
-   "d": "2026-12-16T08:15:00"
+   "d": "2026-12-16T09:30:00"
   }
  ],
- "cricketAt": "2026-12-17T07:52:28.597Z",
- "updated": "2026-12-17T07:52:28.597Z",
+ "cricketAt": "2026-12-17T08:08:40.776Z",
+ "updated": "2026-12-17T08:08:40.776Z",
  "crestsAt": "2026-12-16T16:09:45.742Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
@@ -675,6 +708,8 @@
   "Adelaide Strikers": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48",
   "Sydney Thunder": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48",
   "Brisbane Heat": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48",
-  "Sydney Sixers": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+  "Sydney Sixers": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48",
+  "England": "https://g.cricapi.com/iapi/23-637877072894080569.webp?w=48",
+  "Hobart Hurricanes": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
  }
 }
