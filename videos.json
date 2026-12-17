@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:46:36.074Z",
+ "updated": "2026-12-17T17:10:31.298Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "ligue-1",
+   "id": "Q-4ky_6oQW0",
+   "title": "SOUS TOUS LES ANGLES : \"VÉRITÉ\" | OL-OM (1-2)",
+   "published": "2026-12-17T16:00:33+00:00",
+   "shorts": false,
+   "channel": "Ligue 1 McDonald’s"
+  },
   {
    "sport": "nhl",
    "id": "LoKun9QGnvs",
