@@ -8,8 +8,74 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-17T10:04:06.888Z",
+ "footballAt": "2026-12-17T10:20:34.858Z",
  "cricket": [
+  {
+   "st": "live",
+   "comp": "86th Match · Group A",
+   "h": "Uttara Raptors",
+   "a": "Kerala Kathakali Kings XI",
+   "hs": "",
+   "as": "",
+   "note": "Kerala Kathakali Kings XI opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-17T09:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "85th Match · Group A",
+   "h": "Rajasthani Yodhas",
+   "a": "Karunada Gaja Pade",
+   "hs": "62/4 (6.1)",
+   "as": "61/10 (9)",
+   "note": "Rajasthani Yodhas won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-16T15:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "84th Match · Group A",
+   "h": "Chhattisgarh Cheetahs",
+   "a": "Uttara Raptors",
+   "hs": "54/9 (9)",
+   "as": "120/7 (9)",
+   "note": "Uttara Raptors won by 66 runs",
+   "t": "Result",
+   "d": "2026-12-16T13:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "83rd Match · Group A",
+   "h": "Karunada Gaja Pade",
+   "a": "Vidarbha Kesari",
+   "hs": "129/6 (9)",
+   "as": "50/10 (6.4)",
+   "note": "Karunada Gaja Pade won by 79 runs",
+   "t": "Result",
+   "d": "2026-12-16T11:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "82nd Match · Group A",
+   "h": "Mumbai Royals",
+   "a": "Kadhamba Kings Goa",
+   "hs": "96/6 (9)",
+   "as": "101/5 (9)",
+   "note": "Kadhamba Kings Goa won by 5 runs",
+   "t": "Result",
+   "d": "2026-12-16T09:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "4th Match · Bhutan T20I Tri-Series",
+   "h": "Bahrain",
+   "a": "Bhutan",
+   "hs": "108/7 (19.1)",
+   "as": "104/10 (19.4)",
+   "note": "Bahrain won by 3 wkts",
+   "t": "Result",
+   "d": "2026-12-16T07:30:00"
+  },
   {
    "st": "done",
    "comp": "12th Match · Group B",
@@ -64,61 +130,6 @@
    "note": "Canada need 87 runs in 74 balls",
    "t": "LIVE",
    "d": "2026-12-17T03:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "4th Match · Bhutan T20I Tri-Series",
-   "h": "Bahrain",
-   "a": "Bhutan",
-   "hs": "108/7 (19.1)",
-   "as": "104/10 (19.4)",
-   "note": "Bahrain won by 3 wkts",
-   "t": "Result",
-   "d": "2026-12-16T07:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "85th Match · Group A",
-   "h": "Rajasthani Yodhas",
-   "a": "Karunada Gaja Pade",
-   "hs": "62/4 (6.1)",
-   "as": "61/10 (9)",
-   "note": "Rajasthani Yodhas won by 6 wkts",
-   "t": "Result",
-   "d": "2026-12-16T15:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "84th Match · Group A",
-   "h": "Chhattisgarh Cheetahs",
-   "a": "Uttara Raptors",
-   "hs": "54/9 (9)",
-   "as": "120/7 (9)",
-   "note": "Uttara Raptors won by 66 runs",
-   "t": "Result",
-   "d": "2026-12-16T13:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "83rd Match · Group A",
-   "h": "Karunada Gaja Pade",
-   "a": "Vidarbha Kesari",
-   "hs": "129/6 (9)",
-   "as": "50/10 (6.4)",
-   "note": "Karunada Gaja Pade won by 79 runs",
-   "t": "Result",
-   "d": "2026-12-16T11:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "82nd Match · Group A",
-   "h": "Mumbai Royals",
-   "a": "Kadhamba Kings Goa",
-   "hs": "96/6 (9)",
-   "as": "101/5 (9)",
-   "note": "Kadhamba Kings Goa won by 5 runs",
-   "t": "Result",
-   "d": "2026-12-16T09:30:00"
   },
   {
    "st": "done",
@@ -220,8 +231,8 @@
    "d": "2026-12-16T08:15:00"
   }
  ],
- "cricketAt": "2026-12-17T10:04:06.888Z",
- "updated": "2026-12-17T10:04:06.888Z",
+ "cricketAt": "2026-12-17T10:20:34.858Z",
+ "updated": "2026-12-17T10:20:34.858Z",
  "crestsAt": "2026-12-16T16:09:45.742Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
