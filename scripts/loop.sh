@@ -11,7 +11,7 @@ for i in $(seq 1 "$ROUNDS"); do
   if [ "$i" = 1 ] || [ "$i" = 7 ]; then node scripts/videos.mjs || echo "Videos skipped"; fi
   if [ "$i" = 1 ] || [ "$i" = 7 ]; then node scripts/scores.mjs || echo "Scores skipped"; fi
   node scripts/social.mjs || echo "Social posts skipped"
-  [ "$i" = 1 ] && { node scripts/insights.mjs || echo "Insights skipped"; }
+  if [ "$i" = 1 ]; then node scripts/insights.mjs || echo "Insights skipped"; fi
   node scripts/prerender.mjs || echo "Prerender skipped"
   if [ -n "$(git status --porcelain live.json videos.json index.html data.json social cricket-cache.json 2>/dev/null)" ]; then
     git add -A live.json videos.json index.html data.json social $(ls cricket-cache.json 2>/dev/null)
@@ -20,5 +20,6 @@ for i in $(seq 1 "$ROUNDS"); do
     gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null 2>&1 || echo "Pages build request skipped"
   else echo "Nothing new"; fi
   echo "::endgroup::"
-  [ "$i" -lt "$ROUNDS" ] && sleep 290
+  if [ "$i" -lt "$ROUNDS" ]; then sleep 290; fi
 done
+exit 0
