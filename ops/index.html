@@ -172,11 +172,23 @@ const MANAGER = TEAM[1], REVIEWER = TEAM[0], DEV = TEAM[2];
 const hits = (msg, m) => m.some(p => msg.startsWith(p));
 
 async function raw(path) { const r = await fetch(RAW + path + '?t=' + Date.now(), {cache:'no-store'}); if (!r.ok) throw new Error(r.status === 404 ? 'missing' : 'HTTP ' + r.status); return path.endsWith('.json') ? r.json() : r.text(); }
-async function api(path) {
+async function api0(path) {
   const r = await fetch(API + path, {headers: token ? {Authorization: 'Bearer ' + token} : {}, cache:'no-store'});
   if (r.status === 403 || r.status === 429) { S.limit = (+r.headers.get('x-ratelimit-reset') * 1000) || Date.now() + HR; throw new Error('GitHub limit'); }
   if (!r.ok) throw new Error(r.status === 404 ? 'missing' : 'HTTP ' + r.status);
   return r.json();
+}
+// GitHub allows 60 lookups an hour per network without a token, so answers are kept in this browser:
+// a reload reuses them, and if GitHub refuses, the last good answer is shown instead of an error.
+const slim = (path, j) => path.startsWith('commits') ? j.map(c => ({html_url: c.html_url, commit: {message: c.commit.message.split('\n')[0], committer: {date: c.commit.committer.date}}}))
+  : path.startsWith('actions') ? {workflow_runs: j.workflow_runs.map(r => ({name: r.name, status: r.status, conclusion: r.conclusion, created_at: r.created_at, updated_at: r.updated_at, run_started_at: r.run_started_at, html_url: r.html_url}))}
+  : path.startsWith('git/trees') ? {tree: j.tree.filter(f => f.path.startsWith('social/')).map(f => ({path: f.path}))} : j;
+async function api(path, maxAge = 9*MIN) {
+  const k = 'sc_api:' + path; let c = null; try { c = JSON.parse(localStorage.getItem(k)); } catch {}
+  if (c && Date.now() - c.t < maxAge) { S.ghAt = Math.min(S.ghAt, c.t); return c.d; }
+  if (S.limit && Date.now() < S.limit) { if (c) { S.cached = true; S.ghAt = Math.min(S.ghAt, c.t); return c.d; } throw new Error('GitHub limit'); }
+  try { const d = slim(path, await api0(path)); try { localStorage.setItem(k, JSON.stringify({t: Date.now(), d})); } catch {} S.ghAt = Math.min(S.ghAt, Date.now()); return d; }
+  catch (e) { if (c && e.message !== 'missing') { S.cached = true; S.ghAt = Math.min(S.ghAt, c.t); return c.d; } throw e; }
 }
 const safe = async f => { try { return await f(); } catch (e) { return {__err: e.message}; } };
 const bad = x => !x || x.__err;
@@ -188,21 +200,20 @@ async function loadFiles() {
   Object.assign(S, {data, live, news, videos, state, review, audit, filesAt: Date.now()});
 }
 async function loadApi() {
-  if (S.limit && Date.now() < S.limit) return;
-  S.limit = 0;
-  const [runs, commits, dataCommits, queue, posted] = await Promise.all(['actions/runs?per_page=40', 'commits?per_page=100', 'commits?path=data.json&per_page=100', 'contents/social/queue', 'contents/social/posted'].map(p => safe(() => api(p))));
-  Object.assign(S, {runs, commits, dataCommits, queue, posted, apiAt: Date.now()});
-  const metas = dir => Array.isArray(S[dir]) ? S[dir].filter(f => f.name.endsWith('.json')) : [];
-  const read = async (dir, folder) => { const ms = metas(dir); return (await Promise.all(ms.map(f => safe(() => raw(folder + f.name))))).map((m, i) => ({...m, file: ms[i].name})).filter(m => !m.__err); };
-  [S.queueItems, S.postedItems] = await Promise.all([read('queue', 'social/queue/'), read('posted', 'social/posted/')]);
-  // Weekly members can fall outside the last 100 changes: look up their notes file, at most every 30 min.
-  S.teamPath = S.teamPath || {};
+  S.cached = false; S.ghAt = Infinity;
+  const [runs, commits, tree] = await Promise.all(['actions/runs?per_page=40', 'commits?per_page=100', 'git/trees/main?recursive=1'].map(p => safe(() => api(p))));
+  // The manager updates data.json twice a day; look further back only if his last change is not among the latest 100.
+  const dataCommits = findCommit(MANAGER.match, commits) ? commits : await safe(() => api('commits?path=data.json&per_page=100', 20*MIN));
+  const files = dir => bad(tree) ? [] : tree.tree.filter(f => f.path.startsWith(dir) && f.path.endsWith('.json')).map(f => f.path);
+  const queue = bad(tree) ? tree : files('social/queue/');
+  Object.assign(S, {runs, commits, dataCommits, queue, apiAt: Date.now()});
+  const read = async ps => (await Promise.all(ps.map(p => safe(() => raw(p))))).map((m, i) => ({...m, file: ps[i].split('/').pop()})).filter(m => !m.__err);
+  [S.queueItems, S.postedItems] = await Promise.all([read(files('social/queue/')), read(files('social/posted/'))]);
+  // Weekly members can fall outside the last 100 changes: look up their notes file (kept for 6 hours).
+  S.teamPath = {};
   for (const t of TEAM) {
     if (findCommit(t.match)) continue;
-    const c = S.teamPath[t.name]; if (c && Date.now() - c.at < 30*MIN) continue;
-    let commit = null;
-    for (const f of t.files) { const r = await safe(() => api('commits?per_page=1&path=' + encodeURIComponent(f))); if (Array.isArray(r) && r[0]) { commit = r[0]; break; } }
-    S.teamPath[t.name] = {at: Date.now(), commit};
+    for (const f of t.files) { const r = await safe(() => api('commits?per_page=1&path=' + encodeURIComponent(f), 6*HR)); if (Array.isArray(r) && r[0]) { S.teamPath[t.name] = {commit: r[0]}; break; } }
   }
   S.notes = Object.fromEntries(await Promise.all(TEAM.map(async t => [t.name, await firstOk(t.files)])));
 }
@@ -224,7 +235,7 @@ function renderFresh() {
     add('Live cricket', bad(L) ? null : Date.parse(L.cricketAt), 45*MIN, 2*HR, 'every 15 min', bad(L) && L.__err)];
   add('Football and cricket results, fixtures, tables', bad(D) ? null : Date.parse(D.updatedIso), 90*MIN, 3*HR, 'every 30 min', bad(D) && D.__err);
   const m = findCommit(MANAGER.match, S.dataCommits);
-  add('NBA, NFL, NHL, F1, UFC and the top headline', cTime(m), 13*HR, 26*HR, `${MANAGER.name}, ${MANAGER.when}`, bad(S.dataCommits) ? 'GitHub not reachable' : '', !bad(S.dataCommits) && !m ? `Waiting for ${MANAGER.name}'s first update` : '');
+  add('NBA, NFL, NHL, F1, UFC and the top headline', cTime(m), 13*HR, 26*HR, `${MANAGER.name}, ${MANAGER.when}`, bad(S.dataCommits) ? (S.limit ? 'GitHub limit reached, retrying soon' : 'GitHub not reachable') : '', !bad(S.dataCommits) && !m ? `Waiting for ${MANAGER.name}'s first update` : '');
   add('News', bad(S.news) ? null : colombo(S.news.updated), 2*HR, 4*HR, `${REVIEWER.name}, every hour`, bad(S.news) && S.news.__err);
   add('Videos', bad(S.videos) ? null : Date.parse(S.videos.updated), 6*HR, 24*HR, 'every hour', bad(S.videos) && S.videos.__err);
   $('fresh').innerHTML = rows.join('');
@@ -263,7 +274,7 @@ function renderPosts() {
   $('queue').innerHTML = q.length ? `<div class="qstrip">${q.map(m => { const r = rv[m.key], left = Date.parse(m.expires) - Date.now(), n = nice(m.key);
     const chip = r ? (r.ok ? '<span class="chip ok">Approved, posting soon</span>' : '<span class="chip bad">Rejected</span>') : `<span class="chip warn">Waiting for ${esc(REVIEWER.name)}</span>`;
     return `<div class="q">${img('queue', m, n.kind + ' post: ' + n.text)}<div><div class="mt">${esc(n.kind)}</div><div class="kk">${esc(n.text)}</div>${chip}<div class="mt" style="margin-top:6px">${left > 0 ? 'Expires in ' + esc(ago(Date.now() - left)) : 'Expired'}${r?.note ? ' · ' + esc(r.note) : ''}</div>${capBox(m.caption)}</div></div>`; }).join('')}</div>`
-    : `<div class="empty">${bad(S.queue) && S.queue.__err !== 'missing' ? 'Could not read the queue (' + esc(S.queue.__err) + ')' : 'Nothing waiting. Posts are drafted when matches start or finish, or big news breaks.'}</div>`;
+    : `<div class="empty">${bad(S.queue) ? 'Could not read the queue (' + esc(S.queue?.__err || 'not loaded') + ')' : 'Nothing waiting. Posts are drafted when matches start or finish, or big news breaks.'}</div>`;
   const live = (S.postedItems || []).sort((a, b) => Date.parse(b.published) - Date.parse(a.published)), withImg = new Set(live.map(m => m.key));
   $('live').innerHTML = live.length ? `<div class="qstrip">${live.map(m => { const n = nice(m.key), fb = /^\d+_\d+$/.test(m.fb || '') ? 'https://www.facebook.com/' + m.fb : '';
     return `<div class="q">${img('posted', m, n.kind + ' post: ' + n.text)}<div><div class="mt">${esc(n.kind)} · ${esc(dshort(Date.parse(m.published)))}</div><div class="kk">${esc(n.text)}</div><span class="chip ok">Live${m.ig ? ' on Facebook and Instagram' : ' on Facebook'}</span>${fb ? `<div class="mt" style="margin-top:6px"><a href="${esc(fb)}" style="color:var(--cyan)">Open on Facebook</a></div>` : ''}${capBox(m.caption)}</div></div>`; }).join('')}</div>`
@@ -311,7 +322,7 @@ function render() {
   alerts = [];
   for (const f of [renderFresh, renderTeam, renderPosts, renderRuns, renderAudit]) { try { f(); } catch (e) { console.error(e); alert('warn', 'Part of the dashboard could not be drawn', e.message); } }
   if (S.up === false) alert('bad', 'scoreclub.xyz did not answer', 'The site may be down, or this network blocks it.');
-  if (S.limit) alert('warn', 'GitHub limit reached on this network', `Runs, team and queue pause until ${hm(S.limit)}. Add a token under Jump to.`);
+  if (S.limit && Date.now() < S.limit) alert('warn', 'GitHub limit reached on this network', `${S.cached ? 'Showing the last saved GitHub data. ' : ''}Fresh runs, team and queue resume at ${hm(S.limit)}. A token under Jump to avoids this.`);
   alerts.sort((a, b) => (a.g === 'bad' ? 0 : 1) - (b.g === 'bad' ? 0 : 1));
   const nb = alerts.filter(a => a.g === 'bad').length, nw = alerts.length - nb, st = nb ? 'bad' : nw ? 'warn' : 'ok';
   document.documentElement.style.setProperty('--st', st === 'bad' ? 'var(--bad)' : st === 'warn' ? 'var(--amber)' : 'var(--acc)');
@@ -325,7 +336,7 @@ function render() {
     {v: S.qn ?? '–', l:'Posts waiting', g: S.qn ? 'warn' : ''},
     {v: S.fail24 ?? '–', l:'Failed runs, 24 h', g: S.fail24 ? 'bad' : 'ok'}].map(k => `<div class="kpi ${k.g}"><b>${esc(k.v)}</b><span>${esc(k.l)}</span></div>`).join('');
   $('alerts').innerHTML = alerts.map(a => `<div class="alert ${a.g}"><div class="t">${esc(a.t)}</div>${a.d ? `<div class="d">${esc(a.d)}</div>` : ''}</div>`).join('');
-  $('foot').textContent = `Times are Sri Lanka time. Site files read ${agoL(S.filesAt)}${S.apiAt ? ', GitHub ' + agoL(S.apiAt) : ''}. Refreshes every minute.`;
+  $('foot').textContent = `Times are Sri Lanka time. Site files read ${agoL(S.filesAt)}${isFinite(S.ghAt) ? ', GitHub ' + agoL(S.ghAt) : ''}. Refreshes every minute.`;
 }
 
 let busy = false;
@@ -340,8 +351,8 @@ $('savetok').addEventListener('click', () => { token = $('tok').value.trim(); tr
 const clock = () => { $('clock').textContent = new Date().toLocaleString('en-GB', {...tz, weekday:'short', day:'numeric', month:'short', hour:'numeric', minute:'2-digit', hour12:true}); };
 clock(); setInterval(clock, 15e3);
 tick(true);
-let n = 0; setInterval(() => { if (document.hidden) return; n++; tick(n % 6 === 0); }, 60e3);
-document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - (S.filesAt || 0) > 2*MIN) tick(Date.now() - (S.apiAt || 0) > 5*MIN); });
+let n = 0; setInterval(() => { if (document.hidden) return; n++; tick(n % 10 === 0); }, 60e3);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - (S.filesAt || 0) > 2*MIN) tick(true); });
 }
 </script>
 </body>
