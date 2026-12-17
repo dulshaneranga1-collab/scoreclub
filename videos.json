@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:08:30.812Z",
+ "updated": "2026-12-17T14:32:35.328Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,22 @@
   }
  },
  "items": [
+  {
+   "sport": "premier-league",
+   "id": "8pfseRCzcMY",
+   "title": "Issa Diop Picks His Premier League XI + Names TOUGHEST Opponent",
+   "published": "2026-12-17T14:01:34+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
+  {
+   "sport": "serie-a",
+   "id": "hZzde4JYtrI",
+   "title": "ROMA-JUVENTUS 3-3 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+   "published": "2026-12-17T14:00:07+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
   {
    "sport": "ufc",
    "id": "TR0BN2PFxTA",
@@ -324,6 +340,14 @@
    "channel": "Ligue 1 McDonald’s"
   },
   {
+   "sport": "serie-a",
+   "id": "gB3U9A7Zcig",
+   "title": "CHÉ ADAMS' SCREAMER Against Inter! 🤯 | Every Angle | Serie A ENILIVE 2026/27",
+   "published": "2026-12-16T16:00:08+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
    "sport": "bundesliga",
    "id": "Ov0KE9pH-3A",
    "title": "LIVE 🔴 RB Leipzig vs. Borussia Dortmund | Matchday 14 - Bundesliga 2026/27",
@@ -396,22 +420,6 @@
    "channel": "Premier League"
   },
   {
-   "sport": "serie-a",
-   "id": "K__w-Wzb8nc",
-   "title": "LAZIO WIN THE DERBY DELLA CAPITALE 🤩 | LAZIO-ROMA CINEMATIC HIGHLIGHTS | Serie A 2026/27",
-   "published": "2026-12-16T07:00:19+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
-   "id": "UpEhDpSThio",
-   "title": "Passano I Felsinei Ai Rigori | BOLOGNA-PALERMO | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
-   "published": "2026-12-16T01:59:06+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
    "sport": "champions-league",
    "id": "fJR1ThiEWpY",
    "title": "Can Kevin De Bruyne Recognise These ICONIC Champions League Goals?",
@@ -482,14 +490,6 @@
    "published": "2026-12-14T12:45:13+00:00",
    "shorts": false,
    "channel": "UFC"
-  },
-  {
-   "sport": "premier-league",
-   "id": "TFIhX9GYG6k",
-   "title": "EVERY Goal From The Weekend’s Matches | 2026/27 Premier League Highlights",
-   "published": "2026-12-14T00:44:37+00:00",
-   "shorts": false,
-   "channel": "Premier League"
   },
   {
    "sport": "f1",
