@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:10:31.298Z",
+ "updated": "2026-12-17T18:24:41.124Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,38 @@
   }
  },
  "items": [
+  {
+   "sport": "nfl",
+   "id": "qqStVYGYrYI",
+   "title": "NFL Inspire Change | Built Not Born",
+   "published": "2026-12-17T18:01:04+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
+   "sport": "champions-league",
+   "id": "a6gkzAd_fOA",
+   "title": "EVERY Women's Champions League Goal From Matchday 6 | Highlights",
+   "published": "2026-12-17T18:00:16+00:00",
+   "shorts": false,
+   "channel": "UEFA"
+  },
+  {
+   "sport": "nhl",
+   "id": "UW6dSdNvQ6s",
+   "title": "Can Leon Draisaitl Pass a Quiz About His Own Career?",
+   "published": "2026-12-17T17:30:30+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "premier-league",
+   "id": "GciRepPEz6I",
+   "title": "How To Bolster Your BENCH! | FPL Podcast 2026/7",
+   "published": "2026-12-17T17:00:26+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
   {
    "sport": "ligue-1",
    "id": "Q-4ky_6oQW0",
@@ -236,14 +268,6 @@
    "channel": "NHL"
   },
   {
-   "sport": "nhl",
-   "id": "drRrfhYUUi0",
-   "title": "Rangers vs. Flyers | NHL Highlights | Dec 16, 2026",
-   "published": "2026-12-17T03:32:58+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nfl",
    "id": "LdvH6Z3VOlY",
    "title": "Power Rankings + Anthony Barr Joins the Show! | Lots To Say",
@@ -309,17 +333,9 @@
   },
   {
    "sport": "nfl",
-   "id": "1-XZS3m4_IQ",
-   "title": "Cincinnati  Bengals vs Carolina Panthers | 2026 Week 15 Game Preview",
-   "published": "2026-12-16T18:54:52+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "vo9CM05vZBY",
-   "title": "Cleveland Browns vs New York Giants | 2026 Week 15 Game Preview",
-   "published": "2026-12-16T18:54:47+00:00",
+   "id": "gSNBNLrqVuk",
+   "title": "Patriots Super Bowl Champ Long Snapper Lonie Paxton | NFL Players: Second Acts Podcast",
+   "published": "2026-12-16T20:00:26+00:00",
    "shorts": false,
    "channel": "NFL"
   },
@@ -444,14 +460,6 @@
    "channel": "UEFA"
   },
   {
-   "sport": "ufc",
-   "id": "yaN-VEwk6Ug",
-   "title": "UFC HIGHLIGHTS TO WATCH WHEN YOU ARE BORED 🥱",
-   "published": "2026-12-15T16:18:30+00:00",
-   "shorts": false,
-   "channel": "UFC"
-  },
-  {
    "sport": "f1",
    "id": "R4rFolPz_sc",
    "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
@@ -572,12 +580,12 @@
    "channel": "UFC"
   },
   {
-   "sport": "champions-league",
-   "id": "T2uS7r3Fkms",
-   "title": "UEFA eEURO Finals 2026",
-   "published": "2026-12-13T05:04:53+00:00",
+   "sport": "ufc",
+   "id": "rDdKK1MMKFU",
+   "title": "타이틀전에서는 좌절했지만 BMF 챔피언에 등극한 디에고 로페스!",
+   "published": "2026-12-13T06:19:47+00:00",
    "shorts": false,
-   "channel": "UEFA"
+   "channel": "UFC"
   },
   {
    "sport": "f1",
