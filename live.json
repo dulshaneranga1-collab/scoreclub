@@ -8,96 +8,8 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-18T15:16:47.966Z",
+ "footballAt": "2026-12-18T15:33:24.908Z",
  "cricket": [
-  {
-   "st": "done",
-   "comp": "Semi Final 2 (A1 v B2) · ACC Womens U19 Asia Cup 2026",
-   "h": "India Women U19",
-   "a": "Bangladesh Women U19",
-   "hs": "141/4 (20)",
-   "as": "86/10 (17.3)",
-   "note": "India Women U19 won by 55 runs",
-   "t": "Result",
-   "d": "2026-12-18T09:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "Semi Final 1 (B1 v A2) · ACC Womens U19 Asia Cup 2026",
-   "h": "Sri Lanka Women U19",
-   "a": "Pakistan Women U19",
-   "hs": "87/4 (13.3)",
-   "as": "83/8 (20)",
-   "note": "Sri Lanka Women U19 won by 6 wkts",
-   "t": "Result",
-   "d": "2026-12-18T04:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "5th T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "157/9 (20)",
-   "as": "128/8 (20)",
-   "note": "Gambia won by 29 runs",
-   "t": "Result",
-   "d": "2026-12-17T13:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "2nd Match · Thailand T20I Tri-Series",
-   "h": "Thailand",
-   "a": "Philippines",
-   "hs": "122/5 (17.3)",
-   "as": "121/7 (20)",
-   "note": "Thailand won by 5 wkts",
-   "t": "Result",
-   "d": "2026-12-18T06:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "1st Match · Thailand T20I Tri-Series",
-   "h": "Thailand",
-   "a": "Singapore",
-   "hs": "161/7 (20)",
-   "as": "163/9 (20)",
-   "note": "Singapore won by 2 runs",
-   "t": "Result",
-   "d": "2026-12-18T02:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "2nd ODI · Australia Women tour of Sri Lanka",
-   "h": "Sri Lanka Women",
-   "a": "Australia Women",
-   "hs": "40/3 (5.4)",
-   "as": "170/1 (27.2)",
-   "note": "No result due to rain",
-   "t": "Result",
-   "d": "2026-12-18T04:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "6th Match · Bhutan T20I Tri-Series",
-   "h": "Maldives",
-   "a": "Bahrain",
-   "hs": "109/9 (20)",
-   "as": "180/4 (20)",
-   "note": "Bahrain won by 71 runs",
-   "t": "Result",
-   "d": "2026-12-18T07:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "5th Match · Bhutan T20I Tri-Series",
-   "h": "Bhutan",
-   "a": "Maldives",
-   "hs": "141/5 (19.3)",
-   "as": "138/9 (20)",
-   "note": "Bhutan won by 5 wkts",
-   "t": "Result",
-   "d": "2026-12-18T03:30:00"
-  },
   {
    "st": "done",
    "comp": "24th Match · ICC Cricket World Cup Qualifier Play-off 2026",
@@ -136,9 +48,9 @@
    "comp": "92nd Match · Group D",
    "h": "Real Challengers Bengaluru",
    "a": "Coral Strikers Lakshadweep",
-   "hs": "56/2 (5.1)",
+   "hs": "102/5 (9)",
    "as": "",
-   "note": "Coral Strikers Lakshadweep opt to bowl",
+   "note": "Innings Break",
    "t": "LIVE",
    "d": "2026-12-18T13:30:00"
   },
@@ -199,14 +111,91 @@
   },
   {
    "st": "done",
-   "comp": "86th Match · Group A",
-   "h": "Uttara Raptors",
-   "a": "Kerala Kathakali Kings XI",
-   "hs": "118/3 (9)",
-   "as": "72/10 (9)",
-   "note": "Uttara Raptors won by 46 runs",
+   "comp": "2nd Match · Thailand T20I Tri-Series",
+   "h": "Thailand",
+   "a": "Philippines",
+   "hs": "122/5 (17.3)",
+   "as": "121/7 (20)",
+   "note": "Thailand won by 5 wkts",
    "t": "Result",
-   "d": "2026-12-17T09:30:00"
+   "d": "2026-12-18T06:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "1st Match · Thailand T20I Tri-Series",
+   "h": "Thailand",
+   "a": "Singapore",
+   "hs": "161/7 (20)",
+   "as": "163/9 (20)",
+   "note": "Singapore won by 2 runs",
+   "t": "Result",
+   "d": "2026-12-18T02:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "2nd ODI · Australia Women tour of Sri Lanka",
+   "h": "Sri Lanka Women",
+   "a": "Australia Women",
+   "hs": "40/3 (5.4)",
+   "as": "170/1 (27.2)",
+   "note": "No result due to rain",
+   "t": "Result",
+   "d": "2026-12-18T04:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "6th Match · Bhutan T20I Tri-Series",
+   "h": "Maldives",
+   "a": "Bahrain",
+   "hs": "109/9 (20)",
+   "as": "180/4 (20)",
+   "note": "Bahrain won by 71 runs",
+   "t": "Result",
+   "d": "2026-12-18T07:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "5th Match · Bhutan T20I Tri-Series",
+   "h": "Bhutan",
+   "a": "Maldives",
+   "hs": "141/5 (19.3)",
+   "as": "138/9 (20)",
+   "note": "Bhutan won by 5 wkts",
+   "t": "Result",
+   "d": "2026-12-18T03:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "Semi Final 2 (A1 v B2) · ACC Womens U19 Asia Cup 2026",
+   "h": "India Women U19",
+   "a": "Bangladesh Women U19",
+   "hs": "141/4 (20)",
+   "as": "86/10 (17.3)",
+   "note": "India Women U19 won by 55 runs",
+   "t": "Result",
+   "d": "2026-12-18T09:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "Semi Final 1 (B1 v A2) · ACC Womens U19 Asia Cup 2026",
+   "h": "Sri Lanka Women U19",
+   "a": "Pakistan Women U19",
+   "hs": "87/4 (13.3)",
+   "as": "83/8 (20)",
+   "note": "Sri Lanka Women U19 won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-18T04:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "5th T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "157/9 (20)",
+   "as": "128/8 (20)",
+   "note": "Gambia won by 29 runs",
+   "t": "Result",
+   "d": "2026-12-17T13:00:00"
   },
   {
    "st": "live",
@@ -352,8 +341,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-18T15:16:47.966Z",
- "updated": "2026-12-18T15:16:47.966Z",
+ "cricketAt": "2026-12-18T15:33:24.908Z",
+ "updated": "2026-12-18T15:33:24.908Z",
  "crestsAt": "2026-12-17T16:24:24.759Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
