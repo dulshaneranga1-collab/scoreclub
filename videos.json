@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:39:12.497Z",
+ "updated": "2026-12-18T01:02:54.921Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -220,50 +220,10 @@
    "channel": "NHL"
   },
   {
-   "sport": "nba",
-   "id": "ZithC_jmsjI",
-   "title": "NBA's Top 10 Plays of the Night | December 16, 2026",
-   "published": "2026-12-17T06:16:30+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "yhtpbE_39yk",
-   "title": "EXTENDED: WIZARDS at CELTICS | FULL GAME HIGHLIGHTS | December 16, 2026",
-   "published": "2026-12-17T06:02:33+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "yy7zZE63yC0",
-   "title": "Chris Haynes & Crew React To Aaron Gordon Being Traded to the Clippers!",
-   "published": "2026-12-17T05:38:37+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "1spaRRJSMa0",
-   "title": "LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 16, 2026",
-   "published": "2026-12-17T05:33:24+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
    "sport": "nhl",
    "id": "BhQOruO8_5A",
    "title": "Toffoli fools Hill with GOAL from the Blue Line!",
    "published": "2026-12-17T05:33:01+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "JMoNoWjLWDM",
-   "title": "Islanders vs. Avalanche | NHL Highlights | Dec 16, 2026",
-   "published": "2026-12-17T05:18:27+00:00",
    "shorts": false,
    "channel": "NHL"
   },
@@ -346,14 +306,6 @@
    "published": "2026-12-16T17:30:32+00:00",
    "shorts": false,
    "channel": "FORMULA 1"
-  },
-  {
-   "sport": "la-liga",
-   "id": "kEMNn-S332o",
-   "title": "OYARZABAL lo hace TODO en la REAL SOCIEDAD",
-   "published": "2026-12-16T17:00:24+00:00",
-   "shorts": false,
-   "channel": "LALIGA EA SPORTS"
   },
   {
    "sport": "ligue-1",
