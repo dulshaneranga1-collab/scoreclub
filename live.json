@@ -8,96 +8,8 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-18T01:02:52.097Z",
+ "footballAt": "2026-12-18T01:19:02.686Z",
  "cricket": [
-  {
-   "st": "live",
-   "comp": "2nd ODI · Pakistan Women tour of West Indies",
-   "h": "West Indies Women",
-   "a": "Pakistan Women",
-   "hs": "",
-   "as": "",
-   "note": "Pakistan Women opt to bowl",
-   "t": "LIVE",
-   "d": "2026-12-17T18:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "89th Match · Super 16 (A1 V A3)",
-   "h": "Kadhamba Kings Goa",
-   "a": "Rajasthani Yodhas",
-   "hs": "54/8 (9)",
-   "as": "106/7 (9)",
-   "note": "Rajasthani Yodhas won by 52 runs",
-   "t": "Result",
-   "d": "2026-12-17T15:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "87th Match · Group A",
-   "h": "Vidarbha Kesari",
-   "a": "Kadhamba Kings Goa",
-   "hs": "66/9 (9)",
-   "as": "132/3 (9)",
-   "note": "Kadhamba Kings Goa won by 66 runs",
-   "t": "Result",
-   "d": "2026-12-17T13:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "88th Match · Group A",
-   "h": "Mumbai Royals",
-   "a": "Chhattisgarh Cheetahs",
-   "hs": "34/4 (3)",
-   "as": "32/10 (7.2)",
-   "note": "Mumbai Royals won by 6 wkts",
-   "t": "Result",
-   "d": "2026-12-17T11:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "86th Match · Group A",
-   "h": "Uttara Raptors",
-   "a": "Kerala Kathakali Kings XI",
-   "hs": "118/3 (9)",
-   "as": "72/10 (9)",
-   "note": "Uttara Raptors won by 46 runs",
-   "t": "Result",
-   "d": "2026-12-17T09:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "5th T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "157/9 (20)",
-   "as": "128/8 (20)",
-   "note": "Gambia won by 29 runs",
-   "t": "Result",
-   "d": "2026-12-17T13:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Italy",
-   "a": "Kuwait",
-   "hs": "183/10 (43.1)",
-   "as": "235/8 (50)",
-   "note": "Kuwait won by 52 runs",
-   "t": "Result",
-   "d": "2026-12-17T03:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Jersey",
-   "a": "Canada",
-   "hs": "275/7 (50)",
-   "as": "228/10 (44.2)",
-   "note": "Jersey won by 47 runs",
-   "t": "Result",
-   "d": "2026-12-17T03:15:00"
-  },
   {
    "st": "live",
    "comp": "1st Test · England tour of South Africa",
@@ -170,21 +82,10 @@
    "h": "Australia",
    "a": "New Zealand",
    "hs": "",
-   "as": "240/4 (86)",
-   "note": "Day 1: Stumps - New Zealand opt to bat",
+   "as": "259/5 (94)",
+   "note": "Day 2: 1st Session - New Zealand opt to bat",
    "t": "LIVE",
    "d": "2026-12-17T00:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "10th Match · Plunket Shield 2026-27",
-   "h": "Central Districts",
-   "a": "Auckland",
-   "hs": "127/10 (36.5) & 253/7 (96)",
-   "as": "147/10 (47.4) & 261/10 (83.1)",
-   "note": "Day 4: 1st Session - Central Districts need 29 runs",
-   "t": "LIVE",
-   "d": "2026-12-15T21:30:00"
   },
   {
    "st": "done",
@@ -229,10 +130,98 @@
    "note": "Eastern Storm opt to bowl",
    "t": "LIVE",
    "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "5th T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "157/9 (20)",
+   "as": "128/8 (20)",
+   "note": "Gambia won by 29 runs",
+   "t": "Result",
+   "d": "2026-12-17T13:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Italy",
+   "a": "Kuwait",
+   "hs": "183/10 (43.1)",
+   "as": "235/8 (50)",
+   "note": "Kuwait won by 52 runs",
+   "t": "Result",
+   "d": "2026-12-17T03:15:00"
+  },
+  {
+   "st": "done",
+   "comp": "22nd Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Jersey",
+   "a": "Canada",
+   "hs": "275/7 (50)",
+   "as": "228/10 (44.2)",
+   "note": "Jersey won by 47 runs",
+   "t": "Result",
+   "d": "2026-12-17T03:15:00"
+  },
+  {
+   "st": "live",
+   "comp": "2nd ODI · Pakistan Women tour of West Indies",
+   "h": "West Indies Women",
+   "a": "Pakistan Women",
+   "hs": "",
+   "as": "",
+   "note": "Pakistan Women opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-17T18:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "89th Match · Super 16 (A1 V A3)",
+   "h": "Kadhamba Kings Goa",
+   "a": "Rajasthani Yodhas",
+   "hs": "54/8 (9)",
+   "as": "106/7 (9)",
+   "note": "Rajasthani Yodhas won by 52 runs",
+   "t": "Result",
+   "d": "2026-12-17T15:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "87th Match · Group A",
+   "h": "Vidarbha Kesari",
+   "a": "Kadhamba Kings Goa",
+   "hs": "66/9 (9)",
+   "as": "132/3 (9)",
+   "note": "Kadhamba Kings Goa won by 66 runs",
+   "t": "Result",
+   "d": "2026-12-17T13:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "88th Match · Group A",
+   "h": "Mumbai Royals",
+   "a": "Chhattisgarh Cheetahs",
+   "hs": "34/4 (3)",
+   "as": "32/10 (7.2)",
+   "note": "Mumbai Royals won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-17T11:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "86th Match · Group A",
+   "h": "Uttara Raptors",
+   "a": "Kerala Kathakali Kings XI",
+   "hs": "118/3 (9)",
+   "as": "72/10 (9)",
+   "note": "Uttara Raptors won by 46 runs",
+   "t": "Result",
+   "d": "2026-12-17T09:30:00"
   }
  ],
- "cricketAt": "2026-12-18T01:02:52.097Z",
- "updated": "2026-12-18T01:02:52.097Z",
+ "cricketAt": "2026-12-18T01:19:02.686Z",
+ "updated": "2026-12-18T01:19:02.686Z",
  "crestsAt": "2026-12-17T16:24:24.759Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
