@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:21:31.619Z",
+ "updated": "2026-12-18T21:35:43.143Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,38 @@
   }
  },
  "items": [
+  {
+   "sport": "nhl",
+   "id": "kiL80Pjh3bM",
+   "title": "Blackhawks vs. Senators | NHL Global Series Highlights | Dec 18, 2026",
+   "published": "2026-12-18T21:26:23+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "la-liga",
+   "id": "q84l-AEDCBU",
+   "title": "REFCAM Atlético de Madrid vs Valencia CF",
+   "published": "2026-12-18T21:00:10+00:00",
+   "shorts": false,
+   "channel": "LALIGA EA SPORTS"
+  },
+  {
+   "sport": "serie-a",
+   "id": "rjvbgT0TY0Q",
+   "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+   "published": "2026-12-18T20:19:57+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
+   "id": "ZFhFniGKsMY",
+   "title": "Game, Set and Match Lazio | FROSINONE-LAZIO | HIGHLIGHTS | Serie A 2026/27",
+   "published": "2026-12-18T20:19:26+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
   {
    "sport": "bundesliga",
    "id": "AstNzII7lP0",
@@ -165,14 +197,6 @@
   },
   {
    "sport": "serie-a",
-   "id": "dgjwXmGS7Rs",
-   "title": "Taylor, El Shaarawy, Couto & MORE | The Best Assists of November | Serie A 2026/27",
-   "published": "2026-12-18T10:00:27+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
    "id": "eZ1etjTQJQ0",
    "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
    "published": "2026-12-18T08:00:07+00:00",
@@ -276,34 +300,10 @@
    "channel": "NBA"
   },
   {
-   "sport": "nhl",
-   "id": "zd34rIUaoao",
-   "title": "Maple Leafs vs. Devils | NHL Highlights | Dec 17, 2026",
-   "published": "2026-12-18T03:30:01+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nba",
    "id": "N_1zwAZtJQU",
    "title": "Ja Morant Showed Out With 21 PTS & 13 AST vs Pacers | December 17, 2026",
    "published": "2026-12-18T03:25:22+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nhl",
-   "id": "j5GVZbWp7q4",
-   "title": "Kings vs. Penguins | NHL Highlights | Dec 17, 2026",
-   "published": "2026-12-18T03:24:08+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nba",
-   "id": "0Pw4ak1_-C0",
-   "title": "Tyrese Maxey (31 PTS) & Joel Embiid (30 PTS) Combine for 61 PTS | December 17, 2026",
-   "published": "2026-12-18T03:18:52+00:00",
    "shorts": false,
    "channel": "NBA"
   },
@@ -384,14 +384,6 @@
    "id": "zle055n1RfU",
    "title": "ALL ROUND 14 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
    "published": "2026-12-17T08:00:32+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
-   "id": "MAE2hcfw7fI",
-   "title": "La Viola Through at the Maradona | NAPOLI-FIORENTINA | HIGHLIGHTS |Coppa Italia Frecciarossa 2026/27",
-   "published": "2026-12-16T23:10:45+00:00",
    "shorts": false,
    "channel": "Serie A"
   },
