@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:28:03.205Z",
+ "updated": "2026-12-18T13:41:49.331Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,30 @@
   }
  },
  "items": [
+  {
+   "sport": "champions-league",
+   "id": "FmseRCFRBlg",
+   "title": "All The Action From The Women's Champions League League Phase 2026/27!",
+   "published": "2026-12-18T13:06:55+00:00",
+   "shorts": false,
+   "channel": "UEFA"
+  },
+  {
+   "sport": "premier-league",
+   "id": "jo5GGqjGCL0",
+   "title": "Arsenal Fans Had NO IDEA What Was Coming... | Arsenal v Man Utd 2023/24",
+   "published": "2026-12-18T13:00:25+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
+  {
+   "sport": "ufc",
+   "id": "s-iRdoPHUJs",
+   "title": "The Most INSANE UFC Commentary Moments of 2026 🤯",
+   "published": "2026-12-18T12:45:06+00:00",
+   "shorts": false,
+   "channel": "UFC"
+  },
   {
    "sport": "serie-a",
    "id": "SH1_GFBacjg",
@@ -240,14 +264,6 @@
    "id": "yzGrEM6h6ZQ",
    "title": "Lightning SHOCK Flames with comeback victory in OT!",
    "published": "2026-12-18T03:07:14+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "FkoPDaxFlZA",
-   "title": "Blues vs. Bruins | NHL Highlights | Dec 17, 2026",
-   "published": "2026-12-18T03:02:49+00:00",
    "shorts": false,
    "channel": "NHL"
   },
@@ -468,14 +484,6 @@
    "channel": "FORMULA 1"
   },
   {
-   "sport": "premier-league",
-   "id": "7O9W_ovcKiw",
-   "title": "BEST Outside of the Boot Goals in the Premier League!",
-   "published": "2026-12-15T14:00:18+00:00",
-   "shorts": false,
-   "channel": "Premier League"
-  },
-  {
    "sport": "f1",
    "id": "7WNQ7gfnv6E",
    "title": "Fred Vasseur Departs Ferrari | All Nine Victories As Team Principal",
@@ -568,14 +576,6 @@
    "id": "0CXvii0RxFY",
    "title": "Dana White Post-Fight Press Conference | UFC 335",
    "published": "2026-12-13T06:37:23+00:00",
-   "shorts": false,
-   "channel": "UFC"
-  },
-  {
-   "sport": "ufc",
-   "id": "rDdKK1MMKFU",
-   "title": "타이틀전에서는 좌절했지만 BMF 챔피언에 등극한 디에고 로페스!",
-   "published": "2026-12-13T06:19:47+00:00",
    "shorts": false,
    "channel": "UFC"
   },
