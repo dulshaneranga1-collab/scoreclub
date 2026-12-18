@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:43:05.102Z",
+ "updated": "2026-12-18T18:57:20.873Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -276,18 +276,10 @@
    "channel": "NHL"
   },
   {
-   "sport": "nhl",
-   "id": "K45nw0ojsx8",
-   "title": "Flames vs. Lightning | NHL Highlights | Dec 17, 2026",
-   "published": "2026-12-18T03:17:32+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nba",
-   "id": "CoR4XSjEI_8",
-   "title": "TRAIL BLAZERS at PACERS | FULL GAME HIGHLIGHTS | December 17, 2026",
-   "published": "2026-12-18T03:00:48+00:00",
+   "id": "0Pw4ak1_-C0",
+   "title": "Tyrese Maxey (31 PTS) & Joel Embiid (30 PTS) Combine for 61 PTS | December 17, 2026",
+   "published": "2026-12-18T03:18:52+00:00",
    "shorts": false,
    "channel": "NBA"
   },
