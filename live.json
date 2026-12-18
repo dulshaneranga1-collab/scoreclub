@@ -8,82 +8,27 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-18T08:00:35.114Z",
+ "footballAt": "2026-12-18T08:16:47.297Z",
  "cricket": [
   {
    "st": "live",
-   "comp": "Semi Final 1 (B1 v A2) · ACC Womens U19 Asia Cup 2026",
-   "h": "Sri Lanka Women U19",
-   "a": "Pakistan Women U19",
-   "hs": "76/4 (13)",
-   "as": "83/8 (20)",
-   "note": "Sri Lanka Women U19 need 8 runs in 42 balls",
-   "t": "LIVE",
-   "d": "2026-12-18T04:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "5th T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "157/9 (20)",
-   "as": "128/8 (20)",
-   "note": "Gambia won by 29 runs",
-   "t": "Result",
-   "d": "2026-12-17T13:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "2nd Match · Thailand T20I Tri-Series",
-   "h": "Thailand",
-   "a": "Philippines",
-   "hs": "",
+   "comp": "24th Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Uganda",
+   "a": "United Arab Emirates",
+   "hs": "96/10 (28.1)",
    "as": "",
-   "note": "Philippines opt to bat",
+   "note": "Innings Break",
    "t": "LIVE",
-   "d": "2026-12-18T06:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "1st Match · Thailand T20I Tri-Series",
-   "h": "Thailand",
-   "a": "Singapore",
-   "hs": "161/7 (20)",
-   "as": "163/9 (20)",
-   "note": "Singapore won by 2 runs",
-   "t": "Result",
-   "d": "2026-12-18T02:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "2nd ODI · Australia Women tour of Sri Lanka",
-   "h": "Sri Lanka Women",
-   "a": "Australia Women",
-   "hs": "",
-   "as": "153/1 (23.3)",
-   "note": "Rain stops play - Sri Lanka Women opt to bowl",
-   "t": "LIVE",
-   "d": "2026-12-18T04:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "5th Match · Bhutan T20I Tri-Series",
-   "h": "Bhutan",
-   "a": "Maldives",
-   "hs": "141/5 (19.3)",
-   "as": "138/9 (20)",
-   "note": "Bhutan won by 5 wkts",
-   "t": "Result",
-   "d": "2026-12-18T03:30:00"
+   "d": "2026-12-18T03:15:00"
   },
   {
    "st": "live",
    "comp": "23rd Match · ICC Cricket World Cup Qualifier Play-off 2026",
    "h": "Nepal",
    "a": "Namibia",
-   "hs": "",
+   "hs": "211/6 (47)",
    "as": "",
-   "note": "Match starts at Dec 18, 03:15 GMT",
+   "note": "Namibia opt to bowl",
    "t": "LIVE",
    "d": "2026-12-18T03:15:00"
   },
@@ -163,6 +108,72 @@
    "note": "Uttara Raptors won by 46 runs",
    "t": "Result",
    "d": "2026-12-17T09:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "2nd Match · Thailand T20I Tri-Series",
+   "h": "Thailand",
+   "a": "Philippines",
+   "hs": "",
+   "as": "",
+   "note": "Philippines opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-18T06:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "1st Match · Thailand T20I Tri-Series",
+   "h": "Thailand",
+   "a": "Singapore",
+   "hs": "161/7 (20)",
+   "as": "163/9 (20)",
+   "note": "Singapore won by 2 runs",
+   "t": "Result",
+   "d": "2026-12-18T02:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "2nd ODI · Australia Women tour of Sri Lanka",
+   "h": "Sri Lanka Women",
+   "a": "Australia Women",
+   "hs": "",
+   "as": "153/1 (23.3)",
+   "note": "Rain stops play - Sri Lanka Women opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-18T04:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "5th Match · Bhutan T20I Tri-Series",
+   "h": "Bhutan",
+   "a": "Maldives",
+   "hs": "141/5 (19.3)",
+   "as": "138/9 (20)",
+   "note": "Bhutan won by 5 wkts",
+   "t": "Result",
+   "d": "2026-12-18T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Semi Final 1 (B1 v A2) · ACC Womens U19 Asia Cup 2026",
+   "h": "Sri Lanka Women U19",
+   "a": "Pakistan Women U19",
+   "hs": "76/4 (13)",
+   "as": "83/8 (20)",
+   "note": "Sri Lanka Women U19 need 8 runs in 42 balls",
+   "t": "LIVE",
+   "d": "2026-12-18T04:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "5th T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "157/9 (20)",
+   "as": "128/8 (20)",
+   "note": "Gambia won by 29 runs",
+   "t": "Result",
+   "d": "2026-12-17T13:00:00"
   },
   {
    "st": "live",
@@ -297,8 +308,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-18T08:00:35.114Z",
- "updated": "2026-12-18T08:00:35.114Z",
+ "cricketAt": "2026-12-18T08:16:47.297Z",
+ "updated": "2026-12-18T08:16:47.297Z",
  "crestsAt": "2026-12-17T16:24:24.759Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
