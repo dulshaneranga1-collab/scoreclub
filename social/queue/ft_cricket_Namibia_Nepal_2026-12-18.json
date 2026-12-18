@@ -1,0 +1,23 @@
+{
+ "key": "ft:cricket:Namibia|Nepal:2026-12-18",
+ "kind": "ft",
+ "caption": "🏏 Nepal won by 8 runs!\nNepal 240/8 (50) · Namibia 232/10 (50)\n23rd Match · ICC Cricket World Cup Qualifier Play-off 2026\n\nFull scorecard on scoreclub.xyz\n\n#Cricket #CricketLive #Nepal #Namibia #ScoreClub",
+ "drafted": "2026-12-18T11:10:49.262Z",
+ "expires": "2026-12-18T23:10:49.262Z",
+ "facts": {
+  "head": "Nepal win!",
+  "comp": "23rd Match · ICC Cricket World Cup Qualifier Play-off 2026",
+  "h": {
+   "name": "Nepal",
+   "score": "240/8",
+   "overs": "50 overs"
+  },
+  "a": {
+   "name": "Namibia",
+   "score": "232/10",
+   "overs": "50 overs"
+  },
+  "note": "Nepal won by 8 runs",
+  "photo": "site photo"
+ }
+}
