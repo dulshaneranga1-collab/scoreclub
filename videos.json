@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:12:34.938Z",
+ "updated": "2026-12-18T04:35:43.245Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,78 @@
   }
  },
  "items": [
+  {
+   "sport": "nba",
+   "id": "xITOjuChMX0",
+   "title": "Final 5:13 WILD ENDING Mavericks at 76ers | December 17, 2026",
+   "published": "2026-12-18T04:28:57+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nhl",
+   "id": "Xd5Cj7z1JgM",
+   "title": "Stars vs. Oilers | NHL Highlights | Dec 17, 2026",
+   "published": "2026-12-18T04:02:25+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nba",
+   "id": "aRH7DeqXhnE",
+   "title": "EXTENDED: MAVERICKS at 76ERS | FULL GAME HIGHLIGHTS | December 17, 2026",
+   "published": "2026-12-18T03:54:08+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nhl",
+   "id": "zd34rIUaoao",
+   "title": "Maple Leafs vs. Devils | NHL Highlights | Dec 17, 2026",
+   "published": "2026-12-18T03:30:01+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nba",
+   "id": "N_1zwAZtJQU",
+   "title": "Ja Morant Showed Out With 21 PTS & 13 AST vs Pacers | December 17, 2026",
+   "published": "2026-12-18T03:25:22+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nhl",
+   "id": "j5GVZbWp7q4",
+   "title": "Kings vs. Penguins | NHL Highlights | Dec 17, 2026",
+   "published": "2026-12-18T03:24:08+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nba",
+   "id": "0Pw4ak1_-C0",
+   "title": "Tyrese Maxey (31 PTS) & Joel Embiid (30 PTS) Combine for 61 PTS | December 17, 2026",
+   "published": "2026-12-18T03:18:52+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nhl",
+   "id": "K45nw0ojsx8",
+   "title": "Flames vs. Lightning | NHL Highlights | Dec 17, 2026",
+   "published": "2026-12-18T03:17:32+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nba",
+   "id": "EPqDlW_csC8",
+   "title": "Cooper Flagg Becomes Sixth Teenager Ever to Record an NBA Triple-Double | December 17, 2026",
+   "published": "2026-12-18T03:12:38+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
   {
    "sport": "nhl",
    "id": "yzGrEM6h6ZQ",
@@ -132,28 +204,12 @@
    "channel": "NFL"
   },
   {
-   "sport": "nhl",
-   "id": "kVAQOh4vyjo",
-   "title": "Impossible angle shot makes Draisaitl first to 30 goals!",
-   "published": "2026-12-18T01:27:18+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nfl",
    "id": "XlRef4PkRrY",
    "title": "Purdy for MVP? + Maxx Crosby Joins the Show | The NFL Report",
    "published": "2026-12-18T01:00:57+00:00",
    "shorts": false,
    "channel": "NFL"
-  },
-  {
-   "sport": "nhl",
-   "id": "WAvY9KIi4HA",
-   "title": "The Goalies Are Having One of THOSE Weeks | Weird NHL Vol. 146",
-   "published": "2026-12-17T21:00:24+00:00",
-   "shorts": false,
-   "channel": "NHL"
   },
   {
    "sport": "nfl",
