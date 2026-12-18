@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:02:54.921Z",
+ "updated": "2026-12-18T01:58:15.771Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,30 @@
   }
  },
  "items": [
+  {
+   "sport": "nfl",
+   "id": "_w9sBsfS-3o",
+   "title": "CHRISTIAN MCCAFFREY SKATES DOWN THE SIDELINE FOR 6!!",
+   "published": "2026-12-18T01:38:30+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
+   "sport": "nhl",
+   "id": "kVAQOh4vyjo",
+   "title": "Impossible angle shot makes Draisaitl first to 30 goals!",
+   "published": "2026-12-18T01:27:18+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nfl",
+   "id": "XlRef4PkRrY",
+   "title": "Purdy for MVP? + Maxx Crosby Joins the Show | The NFL Report",
+   "published": "2026-12-18T01:00:57+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
   {
    "sport": "nhl",
    "id": "WAvY9KIi4HA",
@@ -196,34 +220,10 @@
    "channel": "NBA"
   },
   {
-   "sport": "nba",
-   "id": "hnPCnT93foI",
-   "title": "Luka Dončić GOES OFF with 42 PTS vs Timberwolves | December 16, 2026",
-   "published": "2026-12-17T06:33:33+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "m17u0DaL_dw",
-   "title": "LaMelo Ball Drops 22 PTS & A CAREER-HIGH 17 AST vs Lakers! | December 16, 2026",
-   "published": "2026-12-17T06:30:05+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
    "sport": "nhl",
    "id": "MXVYQNLf8IE",
    "title": "Sharks vs. Golden Knights | NHL Highlights | Dec 16, 2026",
    "published": "2026-12-17T06:29:50+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "BhQOruO8_5A",
-   "title": "Toffoli fools Hill with GOAL from the Blue Line!",
-   "published": "2026-12-17T05:33:01+00:00",
    "shorts": false,
    "channel": "NHL"
   },
@@ -264,22 +264,6 @@
    "id": "trq3gseQztk",
    "title": "Top 5 Route Runners in the NFL | Film Watchers",
    "published": "2026-12-16T23:00:26+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "8lNHuM-TyDo",
-   "title": "Why Finding a Franchise Quarterback Is Getting Harder | 40s and Free Agents",
-   "published": "2026-12-16T22:00:17+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "Pj5QpHs25B4",
-   "title": "Week 14 Mic'd Up! \"Holy catfish\" | Game Day All Access",
-   "published": "2026-12-16T21:23:58+00:00",
    "shorts": false,
    "channel": "NFL"
   },
