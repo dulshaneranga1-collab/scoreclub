@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:49:49.445Z",
+ "updated": "2026-12-18T07:13:12.581Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "nba",
+   "id": "pRJl6xgDU8E",
+   "title": "NBA's Top 10 Plays of the Night | December 17, 2026",
+   "published": "2026-12-18T05:46:01+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
   {
    "sport": "nhl",
    "id": "OFSK1zNsDn0",
@@ -154,14 +162,6 @@
    "published": "2026-12-18T03:24:08+00:00",
    "shorts": false,
    "channel": "NHL"
-  },
-  {
-   "sport": "nba",
-   "id": "0Pw4ak1_-C0",
-   "title": "Tyrese Maxey (31 PTS) & Joel Embiid (30 PTS) Combine for 61 PTS | December 17, 2026",
-   "published": "2026-12-18T03:18:52+00:00",
-   "shorts": false,
-   "channel": "NBA"
   },
   {
    "sport": "nhl",
