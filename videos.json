@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:04:18.562Z",
+ "updated": "2026-12-18T12:28:03.205Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,30 @@
   }
  },
  "items": [
+  {
+   "sport": "serie-a",
+   "id": "SH1_GFBacjg",
+   "title": "ATALANTA-NAPOLI 2-1 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+   "published": "2026-12-18T12:00:36+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "premier-league",
+   "id": "QD_8xVk2s_8",
+   "title": "Asking Premier League Players Random Questions! | On The Spot",
+   "published": "2026-12-18T11:31:05+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
+  {
+   "sport": "premier-league",
+   "id": "tTHvqP0wGmw",
+   "title": "FPL Deadline Countdown | Last-Minute Advice | GW16",
+   "published": "2026-12-18T10:56:28+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
   {
    "sport": "serie-a",
    "id": "hpuBq8z41mc",
@@ -325,14 +349,6 @@
   },
   {
    "sport": "serie-a",
-   "id": "evMZBrjK_fM",
-   "title": "Svilar, Maignan, Provedel & MORE | Best Saves of November | Serie A 2026/27",
-   "published": "2026-12-17T12:00:16+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
    "id": "zle055n1RfU",
    "title": "ALL ROUND 14 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
    "published": "2026-12-17T08:00:32+00:00",
@@ -466,14 +482,6 @@
    "published": "2026-12-14T18:03:44+00:00",
    "shorts": false,
    "channel": "FORMULA 1"
-  },
-  {
-   "sport": "premier-league",
-   "id": "6ftyCHMniuA",
-   "title": "Szoboszlai OVER Haaland?! EA FC 27 TEAM OF THE YEAR Debate",
-   "published": "2026-12-14T17:45:07+00:00",
-   "shorts": false,
-   "channel": "Premier League"
   },
   {
    "sport": "f1",
