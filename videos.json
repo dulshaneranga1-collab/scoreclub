@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:57:20.873Z",
+ "updated": "2026-12-18T20:21:31.619Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,30 @@
   }
  },
  "items": [
+  {
+   "sport": "bundesliga",
+   "id": "AstNzII7lP0",
+   "title": "FC Energie Cottbus vs. Holstein Kiel | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-18T19:48:31+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "eeejeUY5EuY",
+   "title": "1. FC Nürnberg vs. VFL Osnabrück | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-18T19:45:47+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "nfl",
+   "id": "Xqww-zn02uw",
+   "title": "Full Week 15 Game Previews | 2026 Season",
+   "published": "2026-12-18T19:01:24+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
   {
    "sport": "f1",
    "id": "1_QDZU_scos",
@@ -300,14 +324,6 @@
    "channel": "NFL"
   },
   {
-   "sport": "nfl",
-   "id": "eGk89fQHQyo",
-   "title": "Chargers waste no time with an instant response!! TD by Charlie Kolar",
-   "published": "2026-12-18T01:49:45+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
    "sport": "champions-league",
    "id": "a6gkzAd_fOA",
    "title": "EVERY Women's Champions League Goal From Matchday 6 | Highlights",
@@ -437,25 +453,9 @@
   },
   {
    "sport": "bundesliga",
-   "id": "6Y7x8VibxlY",
-   "title": "LIVE 🔴 VfL Bochum 1848 vs. 1. FC Magdeburg | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:21+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "AstNzII7lP0",
-   "title": "LIVE 🔴 FC Energie Cottbus vs. Holstein Kiel | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:11+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "eeejeUY5EuY",
-   "title": "LIVE 🔴 1. FC Nürnberg vs. VFL Osnabrück | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:09+00:00",
+   "id": "BMYuZNj9Omw",
+   "title": "LIVE 🔴 FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-16T13:27:45+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
@@ -520,14 +520,6 @@
    "id": "-IQaTiYfF54",
    "title": "F1 2026 Season Montage",
    "published": "2026-12-13T17:00:24+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "f1",
-   "id": "vEg5tEG0kSw",
-   "title": "EVERY Grand Prix Highlight Of The 2026 F1 Season",
-   "published": "2026-12-13T15:00:34+00:00",
    "shorts": false,
    "channel": "FORMULA 1"
   },
