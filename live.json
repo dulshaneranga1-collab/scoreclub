@@ -8,29 +8,18 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-18T05:56:13.746Z",
+ "footballAt": "2026-12-18T06:15:48.535Z",
  "cricket": [
   {
    "st": "live",
-   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Northern Cape",
-   "a": "KwaZulu-Natal Inland Tuskers",
-   "hs": "175/10 (64.5)",
-   "as": "109/1 (33)",
-   "note": "Day 1: Stumps - KwaZulu-Natal Inland Tuskers trail by 66 runs",
+   "comp": "1st Match · Thailand T20I Tri-Series",
+   "h": "Thailand",
+   "a": "Singapore",
+   "hs": "53/3 (9)",
+   "as": "163/9 (20)",
+   "note": "Thailand need 111 runs in 66 balls",
    "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Border",
-   "a": "Eastern Storm",
-   "hs": "249/10 (76.4)",
-   "as": "19/0 (4)",
-   "note": "Day 1: Stumps - Eastern Storm trail by 230 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
+   "d": "2026-12-18T02:30:00"
   },
   {
    "st": "live",
@@ -38,7 +27,7 @@
    "h": "Sri Lanka Women",
    "a": "Australia Women",
    "hs": "",
-   "as": "8/0 (1.1)",
+   "as": "143/0 (22)",
    "note": "Sri Lanka Women opt to bowl",
    "t": "LIVE",
    "d": "2026-12-18T04:30:00"
@@ -48,9 +37,9 @@
    "comp": "5th Match · Bhutan T20I Tri-Series",
    "h": "Bhutan",
    "a": "Maldives",
-   "hs": "",
-   "as": "",
-   "note": "Bhutan opt to bowl",
+   "hs": "25/2 (4)",
+   "as": "138/9 (20)",
+   "note": "Bhutan need 114 runs",
    "t": "LIVE",
    "d": "2026-12-18T03:30:00"
   },
@@ -262,10 +251,32 @@
    "note": "Limpopo opt to bat",
    "t": "LIVE",
    "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Northern Cape",
+   "a": "KwaZulu-Natal Inland Tuskers",
+   "hs": "175/10 (64.5)",
+   "as": "109/1 (33)",
+   "note": "Day 1: Stumps - KwaZulu-Natal Inland Tuskers trail by 66 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Border",
+   "a": "Eastern Storm",
+   "hs": "249/10 (76.4)",
+   "as": "19/0 (4)",
+   "note": "Day 1: Stumps - Eastern Storm trail by 230 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-18T05:56:13.746Z",
- "updated": "2026-12-18T05:56:13.746Z",
+ "cricketAt": "2026-12-18T06:15:48.535Z",
+ "updated": "2026-12-18T06:15:48.535Z",
  "crestsAt": "2026-12-17T16:24:24.759Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
@@ -579,6 +590,7 @@
   "Northern Cape": "https://g.cricapi.com/iapi/61-637991981464151764.webp?w=48",
   "Eastern Storm": "https://g.cricapi.com/iapi/22-637992689531725146.webp?w=48",
   "Australia Women": "https://g.cricapi.com/iapi/7-637877070884402012.webp?w=48",
-  "Sri Lanka Women": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
+  "Sri Lanka Women": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48",
+  "Singapore": "https://g.cricapi.com/iapi/576-637877085561587712.webp?w=48"
  }
 }
