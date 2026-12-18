@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:05:30.138Z",
+ "updated": "2026-12-18T16:19:25.148Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,22 @@
   }
  },
  "items": [
+  {
+   "sport": "champions-league",
+   "id": "df8djUaO9As",
+   "title": "BEST Goals Conference League Goals Scored In Matchday 6 | Highlights",
+   "published": "2026-12-18T16:00:19+00:00",
+   "shorts": false,
+   "channel": "UEFA"
+  },
+  {
+   "sport": "nfl",
+   "id": "CNnXinZ65n8",
+   "title": "Brady vs. Mahomes Shootout! (Chiefs vs. Patriots Week 6 2018) | Throwback Game of the Week",
+   "published": "2026-12-18T16:00:17+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
   {
    "sport": "champions-league",
    "id": "FmseRCFRBlg",
@@ -260,14 +276,6 @@
    "channel": "NHL"
   },
   {
-   "sport": "nhl",
-   "id": "yzGrEM6h6ZQ",
-   "title": "Lightning SHOCK Flames with comeback victory in OT!",
-   "published": "2026-12-18T03:07:14+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nba",
    "id": "CoR4XSjEI_8",
    "title": "TRAIL BLAZERS at PACERS | FULL GAME HIGHLIGHTS | December 17, 2026",
@@ -296,14 +304,6 @@
    "id": "eGk89fQHQyo",
    "title": "Chargers waste no time with an instant response!! TD by Charlie Kolar",
    "published": "2026-12-18T01:49:45+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "_w9sBsfS-3o",
-   "title": "CHRISTIAN MCCAFFREY SKATES DOWN THE SIDELINE FOR 6!!",
-   "published": "2026-12-18T01:38:30+00:00",
    "shorts": false,
    "channel": "NFL"
   },
