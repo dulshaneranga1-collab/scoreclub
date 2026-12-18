@@ -8,50 +8,28 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-18T07:24:26.718Z",
+ "footballAt": "2026-12-18T07:41:00.580Z",
  "cricket": [
   {
    "st": "live",
-   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Mpumalanga Rhinos",
-   "a": "Limpopo",
+   "comp": "2nd Match · Thailand T20I Tri-Series",
+   "h": "Thailand",
+   "a": "Philippines",
    "hs": "",
-   "as": "426/8 (103)",
-   "note": "Day 1: Stumps - Limpopo opt to bat",
+   "as": "",
+   "note": "Philippines opt to bat",
    "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
+   "d": "2026-12-18T06:30:00"
   },
   {
-   "st": "live",
-   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Northern Cape",
-   "a": "KwaZulu-Natal Inland Tuskers",
-   "hs": "175/10 (64.5)",
-   "as": "109/1 (33)",
-   "note": "Day 1: Stumps - KwaZulu-Natal Inland Tuskers trail by 66 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Border",
-   "a": "Eastern Storm",
-   "hs": "249/10 (76.4)",
-   "as": "19/0 (4)",
-   "note": "Day 1: Stumps - Eastern Storm trail by 230 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
+   "st": "done",
    "comp": "1st Match · Thailand T20I Tri-Series",
    "h": "Thailand",
    "a": "Singapore",
-   "hs": "53/3 (9)",
+   "hs": "161/7 (20)",
    "as": "163/9 (20)",
-   "note": "Thailand need 111 runs in 66 balls",
-   "t": "LIVE",
+   "note": "Singapore won by 2 runs",
+   "t": "Result",
    "d": "2026-12-18T02:30:00"
   },
   {
@@ -60,20 +38,20 @@
    "h": "Sri Lanka Women",
    "a": "Australia Women",
    "hs": "",
-   "as": "143/0 (22)",
-   "note": "Sri Lanka Women opt to bowl",
+   "as": "153/1 (23.3)",
+   "note": "Rain stops play - Sri Lanka Women opt to bowl",
    "t": "LIVE",
    "d": "2026-12-18T04:30:00"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "5th Match · Bhutan T20I Tri-Series",
    "h": "Bhutan",
    "a": "Maldives",
-   "hs": "25/2 (4)",
+   "hs": "141/5 (19.3)",
    "as": "138/9 (20)",
-   "note": "Bhutan need 114 runs",
-   "t": "LIVE",
+   "note": "Bhutan won by 5 wkts",
+   "t": "Result",
    "d": "2026-12-18T03:30:00"
   },
   {
@@ -295,10 +273,43 @@
    "note": "Brisbane Heat won by 5 wkts",
    "t": "Result",
    "d": "2026-12-17T08:15:00"
+  },
+  {
+   "st": "live",
+   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Mpumalanga Rhinos",
+   "a": "Limpopo",
+   "hs": "",
+   "as": "426/8 (103)",
+   "note": "Day 1: Stumps - Limpopo opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Northern Cape",
+   "a": "KwaZulu-Natal Inland Tuskers",
+   "hs": "175/10 (64.5)",
+   "as": "109/1 (33)",
+   "note": "Day 1: Stumps - KwaZulu-Natal Inland Tuskers trail by 66 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Border",
+   "a": "Eastern Storm",
+   "hs": "249/10 (76.4)",
+   "as": "19/0 (4)",
+   "note": "Day 1: Stumps - Eastern Storm trail by 230 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-18T07:24:26.718Z",
- "updated": "2026-12-18T07:24:26.718Z",
+ "cricketAt": "2026-12-18T07:41:00.580Z",
+ "updated": "2026-12-18T07:41:00.580Z",
  "crestsAt": "2026-12-17T16:24:24.759Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
@@ -613,6 +624,7 @@
   "Eastern Storm": "https://g.cricapi.com/iapi/22-637992689531725146.webp?w=48",
   "Australia Women": "https://g.cricapi.com/iapi/7-637877070884402012.webp?w=48",
   "Sri Lanka Women": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48",
-  "Singapore": "https://g.cricapi.com/iapi/576-637877085561587712.webp?w=48"
+  "Singapore": "https://g.cricapi.com/iapi/576-637877085561587712.webp?w=48",
+  "Philippines": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
  }
 }
