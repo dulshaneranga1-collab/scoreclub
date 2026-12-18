@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:13:12.581Z",
+ "updated": "2026-12-18T08:27:02.064Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,22 @@
   }
  },
  "items": [
+  {
+   "sport": "serie-a",
+   "id": "eZ1etjTQJQ0",
+   "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+   "published": "2026-12-18T08:00:07+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "nba",
+   "id": "20E9hAYuiAs",
+   "title": "NBA's Nightly Recap | December 17, 2026",
+   "published": "2026-12-18T07:06:38+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
   {
    "sport": "nba",
    "id": "pRJl6xgDU8E",
@@ -192,14 +208,6 @@
    "id": "CoR4XSjEI_8",
    "title": "TRAIL BLAZERS at PACERS | FULL GAME HIGHLIGHTS | December 17, 2026",
    "published": "2026-12-18T03:00:48+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "cIuKr3mjvdw",
-   "title": "MAVERICKS at 76ERS | FULL GAME HIGHLIGHTS | December 17, 2026",
-   "published": "2026-12-18T02:50:29+00:00",
    "shorts": false,
    "channel": "NBA"
   },
@@ -354,14 +362,6 @@
    "published": "2026-12-16T16:00:39+00:00",
    "shorts": false,
    "channel": "Ligue 1 McDonald’s"
-  },
-  {
-   "sport": "serie-a",
-   "id": "gB3U9A7Zcig",
-   "title": "CHÉ ADAMS' SCREAMER Against Inter! 🤯 | Every Angle | Serie A ENILIVE 2026/27",
-   "published": "2026-12-16T16:00:08+00:00",
-   "shorts": false,
-   "channel": "Serie A"
   },
   {
    "sport": "bundesliga",
