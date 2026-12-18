@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:35:43.245Z",
+ "updated": "2026-12-18T05:49:49.445Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,62 @@
   }
  },
  "items": [
+  {
+   "sport": "nhl",
+   "id": "OFSK1zNsDn0",
+   "title": "Hurricanes vs. Mammoth | NHL Highlights | Dec 17, 2026",
+   "published": "2026-12-18T05:03:30+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nba",
+   "id": "yVY2lZrBmAA",
+   "title": "Nickeil Alexander-Walker Went Off for 32 PTS & 5 3PM | December 17, 2026",
+   "published": "2026-12-18T04:52:02+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nfl",
+   "id": "5XX79Hb9AQQ",
+   "title": "Brock Purdy Every Throw & Run | Week 15",
+   "published": "2026-12-18T04:45:23+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
+   "sport": "nba",
+   "id": "Afk2edhAvBk",
+   "title": "HAWKS at NUGGETS | FULL GAME HIGHLIGHTS | December 17, 2026",
+   "published": "2026-12-18T04:39:47+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nfl",
+   "id": "I7XjR4jjWFE",
+   "title": "San Francisco 49ers vs Los Angeles Chargers Highlights | 2026 NFL Season Week 15",
+   "published": "2026-12-18T04:38:44+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
+   "sport": "nfl",
+   "id": "5ZAbXQCKSV8",
+   "title": "That was insane!! FG block by Avery Smith and Donte Jackson with the scoop and score",
+   "published": "2026-12-18T04:31:34+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
+   "sport": "nfl",
+   "id": "LzZuQltkqpw",
+   "title": "Justin Herbert to Derius Davis for the TD!!",
+   "published": "2026-12-18T04:30:34+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
   {
    "sport": "nba",
    "id": "xITOjuChMX0",
@@ -116,14 +172,6 @@
    "channel": "NHL"
   },
   {
-   "sport": "nba",
-   "id": "EPqDlW_csC8",
-   "title": "Cooper Flagg Becomes Sixth Teenager Ever to Record an NBA Triple-Double | December 17, 2026",
-   "published": "2026-12-18T03:12:38+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
    "sport": "nhl",
    "id": "yzGrEM6h6ZQ",
    "title": "Lightning SHOCK Flames with comeback victory in OT!",
@@ -140,28 +188,12 @@
    "channel": "NHL"
   },
   {
-   "sport": "nhl",
-   "id": "RjrYDC9QN4Q",
-   "title": "Kraken vs. Blue Jackets | NHL Highlights | Dec 17, 2026",
-   "published": "2026-12-18T03:02:42+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nba",
    "id": "CoR4XSjEI_8",
    "title": "TRAIL BLAZERS at PACERS | FULL GAME HIGHLIGHTS | December 17, 2026",
    "published": "2026-12-18T03:00:48+00:00",
    "shorts": false,
    "channel": "NBA"
-  },
-  {
-   "sport": "nhl",
-   "id": "bIH2SwDdHLM",
-   "title": "Red Wings vs. Capitals | NHL Highlights | Dec 17, 2026",
-   "published": "2026-12-18T02:57:22+00:00",
-   "shorts": false,
-   "channel": "NHL"
   },
   {
    "sport": "nba",
@@ -200,30 +232,6 @@
    "id": "_w9sBsfS-3o",
    "title": "CHRISTIAN MCCAFFREY SKATES DOWN THE SIDELINE FOR 6!!",
    "published": "2026-12-18T01:38:30+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "XlRef4PkRrY",
-   "title": "Purdy for MVP? + Maxx Crosby Joins the Show | The NFL Report",
-   "published": "2026-12-18T01:00:57+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "2XIpV3mD6B0",
-   "title": "What Makes The Bears Dangerous? w/ Cody Kessler",
-   "published": "2026-12-17T20:50:35+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "qqStVYGYrYI",
-   "title": "NFL Inspire Change | Built Not Born",
-   "published": "2026-12-17T18:01:04+00:00",
    "shorts": false,
    "channel": "NFL"
   },
@@ -316,28 +324,12 @@
    "channel": "Serie A"
   },
   {
-   "sport": "nfl",
-   "id": "LdvH6Z3VOlY",
-   "title": "Power Rankings + Anthony Barr Joins the Show! | Lots To Say",
-   "published": "2026-12-17T02:30:06+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
    "sport": "serie-a",
    "id": "MAE2hcfw7fI",
    "title": "La Viola Through at the Maradona | NAPOLI-FIORENTINA | HIGHLIGHTS |Coppa Italia Frecciarossa 2026/27",
    "published": "2026-12-16T23:10:45+00:00",
    "shorts": false,
    "channel": "Serie A"
-  },
-  {
-   "sport": "la-liga",
-   "id": "MY996J5MxAk",
-   "title": "VINI JR: ¿COMPRA FANTASY O VENTA? | LALIGA FANTASY SHOW #14",
-   "published": "2026-12-16T21:10:14+00:00",
-   "shorts": false,
-   "channel": "LALIGA EA SPORTS"
   },
   {
    "sport": "serie-a",
