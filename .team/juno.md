@@ -1,4 +1,9 @@
 # Juno – post review log
+- 2026-12-18 07:40 Colombo · ft:cricket:India|Sri Lanka:2026-12-18 · Approved · Scores, overs and 96-run margin match data.json; India and Sri Lanka flags correct, team-colour split clean, caption fine
+- 2026-12-18 07:40 Colombo · ft:cricket:Adelaide Strikers|Sydney Thunder:2026-12-18 · Approved · Scores, overs and 18-run margin match data.json; Thunder and Strikers crests now correct, team-colour split clean, caption fine
+- 2026-12-18 07:40 Colombo · ft:cricket:Canada|Jersey:2026-12-18 · Rejected · Facts match data, but Jersey badge is still a low-quality pixelated image with black corners
+- 2026-12-18 07:40 Colombo · ft:cricket:Brisbane Heat|Hobart Hurricanes:2026-12-18 · Rejected · Duplicate: this result was already approved and posted under the 2026-12-17 key
+- 2026-12-18 07:40 Colombo · ft:cricket:Italy|Kuwait:2026-12-18 · Rejected · Duplicate: this result was already approved and posted under the 2026-12-17 key
 - 2026-12-17 19:35 Colombo · ft:cricket:Brisbane Heat|Hobart Hurricanes:2026-12-17 · Approved · Scores, overs and 5-wkt margin match live.json/data.json; both crests correct, team-colour split clean, caption fine
 - 2026-12-17 19:35 Colombo · ft:cricket:Italy|Kuwait:2026-12-17 · Approved · Scores, overs and 52-run margin match live.json/data.json; Italy and Kuwait flags correct, layout clean, caption fine
 - 2026-12-17 19:35 Colombo · ft:cricket:Canada|Jersey:2026-12-17 · Rejected · Facts match data, but Jersey badge is a low-quality pixelated image with black corners and the large background version looks broken
