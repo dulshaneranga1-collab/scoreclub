@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:19:25.148Z",
+ "updated": "2026-12-18T17:43:05.102Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "f1",
+   "id": "1_QDZU_scos",
+   "title": "The Most Dramatic Moments Of The 2026 F1 Season",
+   "published": "2026-12-18T17:00:43+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
   {
    "sport": "champions-league",
    "id": "df8djUaO9As",
@@ -445,17 +453,17 @@
   },
   {
    "sport": "bundesliga",
-   "id": "HB0yuAbBXCk",
-   "title": "LIVE 🔴 Karlsruher SC vs. SG Dynamo Dresden | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:19+00:00",
+   "id": "AstNzII7lP0",
+   "title": "LIVE 🔴 FC Energie Cottbus vs. Holstein Kiel | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:11+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
   {
    "sport": "bundesliga",
-   "id": "UHNCqZe2Gj8",
-   "title": "LIVE 🔴 FC St. Pauli vs. Hertha BSC | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:16+00:00",
+   "id": "eeejeUY5EuY",
+   "title": "LIVE 🔴 1. FC Nürnberg vs. VFL Osnabrück | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:09+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
@@ -570,14 +578,6 @@
    "published": "2026-12-13T06:37:23+00:00",
    "shorts": false,
    "channel": "UFC"
-  },
-  {
-   "sport": "f1",
-   "id": "jVLBTdbMxzs",
-   "title": "Kimi Antonelli’s Racing Story, Narrated By His Dad",
-   "published": "2026-12-12T17:00:08+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
   },
   {
    "sport": "cricket",
