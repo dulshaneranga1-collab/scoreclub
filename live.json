@@ -8,8 +8,41 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-18T06:15:48.535Z",
+ "footballAt": "2026-12-18T06:32:03.143Z",
  "cricket": [
+  {
+   "st": "live",
+   "comp": "Semi Final 1 (B1 v A2) · ACC Womens U19 Asia Cup 2026",
+   "h": "Sri Lanka Women U19",
+   "a": "Pakistan Women U19",
+   "hs": "",
+   "as": "79/7 (19)",
+   "note": "Sri Lanka Women U19 opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-18T04:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "5th T20I · Mali tour of Gambia",
+   "h": "Gambia",
+   "a": "Mali",
+   "hs": "157/9 (20)",
+   "as": "128/8 (20)",
+   "note": "Gambia won by 29 runs",
+   "t": "Result",
+   "d": "2026-12-17T13:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Italy",
+   "a": "Kuwait",
+   "hs": "183/10 (43.1)",
+   "as": "235/8 (50)",
+   "note": "Kuwait won by 52 runs",
+   "t": "Result",
+   "d": "2026-12-17T03:15:00"
+  },
   {
    "st": "live",
    "comp": "1st Match · Thailand T20I Tri-Series",
@@ -42,39 +75,6 @@
    "note": "Bhutan need 114 runs",
    "t": "LIVE",
    "d": "2026-12-18T03:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "Semi Final 1 (B1 v A2) · ACC Womens U19 Asia Cup 2026",
-   "h": "Sri Lanka Women U19",
-   "a": "Pakistan Women U19",
-   "hs": "",
-   "as": "",
-   "note": "Sri Lanka Women U19 opt to bowl",
-   "t": "LIVE",
-   "d": "2026-12-18T04:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "5th T20I · Mali tour of Gambia",
-   "h": "Gambia",
-   "a": "Mali",
-   "hs": "157/9 (20)",
-   "as": "128/8 (20)",
-   "note": "Gambia won by 29 runs",
-   "t": "Result",
-   "d": "2026-12-17T13:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "21st Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Italy",
-   "a": "Kuwait",
-   "hs": "183/10 (43.1)",
-   "as": "235/8 (50)",
-   "note": "Kuwait won by 52 runs",
-   "t": "Result",
-   "d": "2026-12-17T03:15:00"
   },
   {
    "st": "done",
@@ -275,8 +275,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-18T06:15:48.535Z",
- "updated": "2026-12-18T06:15:48.535Z",
+ "cricketAt": "2026-12-18T06:32:03.143Z",
+ "updated": "2026-12-18T06:32:03.143Z",
  "crestsAt": "2026-12-17T16:24:24.759Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
