@@ -8,74 +8,8 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-18T13:15:22.007Z",
+ "footballAt": "2026-12-18T13:31:35.186Z",
  "cricket": [
-  {
-   "st": "done",
-   "comp": "1st ODI · Bangladesh Women tour of New Zealand 2026",
-   "h": "New Zealand Women",
-   "a": "Bangladesh Women",
-   "hs": "227/2 (42.5)",
-   "as": "224/7 (50)",
-   "note": "New Zealand Women won by 8 wkts",
-   "t": "Result",
-   "d": "2026-12-18T02:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "5th Match · Big Bash League 2026-27",
-   "h": "Melbourne Stars",
-   "a": "Adelaide Strikers",
-   "hs": "157/5 (19.2)",
-   "as": "155/5 (20)",
-   "note": "Melbourne Stars won by 5 wkts",
-   "t": "Result",
-   "d": "2026-12-18T08:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "4th Match · Big Bash League 2026-27",
-   "h": "Hobart Hurricanes",
-   "a": "Brisbane Heat",
-   "hs": "157/8 (20)",
-   "as": "158/5 (19.2)",
-   "note": "Brisbane Heat won by 5 wkts",
-   "t": "Result",
-   "d": "2026-12-17T08:15:00"
-  },
-  {
-   "st": "live",
-   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Mpumalanga Rhinos",
-   "a": "Limpopo",
-   "hs": "",
-   "as": "426/8 (103)",
-   "note": "Day 1: Stumps - Limpopo opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Northern Cape",
-   "a": "KwaZulu-Natal Inland Tuskers",
-   "hs": "175/10 (64.5)",
-   "as": "109/1 (33)",
-   "note": "Day 1: Stumps - KwaZulu-Natal Inland Tuskers trail by 66 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Border",
-   "a": "Eastern Storm",
-   "hs": "249/10 (76.4)",
-   "as": "19/0 (4)",
-   "note": "Day 1: Stumps - Eastern Storm trail by 230 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
   {
    "st": "done",
    "comp": "2nd Match · Thailand T20I Tri-Series",
@@ -350,10 +284,76 @@
    "note": "Day 2: Stumps - Australia trail by 276 runs",
    "t": "LIVE",
    "d": "2026-12-17T00:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "1st ODI · Bangladesh Women tour of New Zealand 2026",
+   "h": "New Zealand Women",
+   "a": "Bangladesh Women",
+   "hs": "227/2 (42.5)",
+   "as": "224/7 (50)",
+   "note": "New Zealand Women won by 8 wkts",
+   "t": "Result",
+   "d": "2026-12-18T02:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "5th Match · Big Bash League 2026-27",
+   "h": "Melbourne Stars",
+   "a": "Adelaide Strikers",
+   "hs": "157/5 (19.2)",
+   "as": "155/5 (20)",
+   "note": "Melbourne Stars won by 5 wkts",
+   "t": "Result",
+   "d": "2026-12-18T08:15:00"
+  },
+  {
+   "st": "done",
+   "comp": "4th Match · Big Bash League 2026-27",
+   "h": "Hobart Hurricanes",
+   "a": "Brisbane Heat",
+   "hs": "157/8 (20)",
+   "as": "158/5 (19.2)",
+   "note": "Brisbane Heat won by 5 wkts",
+   "t": "Result",
+   "d": "2026-12-17T08:15:00"
+  },
+  {
+   "st": "live",
+   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Mpumalanga Rhinos",
+   "a": "Limpopo",
+   "hs": "",
+   "as": "426/8 (103)",
+   "note": "Day 1: Stumps - Limpopo opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Northern Cape",
+   "a": "KwaZulu-Natal Inland Tuskers",
+   "hs": "175/10 (64.5)",
+   "as": "109/1 (33)",
+   "note": "Day 1: Stumps - KwaZulu-Natal Inland Tuskers trail by 66 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Border",
+   "a": "Eastern Storm",
+   "hs": "249/10 (76.4)",
+   "as": "19/0 (4)",
+   "note": "Day 1: Stumps - Eastern Storm trail by 230 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-18T13:15:22.007Z",
- "updated": "2026-12-18T13:15:22.007Z",
+ "cricketAt": "2026-12-18T13:31:35.186Z",
+ "updated": "2026-12-18T13:31:35.186Z",
  "crestsAt": "2026-12-17T16:24:24.759Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
