@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:50:22.218Z",
+ "updated": "2026-12-18T11:04:18.562Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,30 @@
   }
  },
  "items": [
+  {
+   "sport": "serie-a",
+   "id": "hpuBq8z41mc",
+   "title": "🔴 PRE-MATCH LIVE | ROMA-JUVENTUS | Serie A Enilive 2026/27",
+   "published": "2026-12-18T10:46:13+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
+   "id": "a_rDDLZWOt8",
+   "title": "🔴 PRE-MATCH LIVE | MILAN-COMO | Serie A Enilive 2026/27",
+   "published": "2026-12-18T10:45:09+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
+   "id": "dgjwXmGS7Rs",
+   "title": "Taylor, El Shaarawy, Couto & MORE | The Best Assists of November | Serie A 2026/27",
+   "published": "2026-12-18T10:00:27+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
   {
    "sport": "serie-a",
    "id": "eZ1etjTQJQ0",
@@ -309,22 +333,6 @@
   },
   {
    "sport": "serie-a",
-   "id": "v_dljd2w4ig",
-   "title": "FULL Unedited Penalty Shootout | Napoli-Fiorentina | Coppa Italia Frecciarossa 2026/27",
-   "published": "2026-12-17T11:50:55+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
-   "id": "oPn76bMjp-U",
-   "title": "Behind The Scenes Of Lazio-Roma | Inside The Match | Serie A 2026/27",
-   "published": "2026-12-17T10:00:32+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
    "id": "zle055n1RfU",
    "title": "ALL ROUND 14 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
    "published": "2026-12-17T08:00:32+00:00",
@@ -336,14 +344,6 @@
    "id": "MAE2hcfw7fI",
    "title": "La Viola Through at the Maradona | NAPOLI-FIORENTINA | HIGHLIGHTS |Coppa Italia Frecciarossa 2026/27",
    "published": "2026-12-16T23:10:45+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
-   "id": "nzVahz9VC6U",
-   "title": "TOP SAVES 🧤 From the Serie A Round 15 | 2026/27",
-   "published": "2026-12-16T18:00:14+00:00",
    "shorts": false,
    "channel": "Serie A"
   },
