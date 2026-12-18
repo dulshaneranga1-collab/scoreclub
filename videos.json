@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:35:43.143Z",
+ "updated": "2026-12-18T22:59:13.260Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,38 @@
   }
  },
  "items": [
+  {
+   "sport": "serie-a",
+   "id": "E3Wwx_HwXUk",
+   "title": "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27",
+   "published": "2026-12-18T22:39:59+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "BMYuZNj9Omw",
+   "title": "FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-18T22:01:48+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "nba",
+   "id": "60_O9NmP7HU",
+   "title": "NBA Players React To Their GAME-WINNERS 👀",
+   "published": "2026-12-18T22:01:40+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nhl",
+   "id": "9Qn3GxahYtQ",
+   "title": "Conversations & Coffee: Joey Daccord and Brandon Bussi",
+   "published": "2026-12-18T22:00:19+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
   {
    "sport": "nhl",
    "id": "kiL80Pjh3bM",
@@ -284,14 +316,6 @@
    "channel": "NBA"
   },
   {
-   "sport": "nhl",
-   "id": "Xd5Cj7z1JgM",
-   "title": "Stars vs. Oilers | NHL Highlights | Dec 17, 2026",
-   "published": "2026-12-18T04:02:25+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nba",
    "id": "aRH7DeqXhnE",
    "title": "EXTENDED: MAVERICKS at 76ERS | FULL GAME HIGHLIGHTS | December 17, 2026",
@@ -300,26 +324,10 @@
    "channel": "NBA"
   },
   {
-   "sport": "nba",
-   "id": "N_1zwAZtJQU",
-   "title": "Ja Morant Showed Out With 21 PTS & 13 AST vs Pacers | December 17, 2026",
-   "published": "2026-12-18T03:25:22+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
    "sport": "nfl",
    "id": "IeO0vdqr5i4",
    "title": "Every Kittle thing is gonna be alright!!",
    "published": "2026-12-18T02:24:53+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "ODBNbvftW9w",
-   "title": "Kaelon Black doing what he does best!",
-   "published": "2026-12-18T02:23:25+00:00",
    "shorts": false,
    "channel": "NFL"
   },
@@ -380,14 +388,6 @@
    "channel": "Premier League"
   },
   {
-   "sport": "serie-a",
-   "id": "zle055n1RfU",
-   "title": "ALL ROUND 14 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
-   "published": "2026-12-17T08:00:32+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
    "sport": "f1",
    "id": "qh_ThKx5EZE",
    "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
@@ -414,7 +414,7 @@
   {
    "sport": "bundesliga",
    "id": "0e7FWbbF81A",
-   "title": "LIVE 🔴 FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
+   "title": "FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
    "published": "2026-12-16T15:44:05+00:00",
    "shorts": false,
    "channel": "Bundesliga"
@@ -440,14 +440,6 @@
    "id": "lwkonC8-0Ec",
    "title": "LIVE 🔴 1. FC Heidenheim 1846 vs. Eintracht Braunschweig | Matchday 16 - Bundesliga 2 2026/27",
    "published": "2026-12-16T13:28:24+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "BMYuZNj9Omw",
-   "title": "LIVE 🔴 FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
-   "published": "2026-12-16T13:27:45+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
