@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:13:13.244Z",
+ "updated": "2026-12-19T01:36:50.047Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,22 @@
   }
  },
  "items": [
+  {
+   "sport": "nfl",
+   "id": "nfk_CevT4PI",
+   "title": "Lawrence OUT vs. Texans + Game Picks | The NFL Report",
+   "published": "2026-12-19T01:00:07+00:00",
+   "shorts": false,
+   "channel": "NFL"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "0e7FWbbF81A",
+   "title": "FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-19T00:47:47+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
   {
    "sport": "serie-a",
    "id": "rjvbgT0TY0Q",
@@ -130,6 +146,38 @@
    "published": "2026-12-18T20:19:26+00:00",
    "shorts": false,
    "channel": "Serie A"
+  },
+  {
+   "sport": "la-liga",
+   "id": "XKwd7-tia2w",
+   "title": "FC BARCELONA vs REAL SOCIEDAD | RUEDA DE PRENSA",
+   "published": "2026-12-18T20:02:53+00:00",
+   "shorts": false,
+   "channel": "LALIGA EA SPORTS"
+  },
+  {
+   "sport": "la-liga",
+   "id": "66uuLJw6DZA",
+   "title": "CA OSASUNA vs VILLARREAL CF | RUEDA DE PRENSA",
+   "published": "2026-12-18T20:00:51+00:00",
+   "shorts": false,
+   "channel": "LALIGA EA SPORTS"
+  },
+  {
+   "sport": "la-liga",
+   "id": "Da3JQ7Zf2iI",
+   "title": "VALENCIA CF vs RCD ESPANYOL | RUEDA DE PRENSA",
+   "published": "2026-12-18T19:58:18+00:00",
+   "shorts": false,
+   "channel": "LALIGA EA SPORTS"
+  },
+  {
+   "sport": "la-liga",
+   "id": "JLFt0YQ0OfQ",
+   "title": "SEVILLA FC vs R. RACING CLUB | RUEDA DE PRENSA",
+   "published": "2026-12-18T19:55:59+00:00",
+   "shorts": false,
+   "channel": "LALIGA EA SPORTS"
   },
   {
    "sport": "bundesliga",
@@ -284,14 +332,6 @@
    "channel": "NFL"
   },
   {
-   "sport": "nba",
-   "id": "Afk2edhAvBk",
-   "title": "HAWKS at NUGGETS | FULL GAME HIGHLIGHTS | December 17, 2026",
-   "published": "2026-12-18T04:39:47+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
    "sport": "nfl",
    "id": "I7XjR4jjWFE",
    "title": "San Francisco 49ers vs Los Angeles Chargers Highlights | 2026 NFL Season Week 15",
@@ -306,30 +346,6 @@
    "published": "2026-12-18T04:31:34+00:00",
    "shorts": false,
    "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "LzZuQltkqpw",
-   "title": "Justin Herbert to Derius Davis for the TD!!",
-   "published": "2026-12-18T04:30:34+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nba",
-   "id": "xITOjuChMX0",
-   "title": "Final 5:13 WILD ENDING Mavericks at 76ers | December 17, 2026",
-   "published": "2026-12-18T04:28:57+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "aRH7DeqXhnE",
-   "title": "EXTENDED: MAVERICKS at 76ERS | FULL GAME HIGHLIGHTS | December 17, 2026",
-   "published": "2026-12-18T03:54:08+00:00",
-   "shorts": false,
-   "channel": "NBA"
   },
   {
    "sport": "champions-league",
@@ -408,14 +424,6 @@
    "id": "Ov0KE9pH-3A",
    "title": "LIVE 🔴 RB Leipzig vs. Borussia Dortmund | Matchday 14 - Bundesliga 2026/27",
    "published": "2026-12-16T15:46:23+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "0e7FWbbF81A",
-   "title": "FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
-   "published": "2026-12-16T15:44:05+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
