@@ -39,63 +39,8 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T03:16:47.434Z",
+ "footballAt": "2026-12-19T03:33:01.802Z",
  "cricket": [
-  {
-   "st": "done",
-   "comp": "2nd Match · Thailand T20I Tri-Series",
-   "h": "Thailand",
-   "a": "Philippines",
-   "hs": "122/5 (17.3)",
-   "as": "121/7 (20)",
-   "note": "Thailand won by 5 wkts",
-   "t": "Result",
-   "d": "2026-12-18T06:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "1st Match · Thailand T20I Tri-Series",
-   "h": "Thailand",
-   "a": "Singapore",
-   "hs": "161/7 (20)",
-   "as": "163/9 (20)",
-   "note": "Singapore won by 2 runs",
-   "t": "Result",
-   "d": "2026-12-18T02:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "2nd ODI · Australia Women tour of Sri Lanka",
-   "h": "Sri Lanka Women",
-   "a": "Australia Women",
-   "hs": "40/3 (5.4)",
-   "as": "170/1 (27.2)",
-   "note": "No result due to rain",
-   "t": "Result",
-   "d": "2026-12-18T04:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "6th Match · Bhutan T20I Tri-Series",
-   "h": "Maldives",
-   "a": "Bahrain",
-   "hs": "109/9 (20)",
-   "as": "180/4 (20)",
-   "note": "Bahrain won by 71 runs",
-   "t": "Result",
-   "d": "2026-12-18T07:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "5th Match · Bhutan T20I Tri-Series",
-   "h": "Bhutan",
-   "a": "Maldives",
-   "hs": "141/5 (19.3)",
-   "as": "138/9 (20)",
-   "note": "Bhutan won by 5 wkts",
-   "t": "Result",
-   "d": "2026-12-18T03:30:00"
-  },
   {
    "st": "done",
    "comp": "Semi Final 2 (A1 v B2) · ACC Womens U19 Asia Cup 2026",
@@ -183,6 +128,61 @@
    "note": "Mumbai Royals won by 6 wkts",
    "t": "Result",
    "d": "2026-12-18T09:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "2nd Match · Thailand T20I Tri-Series",
+   "h": "Thailand",
+   "a": "Philippines",
+   "hs": "122/5 (17.3)",
+   "as": "121/7 (20)",
+   "note": "Thailand won by 5 wkts",
+   "t": "Result",
+   "d": "2026-12-18T06:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "1st Match · Thailand T20I Tri-Series",
+   "h": "Thailand",
+   "a": "Singapore",
+   "hs": "161/7 (20)",
+   "as": "163/9 (20)",
+   "note": "Singapore won by 2 runs",
+   "t": "Result",
+   "d": "2026-12-18T02:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "2nd ODI · Australia Women tour of Sri Lanka",
+   "h": "Sri Lanka Women",
+   "a": "Australia Women",
+   "hs": "40/3 (5.4)",
+   "as": "170/1 (27.2)",
+   "note": "No result due to rain",
+   "t": "Result",
+   "d": "2026-12-18T04:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "6th Match · Bhutan T20I Tri-Series",
+   "h": "Maldives",
+   "a": "Bahrain",
+   "hs": "109/9 (20)",
+   "as": "180/4 (20)",
+   "note": "Bahrain won by 71 runs",
+   "t": "Result",
+   "d": "2026-12-18T07:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "5th Match · Bhutan T20I Tri-Series",
+   "h": "Bhutan",
+   "a": "Maldives",
+   "hs": "141/5 (19.3)",
+   "as": "138/9 (20)",
+   "note": "Bhutan won by 5 wkts",
+   "t": "Result",
+   "d": "2026-12-18T03:30:00"
   },
   {
    "st": "live",
@@ -328,8 +328,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-19T03:16:47.434Z",
- "updated": "2026-12-19T03:16:47.434Z",
+ "cricketAt": "2026-12-19T03:33:01.802Z",
+ "updated": "2026-12-19T03:33:01.802Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
