@@ -1,0 +1,23 @@
+{
+ "key": "ft:cricket:India|Sri Lanka:2026-12-19",
+ "kind": "ft",
+ "caption": "🏏 India won by 9 wkts!\nIndia 314/1 (47.2) · Sri Lanka 311/5 (50)\n3rd ODI · Sri Lanka tour of India\n\nFull scorecard on scoreclub.xyz\n\n#Cricket #CricketLive #India #SriLanka #ScoreClub",
+ "drafted": "2026-12-19T17:19:24.519Z",
+ "expires": "2026-12-20T05:19:24.519Z",
+ "facts": {
+  "head": "India win!",
+  "comp": "3rd ODI · Sri Lanka tour of India",
+  "h": {
+   "name": "India",
+   "score": "314/1",
+   "overs": "47.2 overs"
+  },
+  "a": {
+   "name": "Sri Lanka",
+   "score": "311/5",
+   "overs": "50 overs"
+  },
+  "note": "India won by 9 wkts",
+  "photo": "site photo"
+ }
+}
