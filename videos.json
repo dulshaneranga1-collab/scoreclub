@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:14:12.731Z",
+ "updated": "2026-12-19T05:28:21.982Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -53,6 +53,54 @@
  "items": [
   {
    "sport": "nba",
+   "id": "OWI-9PPQTzY",
+   "title": "EXTENDED: WARRIORS at RAPTORS | FULL GAME HIGHLIGHTS | December 18, 2026",
+   "published": "2026-12-19T04:34:25+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "zNBoqQZ6gXI",
+   "title": "EXTENDED: LAKERS at TIMBERWOLVES | FULL GAME HIGHLIGHTS | December 18, 2026",
+   "published": "2026-12-19T04:33:31+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nhl",
+   "id": "E8yDow2nKbo",
+   "title": "Ducks vs. Wild | NHL Highlights | Dec 18, 2026",
+   "published": "2026-12-19T04:04:21+00:00",
+   "shorts": false,
+   "channel": "NHL"
+  },
+  {
+   "sport": "nba",
+   "id": "tHjn2MHZifU",
+   "title": "CLIPPERS at HEAT | FULL GAME HIGHLIGHTS | December 18, 2026",
+   "published": "2026-12-19T04:03:04+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "XzUtZmJJd64",
+   "title": "KINGS at PELICANS | FULL GAME HIGHLIGHTS | December 18, 2026",
+   "published": "2026-12-19T04:02:27+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
+   "id": "fDm9HPvflnI",
+   "title": "BULLS at SPURS | FULL GAME HIGHLIGHTS | December 18, 2026",
+   "published": "2026-12-19T04:01:43+00:00",
+   "shorts": false,
+   "channel": "NBA"
+  },
+  {
+   "sport": "nba",
    "id": "zdv4bOtKs5w",
    "title": "SUNS at BUCKS | FULL GAME HIGHLIGHTS | December 18, 2026",
    "published": "2026-12-19T03:46:42+00:00",
@@ -92,44 +140,12 @@
    "channel": "NHL"
   },
   {
-   "sport": "nba",
-   "id": "58Fg6Oc-0W0",
-   "title": "MAGIC at NETS | FULL GAME HIGHLIGHTS | December 18, 2026",
-   "published": "2026-12-19T03:25:39+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "WOGOX8_ptj4",
-   "title": "JAZZ at CELTICS | FULL GAME HIGHLIGHTS | December 18, 2026",
-   "published": "2026-12-19T03:24:52+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "qX1Sp_OWk5c",
-   "title": "CAVALIERS at PISTONS | FULL GAME HIGHLIGHTS | December 18, 2026",
-   "published": "2026-12-19T03:19:07+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
    "sport": "nhl",
    "id": "ZaoynPhlJCo",
    "title": "Predators vs. Rangers | NHL Highlights | Dec 18, 2026",
    "published": "2026-12-19T03:15:01+00:00",
    "shorts": false,
    "channel": "NHL"
-  },
-  {
-   "sport": "nba",
-   "id": "swuqokC3rlc",
-   "title": "WARRIORS at RAPTORS | FULL GAME HIGHLIGHTS | December 18, 2026",
-   "published": "2026-12-19T03:09:12+00:00",
-   "shorts": false,
-   "channel": "NBA"
   },
   {
    "sport": "nhl",
@@ -156,100 +172,12 @@
    "channel": "NHL"
   },
   {
-   "sport": "nba",
-   "id": "IjUpicKKg2U",
-   "title": "KNICKS at WIZARDS | FULL GAME HIGHLIGHTS | December 18, 2026",
-   "published": "2026-12-19T02:52:23+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "serie-a",
-   "id": "ShQe0nQjMiY",
-   "title": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-   "published": "2026-12-19T01:44:12+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "nfl",
-   "id": "nfk_CevT4PI",
-   "title": "Lawrence OUT vs. Texans + Game Picks | The NFL Report",
-   "published": "2026-12-19T01:00:07+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "0e7FWbbF81A",
-   "title": "FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
-   "published": "2026-12-19T00:47:47+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "serie-a",
-   "id": "rjvbgT0TY0Q",
-   "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-   "published": "2026-12-18T23:29:07+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
-   "id": "E3Wwx_HwXUk",
-   "title": "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27",
-   "published": "2026-12-18T22:39:59+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "AQIZOXaqyMU",
-   "title": "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga",
-   "published": "2026-12-18T22:39:05+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "BMYuZNj9Omw",
-   "title": "FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
-   "published": "2026-12-18T22:01:48+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "nhl",
-   "id": "9Qn3GxahYtQ",
-   "title": "Joey Daccord & Brandon Bussi | Extended Version | Conversations & Coffee",
-   "published": "2026-12-18T22:00:19+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "kiL80Pjh3bM",
-   "title": "Blackhawks vs. Senators | Global Series Germany | NHL Highlights | Dec 18, 2026",
-   "published": "2026-12-18T21:26:23+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "la-liga",
    "id": "q84l-AEDCBU",
    "title": "REFCAM Atlético de Madrid vs Valencia CF",
    "published": "2026-12-18T21:00:10+00:00",
    "shorts": false,
    "channel": "LALIGA EA SPORTS"
-  },
-  {
-   "sport": "serie-a",
-   "id": "ZFhFniGKsMY",
-   "title": "Game, Set and Match Lazio | FROSINONE-LAZIO | HIGHLIGHTS | Serie A 2026/27",
-   "published": "2026-12-18T20:19:26+00:00",
-   "shorts": false,
-   "channel": "Serie A"
   },
   {
    "sport": "la-liga",
@@ -284,30 +212,6 @@
    "channel": "LALIGA EA SPORTS"
   },
   {
-   "sport": "bundesliga",
-   "id": "AstNzII7lP0",
-   "title": "FC Energie Cottbus vs. Holstein Kiel | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-18T19:48:31+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "eeejeUY5EuY",
-   "title": "1. FC Nürnberg vs. VFL Osnabrück | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-18T19:45:47+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "nfl",
-   "id": "Xqww-zn02uw",
-   "title": "Full Week 15 Game Previews | 2026 Season",
-   "published": "2026-12-18T19:01:24+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
    "sport": "f1",
    "id": "1_QDZU_scos",
    "title": "The Most Dramatic Moments Of The 2026 F1 Season",
@@ -316,52 +220,12 @@
    "channel": "FORMULA 1"
   },
   {
-   "sport": "champions-league",
-   "id": "df8djUaO9As",
-   "title": "BEST Goals Conference League Goals Scored In Matchday 6 | Highlights",
-   "published": "2026-12-18T16:00:19+00:00",
-   "shorts": false,
-   "channel": "UEFA"
-  },
-  {
-   "sport": "nfl",
-   "id": "CNnXinZ65n8",
-   "title": "Brady vs. Mahomes Shootout! (Chiefs vs. Patriots Week 6 2018) | Throwback Game of the Week",
-   "published": "2026-12-18T16:00:17+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "champions-league",
-   "id": "FmseRCFRBlg",
-   "title": "All The Action From The Women's Champions League League Phase 2026/27!",
-   "published": "2026-12-18T13:06:55+00:00",
-   "shorts": false,
-   "channel": "UEFA"
-  },
-  {
    "sport": "premier-league",
    "id": "jo5GGqjGCL0",
    "title": "Arsenal Fans Had NO IDEA What Was Coming... | Arsenal v Man Utd 2023/24",
    "published": "2026-12-18T13:00:25+00:00",
    "shorts": false,
    "channel": "Premier League"
-  },
-  {
-   "sport": "ufc",
-   "id": "s-iRdoPHUJs",
-   "title": "The Most INSANE UFC Commentary Moments of 2026 🤯",
-   "published": "2026-12-18T12:45:06+00:00",
-   "shorts": false,
-   "channel": "UFC"
-  },
-  {
-   "sport": "serie-a",
-   "id": "SH1_GFBacjg",
-   "title": "ATALANTA-NAPOLI 2-1 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
-   "published": "2026-12-18T12:00:36+00:00",
-   "shorts": false,
-   "channel": "Serie A"
   },
   {
    "sport": "premier-league",
@@ -380,46 +244,6 @@
    "channel": "Premier League"
   },
   {
-   "sport": "serie-a",
-   "id": "hpuBq8z41mc",
-   "title": "🔴 PRE-MATCH LIVE | ROMA-JUVENTUS | Serie A Enilive 2026/27",
-   "published": "2026-12-18T10:46:13+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
-   "id": "eZ1etjTQJQ0",
-   "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
-   "published": "2026-12-18T08:00:07+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "nfl",
-   "id": "5XX79Hb9AQQ",
-   "title": "Brock Purdy Every Throw & Run | Week 15",
-   "published": "2026-12-18T04:45:23+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "I7XjR4jjWFE",
-   "title": "San Francisco 49ers vs Los Angeles Chargers Highlights | 2026 NFL Season Week 15",
-   "published": "2026-12-18T04:38:44+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "champions-league",
-   "id": "a6gkzAd_fOA",
-   "title": "EVERY Women's Champions League Goal From Matchday 6 | Highlights",
-   "published": "2026-12-17T18:00:16+00:00",
-   "shorts": false,
-   "channel": "UEFA"
-  },
-  {
    "sport": "premier-league",
    "id": "GciRepPEz6I",
    "title": "How To Bolster Your BENCH! | FPL Podcast 2026/7",
@@ -428,36 +252,12 @@
    "channel": "Premier League"
   },
   {
-   "sport": "ligue-1",
-   "id": "Q-4ky_6oQW0",
-   "title": "SOUS TOUS LES ANGLES : \"VÉRITÉ\" | OL-OM (1-2)",
-   "published": "2026-12-17T16:00:33+00:00",
-   "shorts": false,
-   "channel": "Ligue 1 McDonald’s"
-  },
-  {
    "sport": "premier-league",
    "id": "8pfseRCzcMY",
    "title": "Issa Diop Picks His Premier League XI + Names TOUGHEST Opponent",
    "published": "2026-12-17T14:01:34+00:00",
    "shorts": false,
    "channel": "Premier League"
-  },
-  {
-   "sport": "serie-a",
-   "id": "hZzde4JYtrI",
-   "title": "ROMA-JUVENTUS 3-3 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
-   "published": "2026-12-17T14:00:07+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "ufc",
-   "id": "TR0BN2PFxTA",
-   "title": "Anderson Silva vs Daniel Cormier | FULL FIGHT",
-   "published": "2026-12-17T12:45:19+00:00",
-   "shorts": false,
-   "channel": "UFC"
   },
   {
    "sport": "premier-league",
@@ -476,52 +276,12 @@
    "channel": "FORMULA 1"
   },
   {
-   "sport": "ligue-1",
-   "id": "nAsgn17DTrU",
-   "title": "INTENSITÉ, EXIGENCE, TRAVAIL : DANS LA MÉTHODE VALÉRIEN ISMAËL | INSIDE EXCLUSIF",
-   "published": "2026-12-16T16:00:39+00:00",
-   "shorts": false,
-   "channel": "Ligue 1 McDonald’s"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "Ov0KE9pH-3A",
-   "title": "LIVE 🔴 RB Leipzig vs. Borussia Dortmund | Matchday 14 - Bundesliga 2026/27",
-   "published": "2026-12-16T15:46:23+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "FihSRn7Vw3w",
-   "title": "LIVE 🔴 SV Darmstadt 98 vs. SpVgg Greuther Fürth | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:29+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "cOJnFcp9JZA",
-   "title": "LIVE 🔴 Hannover 96 vs. 1. FC Kaiserslautern | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:27+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
    "sport": "premier-league",
    "id": "vqIV75vENHA",
    "title": "Liverpool Win The Title In Style! | Liverpool v Tottenham Hotspur 2024/25",
    "published": "2026-12-16T11:00:17+00:00",
    "shorts": false,
    "channel": "Premier League"
-  },
-  {
-   "sport": "champions-league",
-   "id": "fJR1ThiEWpY",
-   "title": "Can Kevin De Bruyne Recognise These ICONIC Champions League Goals?",
-   "published": "2026-12-15T17:00:29+00:00",
-   "shorts": false,
-   "channel": "UEFA"
   },
   {
    "sport": "f1",
@@ -556,68 +316,12 @@
    "channel": "FORMULA 1"
   },
   {
-   "sport": "ufc",
-   "id": "0zwSyGgYq3o",
-   "title": "GREATEST KNOCKOUTS From 2026! 🧨",
-   "published": "2026-12-14T12:45:13+00:00",
-   "shorts": false,
-   "channel": "UFC"
-  },
-  {
    "sport": "f1",
    "id": "-IQaTiYfF54",
    "title": "F1 2026 Season Montage",
    "published": "2026-12-13T17:00:24+00:00",
    "shorts": false,
    "channel": "FORMULA 1"
-  },
-  {
-   "sport": "ufc",
-   "id": "7ukvYGf5Mrg",
-   "title": "Joshua Van vs Manel Kape 🚨 | Full Fight Marathon",
-   "published": "2026-12-13T12:45:37+00:00",
-   "shorts": false,
-   "channel": "UFC"
-  },
-  {
-   "sport": "ufc",
-   "id": "pHVRhVoY1UI",
-   "title": "Diego Lopes Post-Fight Press Conference | UFC 335",
-   "published": "2026-12-13T07:30:13+00:00",
-   "shorts": false,
-   "channel": "UFC"
-  },
-  {
-   "sport": "ufc",
-   "id": "6TRD7O1v3jw",
-   "title": "UFC 335: Post-Fight Press Conference",
-   "published": "2026-12-13T07:21:38+00:00",
-   "shorts": false,
-   "channel": "UFC"
-  },
-  {
-   "sport": "ufc",
-   "id": "NxKqObVEdVI",
-   "title": "Alex Pereira Post-Fight Press Conference | UFC 335",
-   "published": "2026-12-13T06:50:56+00:00",
-   "shorts": false,
-   "channel": "UFC"
-  },
-  {
-   "sport": "ufc",
-   "id": "0CXvii0RxFY",
-   "title": "Dana White Post-Fight Press Conference | UFC 335",
-   "published": "2026-12-13T06:37:23+00:00",
-   "shorts": false,
-   "channel": "UFC"
-  },
-  {
-   "sport": "cricket",
-   "id": "f3rc1D1H7fs",
-   "title": "Six teams want it, but only one will wear it 🥼The #ChampionsTrophy jacket by Anamika Khanna 🙌",
-   "published": "2026-12-04T05:16:39+00:00",
-   "shorts": false,
-   "channel": "ICC"
   }
  ]
 }
