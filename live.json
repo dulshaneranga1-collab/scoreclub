@@ -1,5 +1,26 @@
 {
- "football": [],
+ "football": [
+  {
+   "key": "bundesliga",
+   "st": "done",
+   "h": "Bayern",
+   "a": "Bremen",
+   "hs": 2,
+   "as": 0,
+   "t": "Full time",
+   "utc": "2026-12-18T19:30:00Z"
+  },
+  {
+   "key": "serie-a",
+   "st": "done",
+   "h": "Lecce",
+   "a": "Inter",
+   "hs": 1,
+   "as": 5,
+   "t": "Full time",
+   "utc": "2026-12-18T19:45:00Z"
+  }
+ ],
  "fcomps": [
   "premier-league",
   "champions-league",
@@ -8,7 +29,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T14:05:15.022Z",
+ "footballAt": "2026-12-19T14:10:11.098Z",
  "cricket": [
   {
    "st": "live",
@@ -540,7 +561,7 @@
   }
  ],
  "cricketAt": "2026-12-19T14:05:15.022Z",
- "updated": "2026-12-19T14:05:15.022Z",
+ "updated": "2026-12-19T14:10:11.098Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
