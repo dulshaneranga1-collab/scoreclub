@@ -39,40 +39,18 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T04:25:32.071Z",
+ "footballAt": "2026-12-19T04:42:10.570Z",
  "cricket": [
   {
    "st": "live",
-   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Mpumalanga Rhinos",
-   "a": "Limpopo",
+   "comp": "3rd Match · Thailand T20I Tri-Series",
+   "h": "Philippines",
+   "a": "Singapore",
    "hs": "",
-   "as": "426/8 (103)",
-   "note": "Day 1: Stumps - Limpopo opt to bat",
+   "as": "",
+   "note": "Singapore opt to bat",
    "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Northern Cape",
-   "a": "KwaZulu-Natal Inland Tuskers",
-   "hs": "175/10 (64.5)",
-   "as": "109/1 (33)",
-   "note": "Day 1: Stumps - KwaZulu-Natal Inland Tuskers trail by 66 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Border",
-   "a": "Eastern Storm",
-   "hs": "249/10 (76.4)",
-   "as": "19/0 (4)",
-   "note": "Day 1: Stumps - Eastern Storm trail by 230 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
+   "d": "2026-12-19T02:30:00"
   },
   {
    "st": "done",
@@ -95,6 +73,17 @@
    "note": "Singapore won by 2 runs",
    "t": "Result",
    "d": "2026-12-18T02:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Eliminator · Bhutan T20I Tri-Series",
+   "h": "Maldives",
+   "a": "Bhutan",
+   "hs": "",
+   "as": "",
+   "note": "Maldives opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
   },
   {
    "st": "done",
@@ -128,6 +117,160 @@
    "note": "Bhutan won by 5 wkts",
    "t": "Result",
    "d": "2026-12-18T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Gujarat",
+   "a": "Hyderabad",
+   "hs": "54/1 (8)",
+   "as": "",
+   "note": "Gujarat opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Jammu and Kashmir",
+   "a": "Haryana",
+   "hs": "62/0 (10.4)",
+   "as": "",
+   "note": "Haryana opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Saurashtra",
+   "a": "Services",
+   "hs": "52/1 (9)",
+   "as": "",
+   "note": "Services opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Andhra",
+   "a": "Bihar",
+   "hs": "78/1 (12)",
+   "as": "",
+   "note": "Bihar opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Uttarakhand",
+   "a": "Vidarbha",
+   "hs": "56/1 (12)",
+   "as": "",
+   "note": "Vidarbha opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Railways",
+   "a": "Baroda",
+   "hs": "",
+   "as": "45/0 (12)",
+   "note": "Baroda opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Tamil Nadu",
+   "a": "Madhya Pradesh",
+   "hs": "49/3 (12)",
+   "as": "",
+   "note": "Madhya Pradesh opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Mumbai",
+   "a": "Jharkhand",
+   "hs": "",
+   "as": "47/1 (12)",
+   "note": "Mumbai opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Chandigarh",
+   "a": "Goa",
+   "hs": "",
+   "as": "38/2 (11)",
+   "note": "Goa opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Bengal",
+   "a": "Odisha",
+   "hs": "91/0 (14)",
+   "as": "",
+   "note": "Odisha opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Tripura",
+   "a": "Kerala",
+   "hs": "",
+   "as": "44/2 (14)",
+   "note": "Kerala opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Karnataka",
+   "a": "Assam",
+   "hs": "",
+   "as": "86/3 (13.5)",
+   "note": "Karnataka opt to bowl",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Puducherry",
+   "a": "Uttar Pradesh",
+   "hs": "",
+   "as": "66/1 (14)",
+   "note": "Uttar Pradesh opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Delhi",
+   "a": "Rajasthan",
+   "hs": "47/0 (7)",
+   "as": "",
+   "note": "Delhi opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
   },
   {
    "st": "done",
@@ -425,10 +568,43 @@
    "note": "Melbourne Stars won by 5 wkts",
    "t": "Result",
    "d": "2026-12-18T08:15:00"
+  },
+  {
+   "st": "live",
+   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Mpumalanga Rhinos",
+   "a": "Limpopo",
+   "hs": "",
+   "as": "426/8 (103)",
+   "note": "Day 1: Stumps - Limpopo opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Northern Cape",
+   "a": "KwaZulu-Natal Inland Tuskers",
+   "hs": "175/10 (64.5)",
+   "as": "109/1 (33)",
+   "note": "Day 1: Stumps - KwaZulu-Natal Inland Tuskers trail by 66 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Border",
+   "a": "Eastern Storm",
+   "hs": "249/10 (76.4)",
+   "as": "19/0 (4)",
+   "note": "Day 1: Stumps - Eastern Storm trail by 230 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-19T04:25:32.071Z",
- "updated": "2026-12-19T04:25:32.071Z",
+ "cricketAt": "2026-12-19T04:42:10.570Z",
+ "updated": "2026-12-19T04:42:10.570Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
