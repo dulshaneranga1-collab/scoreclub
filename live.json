@@ -39,8 +39,63 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T10:33:15.750Z",
+ "footballAt": "2026-12-19T10:49:57.588Z",
  "cricket": [
+  {
+   "st": "done",
+   "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Puducherry",
+   "a": "Uttar Pradesh",
+   "hs": "180/10 (29.2)",
+   "as": "359/5 (50)",
+   "note": "Uttar Pradesh won by 179 runs",
+   "t": "Result",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Delhi",
+   "a": "Rajasthan",
+   "hs": "376/9 (50)",
+   "as": "235/4 (37)",
+   "note": "Rajasthan need 142 runs in 78 balls",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Himachal Pradesh",
+   "a": "Chhattisgarh",
+   "hs": "194/7 (41.5)",
+   "as": "309/7 (50)",
+   "note": "Himachal Pradesh need 116 runs in 49 balls",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Punjab",
+   "a": "Maharashtra",
+   "hs": "239/4 (39.4)",
+   "as": "314/8 (50)",
+   "note": "Punjab need 76 runs in 62 balls",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "Semi Final 2 (A1 v B2) · ACC Womens U19 Asia Cup 2026",
+   "h": "India Women U19",
+   "a": "Bangladesh Women U19",
+   "hs": "141/4 (20)",
+   "as": "86/10 (17.3)",
+   "note": "India Women U19 won by 55 runs",
+   "t": "Result",
+   "d": "2026-12-18T09:00:00"
+  },
   {
    "st": "live",
    "comp": "4th Match · Thailand T20I Tri-Series",
@@ -238,50 +293,6 @@
    "note": "Karnataka need 34 runs in 45 balls",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Delhi",
-   "a": "Rajasthan",
-   "hs": "376/9 (50)",
-   "as": "104/1 (20)",
-   "note": "Rajasthan need 273 runs",
-   "t": "LIVE",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Himachal Pradesh",
-   "a": "Chhattisgarh",
-   "hs": "82/2 (19)",
-   "as": "309/7 (50)",
-   "note": "Himachal Pradesh need 228 runs",
-   "t": "LIVE",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Punjab",
-   "a": "Maharashtra",
-   "hs": "105/3 (18)",
-   "as": "314/8 (50)",
-   "note": "Punjab need 210 runs",
-   "t": "LIVE",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "Semi Final 2 (A1 v B2) · ACC Womens U19 Asia Cup 2026",
-   "h": "India Women U19",
-   "a": "Bangladesh Women U19",
-   "hs": "141/4 (20)",
-   "as": "86/10 (17.3)",
-   "note": "India Women U19 won by 55 runs",
-   "t": "Result",
-   "d": "2026-12-18T09:00:00"
   },
   {
    "st": "live",
@@ -537,8 +548,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-19T10:33:15.750Z",
- "updated": "2026-12-19T10:33:15.750Z",
+ "cricketAt": "2026-12-19T10:49:57.588Z",
+ "updated": "2026-12-19T10:49:57.588Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
