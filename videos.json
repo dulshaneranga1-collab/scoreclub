@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:46:35.292Z",
+ "updated": "2026-12-19T16:00:41.766Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -253,25 +253,9 @@
   },
   {
    "sport": "la-liga",
-   "id": "XKwd7-tia2w",
-   "title": "FC BARCELONA vs REAL SOCIEDAD | RUEDA DE PRENSA",
-   "published": "2026-12-18T20:02:53+00:00",
-   "shorts": false,
-   "channel": "LALIGA EA SPORTS"
-  },
-  {
-   "sport": "la-liga",
-   "id": "66uuLJw6DZA",
-   "title": "CA OSASUNA vs VILLARREAL CF | RUEDA DE PRENSA",
-   "published": "2026-12-18T20:00:51+00:00",
-   "shorts": false,
-   "channel": "LALIGA EA SPORTS"
-  },
-  {
-   "sport": "la-liga",
-   "id": "Da3JQ7Zf2iI",
-   "title": "VALENCIA CF vs RCD ESPANYOL | RUEDA DE PRENSA",
-   "published": "2026-12-18T19:58:18+00:00",
+   "id": "JLFt0YQ0OfQ",
+   "title": "SEVILLA FC vs R. RACING CLUB | RUEDA DE PRENSA",
+   "published": "2026-12-18T19:55:59+00:00",
    "shorts": false,
    "channel": "LALIGA EA SPORTS"
   },
@@ -368,14 +352,6 @@
    "id": "5XX79Hb9AQQ",
    "title": "Brock Purdy Every Throw & Run | Week 15",
    "published": "2026-12-18T04:45:23+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "I7XjR4jjWFE",
-   "title": "San Francisco 49ers vs Los Angeles Chargers Highlights | 2026 NFL Season Week 15",
-   "published": "2026-12-18T04:38:44+00:00",
    "shorts": false,
    "channel": "NFL"
   },
