@@ -29,74 +29,8 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T14:41:36.995Z",
+ "footballAt": "2026-12-19T14:57:54.667Z",
  "cricket": [
-  {
-   "st": "live",
-   "comp": "Only unofficial Test · England A Women tour of India 2026",
-   "h": "India A Women",
-   "a": "England A Women",
-   "hs": "166/6 (38)",
-   "as": "171/10 (57.2)",
-   "note": "Day 1: Stumps - India A Women trail by 5 runs",
-   "t": "LIVE",
-   "d": "2026-12-19T04:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "2nd Test · New Zealand tour of Australia",
-   "h": "Australia",
-   "a": "New Zealand",
-   "hs": "363/10 (116.5)",
-   "as": "384/10 (131.3) & 25/0 (9)",
-   "note": "Day 3: Stumps - New Zealand lead by 46 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T00:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "6th Match · Big Bash League 2026-27",
-   "h": "Sydney Thunder",
-   "a": "Sydney Sixers",
-   "hs": "163/6 (17)",
-   "as": "163/7 (17)",
-   "note": "Sydney Thunder won by 5 runs (DLS method), 17 Overs game due to rain, target 169",
-   "t": "Result",
-   "d": "2026-12-19T08:15:00"
-  },
-  {
-   "st": "live",
-   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Mpumalanga Rhinos",
-   "a": "Limpopo",
-   "hs": "151/10 (50)",
-   "as": "452/9 (106.3) & 119/2 (47)",
-   "note": "Day 2: Stumps - Mpumalanga Rhinos trail by 182 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Northern Cape",
-   "a": "KwaZulu-Natal Inland Tuskers",
-   "hs": "175/10 (64.5)",
-   "as": "240/8 (82.3)",
-   "note": "Day 2: Stumps - KwaZulu-Natal Inland Tuskers lead by 65 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Border",
-   "a": "Eastern Storm",
-   "hs": "249/10 (76.4) & 107/4 (38)",
-   "as": "203/10 (60)",
-   "note": "Day 2: Stumps - Border lead by 153 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
   {
    "st": "done",
    "comp": "4th Match · Thailand T20I Tri-Series",
@@ -536,10 +470,76 @@
    "note": "Gulf Giants won by 50 runs",
    "t": "Result",
    "d": "2026-12-18T14:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Only unofficial Test · England A Women tour of India 2026",
+   "h": "India A Women",
+   "a": "England A Women",
+   "hs": "166/6 (38)",
+   "as": "171/10 (57.2)",
+   "note": "Day 1: Stumps - India A Women trail by 5 runs",
+   "t": "LIVE",
+   "d": "2026-12-19T04:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "2nd Test · New Zealand tour of Australia",
+   "h": "Australia",
+   "a": "New Zealand",
+   "hs": "363/10 (116.5)",
+   "as": "384/10 (131.3) & 25/0 (9)",
+   "note": "Day 3: Stumps - New Zealand lead by 46 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T00:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "6th Match · Big Bash League 2026-27",
+   "h": "Sydney Thunder",
+   "a": "Sydney Sixers",
+   "hs": "163/6 (17)",
+   "as": "163/7 (17)",
+   "note": "Sydney Thunder won by 5 runs (DLS method), 17 Overs game due to rain, target 169",
+   "t": "Result",
+   "d": "2026-12-19T08:15:00"
+  },
+  {
+   "st": "live",
+   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Mpumalanga Rhinos",
+   "a": "Limpopo",
+   "hs": "151/10 (50)",
+   "as": "452/9 (106.3) & 119/2 (47)",
+   "note": "Day 2: Stumps - Mpumalanga Rhinos trail by 182 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Northern Cape",
+   "a": "KwaZulu-Natal Inland Tuskers",
+   "hs": "175/10 (64.5)",
+   "as": "240/8 (82.3)",
+   "note": "Day 2: Stumps - KwaZulu-Natal Inland Tuskers lead by 65 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Border",
+   "a": "Eastern Storm",
+   "hs": "249/10 (76.4) & 107/4 (38)",
+   "as": "203/10 (60)",
+   "note": "Day 2: Stumps - Border lead by 153 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-19T14:41:36.995Z",
- "updated": "2026-12-19T14:41:36.995Z",
+ "cricketAt": "2026-12-19T14:57:54.667Z",
+ "updated": "2026-12-19T14:57:54.667Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
