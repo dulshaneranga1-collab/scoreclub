@@ -39,8 +39,52 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T06:10:44.288Z",
+ "footballAt": "2026-12-19T06:27:19.406Z",
  "cricket": [
+  {
+   "st": "live",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Himachal Pradesh",
+   "a": "Chhattisgarh",
+   "hs": "",
+   "as": "211/5 (41.5)",
+   "note": "Chhattisgarh opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Punjab",
+   "a": "Maharashtra",
+   "hs": "",
+   "as": "223/3 (39.5)",
+   "note": "Maharashtra opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "Semi Final 2 (A1 v B2) · ACC Womens U19 Asia Cup 2026",
+   "h": "India Women U19",
+   "a": "Bangladesh Women U19",
+   "hs": "141/4 (20)",
+   "as": "86/10 (17.3)",
+   "note": "India Women U19 won by 55 runs",
+   "t": "Result",
+   "d": "2026-12-18T09:00:00"
+  },
+  {
+   "st": "done",
+   "comp": "Semi Final 1 (B1 v A2) · ACC Womens U19 Asia Cup 2026",
+   "h": "Sri Lanka Women U19",
+   "a": "Pakistan Women U19",
+   "hs": "87/4 (13.3)",
+   "as": "83/8 (20)",
+   "note": "Sri Lanka Women U19 won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-18T04:30:00"
+  },
   {
    "st": "live",
    "comp": "3rd Match · Thailand T20I Tri-Series",
@@ -271,50 +315,6 @@
    "note": "Delhi opt to bat",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Himachal Pradesh",
-   "a": "Chhattisgarh",
-   "hs": "",
-   "as": "84/3 (19)",
-   "note": "Chhattisgarh opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Punjab",
-   "a": "Maharashtra",
-   "hs": "",
-   "as": "89/1 (14)",
-   "note": "Maharashtra opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "Semi Final 2 (A1 v B2) · ACC Womens U19 Asia Cup 2026",
-   "h": "India Women U19",
-   "a": "Bangladesh Women U19",
-   "hs": "141/4 (20)",
-   "as": "86/10 (17.3)",
-   "note": "India Women U19 won by 55 runs",
-   "t": "Result",
-   "d": "2026-12-18T09:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "Semi Final 1 (B1 v A2) · ACC Womens U19 Asia Cup 2026",
-   "h": "Sri Lanka Women U19",
-   "a": "Pakistan Women U19",
-   "hs": "87/4 (13.3)",
-   "as": "83/8 (20)",
-   "note": "Sri Lanka Women U19 won by 6 wkts",
-   "t": "Result",
-   "d": "2026-12-18T04:30:00"
   },
   {
    "st": "done",
@@ -570,8 +570,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-19T06:10:44.288Z",
- "updated": "2026-12-19T06:10:44.288Z",
+ "cricketAt": "2026-12-19T06:27:19.406Z",
+ "updated": "2026-12-19T06:27:19.406Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
