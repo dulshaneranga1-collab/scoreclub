@@ -1,0 +1,22 @@
+{
+ "key": "brk:cricket:Sydney Sixers|Sydney Thunder:2026-12-19",
+ "kind": "brk",
+ "caption": "🏏 Innings break: Sydney Thunder post 163/6 in 17 overs.\nSydney Sixers need 164 to win. Can Sydney Thunder defend it?\n\nFollow the chase live on scoreclub.xyz\n\n#Cricket #CricketLive #SydneyThunder #SydneySixers #ScoreClub",
+ "drafted": "2026-12-19T10:16:37.463Z",
+ "expires": "2026-12-19T11:26:37.463Z",
+ "facts": {
+  "head": "Target 164",
+  "comp": "6th Match · Big Bash League 2026-27",
+  "h": {
+   "name": "Sydney Thunder",
+   "score": "163/6",
+   "overs": "17 overs"
+  },
+  "a": {
+   "name": "Sydney Sixers",
+   "score": "Yet to bat"
+  },
+  "note": "Sydney Sixers need 164 to win. Can Sydney Thunder defend it?",
+  "photo": "site photo"
+ }
+}
