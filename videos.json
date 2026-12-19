@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:36:50.047Z",
+ "updated": "2026-12-19T02:50:52.270Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -52,6 +52,14 @@
  },
  "items": [
   {
+   "sport": "serie-a",
+   "id": "ShQe0nQjMiY",
+   "title": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+   "published": "2026-12-19T01:44:12+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
    "sport": "nfl",
    "id": "nfk_CevT4PI",
    "title": "Lawrence OUT vs. Texans + Game Picks | The NFL Report",
@@ -72,14 +80,6 @@
    "id": "rjvbgT0TY0Q",
    "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
    "published": "2026-12-18T23:29:07+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
-   "id": "ShQe0nQjMiY",
-   "title": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-   "published": "2026-12-18T22:52:52+00:00",
    "shorts": false,
    "channel": "Serie A"
   },
@@ -292,36 +292,12 @@
    "channel": "Serie A"
   },
   {
-   "sport": "nba",
-   "id": "20E9hAYuiAs",
-   "title": "NBA's Nightly Recap | December 17, 2026",
-   "published": "2026-12-18T07:06:38+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
-   "sport": "nba",
-   "id": "pRJl6xgDU8E",
-   "title": "NBA's Top 10 Plays of the Night | December 17, 2026",
-   "published": "2026-12-18T05:46:01+00:00",
-   "shorts": false,
-   "channel": "NBA"
-  },
-  {
    "sport": "nhl",
    "id": "OFSK1zNsDn0",
    "title": "Hurricanes vs. Mammoth | NHL Highlights | Dec 17, 2026",
    "published": "2026-12-18T05:03:30+00:00",
    "shorts": false,
    "channel": "NHL"
-  },
-  {
-   "sport": "nba",
-   "id": "yVY2lZrBmAA",
-   "title": "Nickeil Alexander-Walker Went Off for 32 PTS & 5 3PM | December 17, 2026",
-   "published": "2026-12-18T04:52:02+00:00",
-   "shorts": false,
-   "channel": "NBA"
   },
   {
    "sport": "nfl",
@@ -336,14 +312,6 @@
    "id": "I7XjR4jjWFE",
    "title": "San Francisco 49ers vs Los Angeles Chargers Highlights | 2026 NFL Season Week 15",
    "published": "2026-12-18T04:38:44+00:00",
-   "shorts": false,
-   "channel": "NFL"
-  },
-  {
-   "sport": "nfl",
-   "id": "5ZAbXQCKSV8",
-   "title": "That was insane!! FG block by Avery Smith and Donte Jackson with the scoop and score",
-   "published": "2026-12-18T04:31:34+00:00",
    "shorts": false,
    "channel": "NFL"
   },
