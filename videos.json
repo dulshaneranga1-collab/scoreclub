@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:29:13.733Z",
+ "updated": "2026-12-19T10:43:33.306Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,14 @@
   }
  },
  "items": [
+  {
+   "sport": "premier-league",
+   "id": "tTHvqP0wGmw",
+   "title": "FPL Deadline Countdown | Last-Minute Advice | GW16",
+   "published": "2026-12-19T10:05:27+00:00",
+   "shorts": false,
+   "channel": "Premier League"
+  },
   {
    "sport": "nba",
    "id": "28lMiMcuZ1E",
@@ -364,14 +372,6 @@
    "channel": "Premier League"
   },
   {
-   "sport": "premier-league",
-   "id": "tTHvqP0wGmw",
-   "title": "FPL Deadline Countdown | Last-Minute Advice | GW16",
-   "published": "2026-12-18T10:56:28+00:00",
-   "shorts": false,
-   "channel": "Premier League"
-  },
-  {
    "sport": "serie-a",
    "id": "hpuBq8z41mc",
    "title": "🔴 PRE-MATCH LIVE | ROMA-JUVENTUS | Serie A Enilive 2026/27",
@@ -498,14 +498,6 @@
    "published": "2026-12-16T13:28:27+00:00",
    "shorts": false,
    "channel": "Bundesliga"
-  },
-  {
-   "sport": "premier-league",
-   "id": "vqIV75vENHA",
-   "title": "Liverpool Win The Title In Style! | Liverpool v Tottenham Hotspur 2024/25",
-   "published": "2026-12-16T11:00:17+00:00",
-   "shorts": false,
-   "channel": "Premier League"
   },
   {
    "sport": "champions-league",
