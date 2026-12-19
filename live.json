@@ -1,16 +1,6 @@
 {
  "football": [
   {
-   "key": "serie-a",
-   "st": "done",
-   "h": "Frosinone",
-   "a": "Lazio",
-   "hs": 2,
-   "as": 6,
-   "t": "Full time",
-   "utc": "2026-12-18T17:30:00Z"
-  },
-  {
    "key": "bundesliga",
    "st": "done",
    "h": "Bayern",
@@ -39,7 +29,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T13:28:49.055Z",
+ "footballAt": "2026-12-19T13:33:48.511Z",
  "cricket": [
   {
    "st": "done",
@@ -571,7 +561,7 @@
   }
  ],
  "cricketAt": "2026-12-19T13:28:49.055Z",
- "updated": "2026-12-19T13:28:49.055Z",
+ "updated": "2026-12-19T13:33:48.511Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
