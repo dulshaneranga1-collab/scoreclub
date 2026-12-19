@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:07:08.172Z",
+ "updated": "2026-12-19T13:22:20.978Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,22 @@
   }
  },
  "items": [
+  {
+   "sport": "f1",
+   "id": "eFeqpSTpNCA",
+   "title": "The Best Moves Of The 2026 F3 Season!",
+   "published": "2026-12-19T13:00:34+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
+  {
+   "sport": "champions-league",
+   "id": "RqGNf4zBkXY",
+   "title": "Best Conference League Saves From Matchday 6 | Highlights",
+   "published": "2026-12-19T12:00:25+00:00",
+   "shorts": false,
+   "channel": "UEFA"
+  },
   {
    "sport": "premier-league",
    "id": "tTHvqP0wGmw",
@@ -168,14 +184,6 @@
    "id": "ZaoynPhlJCo",
    "title": "Predators vs. Rangers | NHL Highlights | Dec 18, 2026",
    "published": "2026-12-19T03:15:01+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "IpN0to4ftjE",
-   "title": "Kraken vs. Penguins | NHL Highlights | Dec 18, 2026",
-   "published": "2026-12-19T03:08:50+00:00",
    "shorts": false,
    "channel": "NHL"
   },
@@ -477,25 +485,25 @@
   },
   {
    "sport": "bundesliga",
-   "id": "Ov0KE9pH-3A",
-   "title": "LIVE 🔴 RB Leipzig vs. Borussia Dortmund | Matchday 14 - Bundesliga 2026/27",
-   "published": "2026-12-16T15:46:23+00:00",
+   "id": "HB0yuAbBXCk",
+   "title": "LIVE 🔴 Karlsruher SC vs. SG Dynamo Dresden | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:19+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
   {
    "sport": "bundesliga",
-   "id": "FihSRn7Vw3w",
-   "title": "LIVE 🔴 SV Darmstadt 98 vs. SpVgg Greuther Fürth | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:29+00:00",
+   "id": "UHNCqZe2Gj8",
+   "title": "LIVE 🔴 FC St. Pauli vs. Hertha BSC | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:16+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
   {
    "sport": "bundesliga",
-   "id": "cOJnFcp9JZA",
-   "title": "LIVE 🔴 Hannover 96 vs. 1. FC Kaiserslautern | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:27+00:00",
+   "id": "3v8NJEP_74A",
+   "title": "LIVE 🔴 VfL Wolfsburg vs. DSC Arminia Bielefeld | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-16T13:28:14+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
@@ -546,14 +554,6 @@
    "published": "2026-12-14T12:45:13+00:00",
    "shorts": false,
    "channel": "UFC"
-  },
-  {
-   "sport": "f1",
-   "id": "-IQaTiYfF54",
-   "title": "F1 2026 Season Montage",
-   "published": "2026-12-13T17:00:24+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
   },
   {
    "sport": "ufc",
