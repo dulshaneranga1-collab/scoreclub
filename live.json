@@ -8,8 +8,52 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T16:26:50.669Z",
+ "footballAt": "2026-12-19T16:43:09.877Z",
  "cricket": [
+  {
+   "st": "done",
+   "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Puducherry",
+   "a": "Uttar Pradesh",
+   "hs": "180/10 (29.2)",
+   "as": "359/5 (50)",
+   "note": "Uttar Pradesh won by 179 runs",
+   "t": "Result",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Delhi",
+   "a": "Rajasthan",
+   "hs": "376/9 (50)",
+   "as": "310/10 (47.5)",
+   "note": "Delhi won by 66 runs",
+   "t": "Result",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Himachal Pradesh",
+   "a": "Chhattisgarh",
+   "hs": "244/9 (50)",
+   "as": "309/7 (50)",
+   "note": "Chhattisgarh won by 65 runs",
+   "t": "Result",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Punjab",
+   "a": "Maharashtra",
+   "hs": "315/5 (48.1)",
+   "as": "314/8 (50)",
+   "note": "Punjab won by 5 wkts",
+   "t": "Result",
+   "d": "2026-12-19T03:30:00"
+  },
   {
    "st": "done",
    "comp": "4th Match · Thailand T20I Tri-Series",
@@ -183,50 +227,6 @@
    "hs": "330/2 (46.3)",
    "as": "327/9 (50)",
    "note": "Karnataka won by 8 wkts",
-   "t": "Result",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Puducherry",
-   "a": "Uttar Pradesh",
-   "hs": "180/10 (29.2)",
-   "as": "359/5 (50)",
-   "note": "Uttar Pradesh won by 179 runs",
-   "t": "Result",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Delhi",
-   "a": "Rajasthan",
-   "hs": "376/9 (50)",
-   "as": "310/10 (47.5)",
-   "note": "Delhi won by 66 runs",
-   "t": "Result",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Himachal Pradesh",
-   "a": "Chhattisgarh",
-   "hs": "244/9 (50)",
-   "as": "309/7 (50)",
-   "note": "Chhattisgarh won by 65 runs",
-   "t": "Result",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Punjab",
-   "a": "Maharashtra",
-   "hs": "315/5 (48.1)",
-   "as": "314/8 (50)",
-   "note": "Punjab won by 5 wkts",
    "t": "Result",
    "d": "2026-12-19T03:30:00"
   },
@@ -495,8 +495,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-19T16:26:50.669Z",
- "updated": "2026-12-19T16:26:50.669Z",
+ "cricketAt": "2026-12-19T16:43:09.877Z",
+ "updated": "2026-12-19T16:43:09.877Z",
  "crestsAt": "2026-12-19T16:26:50.669Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
