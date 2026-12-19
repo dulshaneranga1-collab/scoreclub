@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:59:13.260Z",
+ "updated": "2026-12-19T00:13:13.244Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -53,11 +53,35 @@
  "items": [
   {
    "sport": "serie-a",
+   "id": "rjvbgT0TY0Q",
+   "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+   "published": "2026-12-18T23:29:07+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
+   "id": "ShQe0nQjMiY",
+   "title": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+   "published": "2026-12-18T22:52:52+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
    "id": "E3Wwx_HwXUk",
    "title": "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27",
    "published": "2026-12-18T22:39:59+00:00",
    "shorts": false,
    "channel": "Serie A"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "AQIZOXaqyMU",
+   "title": "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga",
+   "published": "2026-12-18T22:39:05+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
   },
   {
    "sport": "bundesliga",
@@ -78,7 +102,7 @@
   {
    "sport": "nhl",
    "id": "9Qn3GxahYtQ",
-   "title": "Conversations & Coffee: Joey Daccord and Brandon Bussi",
+   "title": "Joey Daccord & Brandon Bussi | Extended Version | Conversations & Coffee",
    "published": "2026-12-18T22:00:19+00:00",
    "shorts": false,
    "channel": "NHL"
@@ -86,7 +110,7 @@
   {
    "sport": "nhl",
    "id": "kiL80Pjh3bM",
-   "title": "Blackhawks vs. Senators | NHL Global Series Highlights | Dec 18, 2026",
+   "title": "Blackhawks vs. Senators | Global Series Germany | NHL Highlights | Dec 18, 2026",
    "published": "2026-12-18T21:26:23+00:00",
    "shorts": false,
    "channel": "NHL"
@@ -98,14 +122,6 @@
    "published": "2026-12-18T21:00:10+00:00",
    "shorts": false,
    "channel": "LALIGA EA SPORTS"
-  },
-  {
-   "sport": "serie-a",
-   "id": "rjvbgT0TY0Q",
-   "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-   "published": "2026-12-18T20:19:57+00:00",
-   "shorts": false,
-   "channel": "Serie A"
   },
   {
    "sport": "serie-a",
@@ -221,14 +237,6 @@
   },
   {
    "sport": "serie-a",
-   "id": "a_rDDLZWOt8",
-   "title": "🔴 PRE-MATCH LIVE | MILAN-COMO | Serie A Enilive 2026/27",
-   "published": "2026-12-18T10:45:09+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
    "id": "eZ1etjTQJQ0",
    "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
    "published": "2026-12-18T08:00:07+00:00",
@@ -322,14 +330,6 @@
    "published": "2026-12-18T03:54:08+00:00",
    "shorts": false,
    "channel": "NBA"
-  },
-  {
-   "sport": "nfl",
-   "id": "IeO0vdqr5i4",
-   "title": "Every Kittle thing is gonna be alright!!",
-   "published": "2026-12-18T02:24:53+00:00",
-   "shorts": false,
-   "channel": "NFL"
   },
   {
    "sport": "champions-league",
@@ -432,14 +432,6 @@
    "id": "cOJnFcp9JZA",
    "title": "LIVE 🔴 Hannover 96 vs. 1. FC Kaiserslautern | Matchday 16 - Bundesliga 2 2026/27",
    "published": "2026-12-16T13:28:27+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "lwkonC8-0Ec",
-   "title": "LIVE 🔴 1. FC Heidenheim 1846 vs. Eintracht Braunschweig | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:24+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
