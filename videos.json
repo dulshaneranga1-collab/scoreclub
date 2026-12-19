@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:00:41.766Z",
+ "updated": "2026-12-19T17:24:22.110Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,30 @@
   }
  },
  "items": [
+  {
+   "sport": "serie-a",
+   "id": "qHqI_EFffkY",
+   "title": "Wild Turnaround In Emilian Derby! | SASSUOLO-PARMA | HIGHLIGHTS | Serie A 2026/27",
+   "published": "2026-12-19T16:54:46+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "qqgTYCGf1Hk",
+   "title": "Leverkusen Run Riot! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | MD 14 – Bundesliga",
+   "published": "2026-12-19T16:44:11+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "f1",
+   "id": "EgJy-s1D194",
+   "title": "The Top Overtakes Of The 2026 F2 Season!",
+   "published": "2026-12-19T16:00:04+00:00",
+   "shorts": false,
+   "channel": "FORMULA 1"
+  },
   {
    "sport": "bundesliga",
    "id": "3v8NJEP_74A",
@@ -188,22 +212,6 @@
    "channel": "NBA"
   },
   {
-   "sport": "nhl",
-   "id": "KCUWuOgZdZ0",
-   "title": "Canadiens vs. Sabres | NHL Highlights | Dec 18, 2026",
-   "published": "2026-12-19T03:35:16+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "PB2I39JSZFc",
-   "title": "Sabres tie it LATE, win it INSTANTLY in OT vs. Canadiens",
-   "published": "2026-12-19T03:28:58+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "serie-a",
    "id": "ShQe0nQjMiY",
    "title": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
@@ -234,14 +242,6 @@
    "published": "2026-12-18T22:39:59+00:00",
    "shorts": false,
    "channel": "Serie A"
-  },
-  {
-   "sport": "la-liga",
-   "id": "q84l-AEDCBU",
-   "title": "REFCAM Atlético de Madrid vs Valencia CF",
-   "published": "2026-12-18T21:00:10+00:00",
-   "shorts": false,
-   "channel": "LALIGA EA SPORTS"
   },
   {
    "sport": "serie-a",
@@ -333,27 +333,11 @@
   },
   {
    "sport": "serie-a",
-   "id": "hpuBq8z41mc",
-   "title": "🔴 PRE-MATCH LIVE | ROMA-JUVENTUS | Serie A Enilive 2026/27",
-   "published": "2026-12-18T10:46:13+00:00",
-   "shorts": false,
-   "channel": "Serie A"
-  },
-  {
-   "sport": "serie-a",
    "id": "eZ1etjTQJQ0",
    "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
    "published": "2026-12-18T08:00:07+00:00",
    "shorts": false,
    "channel": "Serie A"
-  },
-  {
-   "sport": "nfl",
-   "id": "5XX79Hb9AQQ",
-   "title": "Brock Purdy Every Throw & Run | Week 15",
-   "published": "2026-12-18T04:45:23+00:00",
-   "shorts": false,
-   "channel": "NFL"
   },
   {
    "sport": "champions-league",
@@ -429,16 +413,8 @@
   },
   {
    "sport": "bundesliga",
-   "id": "HB0yuAbBXCk",
-   "title": "Karlsruher SC vs. SG Dynamo Dresden | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:19+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
    "id": "e77aUWRS2UI",
-   "title": "LIVE 🔴 SV Elversberg vs. Hamburger SV | Matchday 14 - Bundesliga 2026/27",
+   "title": "SV Elversberg vs. Hamburger SV | Matchday 14 - Bundesliga 2026/27",
    "published": "2026-12-16T13:27:55+00:00",
    "shorts": false,
    "channel": "Bundesliga"
@@ -446,7 +422,7 @@
   {
    "sport": "bundesliga",
    "id": "ktwe9FRPZhg",
-   "title": "LIVE 🔴 1. FSV Mainz 05 vs. 1. FC Köln | Matchday 14 - Bundesliga 2026/27",
+   "title": "1. FSV Mainz 05 vs. 1. FC Köln | Matchday 14 - Bundesliga 2026/27",
    "published": "2026-12-16T13:27:53+00:00",
    "shorts": false,
    "channel": "Bundesliga"
@@ -454,7 +430,7 @@
   {
    "sport": "bundesliga",
    "id": "7WSaTT9tHAU",
-   "title": "LIVE 🔴 FC Augsburg vs. SC Paderborn 07 | Matchday 14 - Bundesliga 2026/27",
+   "title": "FC Augsburg vs. SC Paderborn 07 | Matchday 14 - Bundesliga 2026/27",
    "published": "2026-12-16T13:27:50+00:00",
    "shorts": false,
    "channel": "Bundesliga"
@@ -462,7 +438,7 @@
   {
    "sport": "bundesliga",
    "id": "zuUk9I8os5A",
-   "title": "LIVE 🔴 Bayer 04 Leverkusen vs. Eintracht Frankfurt | Matchday 14 - Bundesliga 2026/27",
+   "title": "Bayer 04 Leverkusen vs. Eintracht Frankfurt | Matchday 14 - Bundesliga 2026/27",
    "published": "2026-12-16T13:27:48+00:00",
    "shorts": false,
    "channel": "Bundesliga"
@@ -488,14 +464,6 @@
    "id": "7WNQ7gfnv6E",
    "title": "Fred Vasseur Departs Ferrari | All Nine Victories As Team Principal",
    "published": "2026-12-14T18:03:44+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "f1",
-   "id": "1hAWuKaGkyI",
-   "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
-   "published": "2026-12-14T14:15:35+00:00",
    "shorts": false,
    "channel": "FORMULA 1"
   },
