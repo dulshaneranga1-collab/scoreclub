@@ -39,62 +39,73 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T12:18:25.946Z",
+ "footballAt": "2026-12-19T12:35:05.930Z",
  "cricket": [
   {
-   "st": "done",
-   "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Puducherry",
-   "a": "Uttar Pradesh",
-   "hs": "180/10 (29.2)",
-   "as": "359/5 (50)",
-   "note": "Uttar Pradesh won by 179 runs",
-   "t": "Result",
-   "d": "2026-12-19T03:30:00"
+   "st": "live",
+   "comp": "95th Match · Group D",
+   "h": "Real Challengers Bengaluru",
+   "a": "Hima Hawks North East",
+   "hs": "",
+   "as": "44/9 (8.4)",
+   "note": "Hima Hawks North East opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T11:30:00"
   },
   {
    "st": "done",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Delhi",
-   "a": "Rajasthan",
-   "hs": "376/9 (50)",
-   "as": "310/10 (47.5)",
-   "note": "Delhi won by 66 runs",
+   "comp": "94th Match · Group D",
+   "h": "Jharkhand Vanguard",
+   "a": "South Zone PDC",
+   "hs": "108/7 (9)",
+   "as": "76/6 (9)",
+   "note": "Jharkhand Vanguard won by 32 runs",
    "t": "Result",
-   "d": "2026-12-19T03:30:00"
+   "d": "2026-12-19T09:30:00"
   },
   {
    "st": "done",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Himachal Pradesh",
-   "a": "Chhattisgarh",
-   "hs": "244/9 (50)",
-   "as": "309/7 (50)",
-   "note": "Chhattisgarh won by 65 runs",
+   "comp": "93rd Match · Group D",
+   "h": "MP Malwa Royals",
+   "a": "Punjab Golden Fighters",
+   "hs": "65/6 (9)",
+   "as": "65/10 (7.5)",
+   "note": "Match tied",
    "t": "Result",
-   "d": "2026-12-19T03:30:00"
+   "d": "2026-12-18T15:30:00"
   },
   {
    "st": "done",
-   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Punjab",
-   "a": "Maharashtra",
-   "hs": "315/5 (48.1)",
-   "as": "314/8 (50)",
-   "note": "Punjab won by 5 wkts",
+   "comp": "92nd Match · Group D",
+   "h": "Real Challengers Bengaluru",
+   "a": "Coral Strikers Lakshadweep",
+   "hs": "102/5 (9)",
+   "as": "32/8 (9)",
+   "note": "Real Challengers Bengaluru won by 70 runs",
    "t": "Result",
-   "d": "2026-12-19T03:30:00"
+   "d": "2026-12-18T13:30:00"
   },
   {
    "st": "done",
-   "comp": "Semi Final 2 (A1 v B2) · ACC Womens U19 Asia Cup 2026",
-   "h": "India Women U19",
-   "a": "Bangladesh Women U19",
-   "hs": "141/4 (20)",
-   "as": "86/10 (17.3)",
-   "note": "India Women U19 won by 55 runs",
+   "comp": "91st Match · Group D",
+   "h": "Jharkhand Vanguard",
+   "a": "Hima Hawks North East",
+   "hs": "105/5 (9)",
+   "as": "39/10 (7.4)",
+   "note": "Jharkhand Vanguard won by 66 runs",
    "t": "Result",
-   "d": "2026-12-18T09:00:00"
+   "d": "2026-12-18T11:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "90th Match · Super 16 (A2 V A4)",
+   "h": "Uttara Raptors",
+   "a": "Mumbai Royals",
+   "hs": "85/8 (9)",
+   "as": "88/4 (7.5)",
+   "note": "Mumbai Royals won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-18T09:30:00"
   },
   {
    "st": "done",
@@ -117,17 +128,6 @@
    "note": "Singapore won by 1 run",
    "t": "Result",
    "d": "2026-12-19T02:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "2nd Match · Thailand T20I Tri-Series",
-   "h": "Thailand",
-   "a": "Philippines",
-   "hs": "122/5 (17.3)",
-   "as": "121/7 (20)",
-   "note": "Thailand won by 5 wkts",
-   "t": "Result",
-   "d": "2026-12-18T06:30:00"
   },
   {
    "st": "live",
@@ -295,59 +295,59 @@
    "d": "2026-12-19T03:30:00"
   },
   {
-   "st": "live",
-   "comp": "94th Match · Group D",
-   "h": "Jharkhand Vanguard",
-   "a": "South Zone PDC",
-   "hs": "108/7 (9)",
-   "as": "31/4 (5)",
-   "note": "South Zone PDC need 78 runs in 24 balls",
-   "t": "LIVE",
-   "d": "2026-12-19T09:30:00"
+   "st": "done",
+   "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Puducherry",
+   "a": "Uttar Pradesh",
+   "hs": "180/10 (29.2)",
+   "as": "359/5 (50)",
+   "note": "Uttar Pradesh won by 179 runs",
+   "t": "Result",
+   "d": "2026-12-19T03:30:00"
   },
   {
    "st": "done",
-   "comp": "93rd Match · Group D",
-   "h": "MP Malwa Royals",
-   "a": "Punjab Golden Fighters",
-   "hs": "65/6 (9)",
-   "as": "65/10 (7.5)",
-   "note": "Match tied",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Delhi",
+   "a": "Rajasthan",
+   "hs": "376/9 (50)",
+   "as": "310/10 (47.5)",
+   "note": "Delhi won by 66 runs",
    "t": "Result",
-   "d": "2026-12-18T15:30:00"
+   "d": "2026-12-19T03:30:00"
   },
   {
    "st": "done",
-   "comp": "92nd Match · Group D",
-   "h": "Real Challengers Bengaluru",
-   "a": "Coral Strikers Lakshadweep",
-   "hs": "102/5 (9)",
-   "as": "32/8 (9)",
-   "note": "Real Challengers Bengaluru won by 70 runs",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Himachal Pradesh",
+   "a": "Chhattisgarh",
+   "hs": "244/9 (50)",
+   "as": "309/7 (50)",
+   "note": "Chhattisgarh won by 65 runs",
    "t": "Result",
-   "d": "2026-12-18T13:30:00"
+   "d": "2026-12-19T03:30:00"
   },
   {
    "st": "done",
-   "comp": "91st Match · Group D",
-   "h": "Jharkhand Vanguard",
-   "a": "Hima Hawks North East",
-   "hs": "105/5 (9)",
-   "as": "39/10 (7.4)",
-   "note": "Jharkhand Vanguard won by 66 runs",
+   "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
+   "h": "Punjab",
+   "a": "Maharashtra",
+   "hs": "315/5 (48.1)",
+   "as": "314/8 (50)",
+   "note": "Punjab won by 5 wkts",
    "t": "Result",
-   "d": "2026-12-18T11:30:00"
+   "d": "2026-12-19T03:30:00"
   },
   {
    "st": "done",
-   "comp": "90th Match · Super 16 (A2 V A4)",
-   "h": "Uttara Raptors",
-   "a": "Mumbai Royals",
-   "hs": "85/8 (9)",
-   "as": "88/4 (7.5)",
-   "note": "Mumbai Royals won by 6 wkts",
+   "comp": "Semi Final 2 (A1 v B2) · ACC Womens U19 Asia Cup 2026",
+   "h": "India Women U19",
+   "a": "Bangladesh Women U19",
+   "hs": "141/4 (20)",
+   "as": "86/10 (17.3)",
+   "note": "India Women U19 won by 55 runs",
    "t": "Result",
-   "d": "2026-12-18T09:30:00"
+   "d": "2026-12-18T09:00:00"
   },
   {
    "st": "live",
@@ -559,8 +559,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-19T12:18:25.946Z",
- "updated": "2026-12-19T12:18:25.946Z",
+ "cricketAt": "2026-12-19T12:35:05.930Z",
+ "updated": "2026-12-19T12:35:05.930Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
