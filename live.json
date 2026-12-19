@@ -1,16 +1,5 @@
 {
- "football": [
-  {
-   "key": "serie-a",
-   "st": "done",
-   "h": "Lecce",
-   "a": "Inter",
-   "hs": 1,
-   "as": 5,
-   "t": "Full time",
-   "utc": "2026-12-18T19:45:00Z"
-  }
- ],
+ "football": [],
  "fcomps": [
   "premier-league",
   "champions-league",
@@ -19,7 +8,7 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T15:34:02.783Z",
+ "footballAt": "2026-12-19T15:45:29.379Z",
  "cricket": [
   {
    "st": "live",
@@ -507,7 +496,7 @@
   }
  ],
  "cricketAt": "2026-12-19T15:34:02.783Z",
- "updated": "2026-12-19T15:34:02.783Z",
+ "updated": "2026-12-19T15:45:29.379Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
