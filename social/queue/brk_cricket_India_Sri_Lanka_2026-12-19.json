@@ -1,0 +1,23 @@
+{
+ "key": "brk:cricket:India|Sri Lanka:2026-12-19",
+ "kind": "brk",
+ "caption": "🏏 Sri Lanka posted 311/5. India need 312 to win and the chase is under way (19/0, 1.4 overs).\n\nFollow it live on scoreclub.xyz\n\n#Cricket #CricketLive #SriLanka #India #ScoreClub",
+ "drafted": "2026-12-19T12:55:18.023Z",
+ "expires": "2026-12-19T14:05:18.023Z",
+ "facts": {
+  "head": "Target 312",
+  "comp": "3rd ODI · Sri Lanka tour of India",
+  "h": {
+   "name": "Sri Lanka",
+   "score": "311/5",
+   "overs": "50 overs"
+  },
+  "a": {
+   "name": "India",
+   "score": "19/0",
+   "overs": "1.4 overs"
+  },
+  "note": "India chasing 312. Can Sri Lanka defend it?",
+  "photo": "site photo"
+ }
+}
