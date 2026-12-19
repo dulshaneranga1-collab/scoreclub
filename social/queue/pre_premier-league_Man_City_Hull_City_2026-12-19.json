@@ -1,0 +1,19 @@
+{
+ "key": "pre:premier-league:Man City|Hull City:2026-12-19",
+ "kind": "pre",
+ "caption": "⚽ Man City v Hull City in 1 hour!\nPremier League\n\nWho wins this one? Tell us below 👇\nLive on scoreclub.xyz\n\n#PremierLeague #PL #Football #ManCity #HullCity #ScoreClub",
+ "drafted": "2026-12-19T13:48:30.959Z",
+ "expires": "2026-12-19T15:08:30.959Z",
+ "facts": {
+  "head": "Kick-off in 1 hour",
+  "comp": "Premier League",
+  "h": {
+   "name": "Man City"
+  },
+  "a": {
+   "name": "Hull City"
+  },
+  "note": "Who wins this one? Tell us below 👇",
+  "photo": "site photo"
+ }
+}
