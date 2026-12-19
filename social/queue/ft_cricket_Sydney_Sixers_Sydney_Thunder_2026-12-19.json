@@ -1,0 +1,23 @@
+{
+ "key": "ft:cricket:Sydney Sixers|Sydney Thunder:2026-12-19",
+ "kind": "ft",
+ "caption": "🏏 Sydney Thunder won by 5 runs (DLS method), 17 Overs game due to rain, target 169!\nSydney Thunder 163/6 (17) · Sydney Sixers 163/7 (17)\n6th Match · Big Bash League 2026-27\n\nFull scorecard on scoreclub.xyz\n\n#Cricket #CricketLive #SydneyThunder #SydneySixers #ScoreClub",
+ "drafted": "2026-12-19T13:11:52.449Z",
+ "expires": "2026-12-20T01:11:52.449Z",
+ "facts": {
+  "head": "Sydney Thunder win!",
+  "comp": "6th Match · Big Bash League 2026-27",
+  "h": {
+   "name": "Sydney Thunder",
+   "score": "163/6",
+   "overs": "17 overs"
+  },
+  "a": {
+   "name": "Sydney Sixers",
+   "score": "163/7",
+   "overs": "17 overs"
+  },
+  "note": "Sydney Thunder won by 5 runs (DLS method), 17 Overs game due to rain, target 169",
+  "photo": "site photo"
+ }
+}
