@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:28:21.982Z",
+ "updated": "2026-12-19T06:51:56.548Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -68,14 +68,6 @@
    "channel": "NBA"
   },
   {
-   "sport": "nhl",
-   "id": "E8yDow2nKbo",
-   "title": "Ducks vs. Wild | NHL Highlights | Dec 18, 2026",
-   "published": "2026-12-19T04:04:21+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "nba",
    "id": "tHjn2MHZifU",
    "title": "CLIPPERS at HEAT | FULL GAME HIGHLIGHTS | December 18, 2026",
@@ -124,52 +116,28 @@
    "channel": "NBA"
   },
   {
-   "sport": "nhl",
-   "id": "KCUWuOgZdZ0",
-   "title": "Canadiens vs. Sabres | NHL Highlights | Dec 18, 2026",
-   "published": "2026-12-19T03:35:16+00:00",
+   "sport": "serie-a",
+   "id": "ShQe0nQjMiY",
+   "title": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+   "published": "2026-12-19T01:44:12+00:00",
    "shorts": false,
-   "channel": "NHL"
+   "channel": "Serie A"
   },
   {
-   "sport": "nhl",
-   "id": "PB2I39JSZFc",
-   "title": "Sabres tie it LATE, win it INSTANTLY in OT vs. Canadiens",
-   "published": "2026-12-19T03:28:58+00:00",
+   "sport": "serie-a",
+   "id": "rjvbgT0TY0Q",
+   "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+   "published": "2026-12-18T23:29:07+00:00",
    "shorts": false,
-   "channel": "NHL"
+   "channel": "Serie A"
   },
   {
-   "sport": "nhl",
-   "id": "ZaoynPhlJCo",
-   "title": "Predators vs. Rangers | NHL Highlights | Dec 18, 2026",
-   "published": "2026-12-19T03:15:01+00:00",
+   "sport": "serie-a",
+   "id": "E3Wwx_HwXUk",
+   "title": "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27",
+   "published": "2026-12-18T22:39:59+00:00",
    "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "IpN0to4ftjE",
-   "title": "Kraken vs. Penguins | NHL Highlights | Dec 18, 2026",
-   "published": "2026-12-19T03:08:50+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "cSEdRCWpvk4",
-   "title": "Erik Karlsson ties it AND wins it in OT for Penguins over Kraken!",
-   "published": "2026-12-19T03:01:09+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
-   "sport": "nhl",
-   "id": "XSpy2Cfafe8",
-   "title": "Red Wings vs. Flyers | NHL Highlights | Dec 18, 2026",
-   "published": "2026-12-19T02:56:21+00:00",
-   "shorts": false,
-   "channel": "NHL"
+   "channel": "Serie A"
   },
   {
    "sport": "la-liga",
@@ -178,6 +146,14 @@
    "published": "2026-12-18T21:00:10+00:00",
    "shorts": false,
    "channel": "LALIGA EA SPORTS"
+  },
+  {
+   "sport": "serie-a",
+   "id": "ZFhFniGKsMY",
+   "title": "Game, Set and Match Lazio | FROSINONE-LAZIO | HIGHLIGHTS | Serie A 2026/27",
+   "published": "2026-12-18T20:19:26+00:00",
+   "shorts": false,
+   "channel": "Serie A"
   },
   {
    "sport": "la-liga",
@@ -212,20 +188,20 @@
    "channel": "LALIGA EA SPORTS"
   },
   {
-   "sport": "f1",
-   "id": "1_QDZU_scos",
-   "title": "The Most Dramatic Moments Of The 2026 F1 Season",
-   "published": "2026-12-18T17:00:43+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
    "sport": "premier-league",
    "id": "jo5GGqjGCL0",
    "title": "Arsenal Fans Had NO IDEA What Was Coming... | Arsenal v Man Utd 2023/24",
    "published": "2026-12-18T13:00:25+00:00",
    "shorts": false,
    "channel": "Premier League"
+  },
+  {
+   "sport": "serie-a",
+   "id": "SH1_GFBacjg",
+   "title": "ATALANTA-NAPOLI 2-1 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+   "published": "2026-12-18T12:00:36+00:00",
+   "shorts": false,
+   "channel": "Serie A"
   },
   {
    "sport": "premier-league",
@@ -244,6 +220,22 @@
    "channel": "Premier League"
   },
   {
+   "sport": "serie-a",
+   "id": "hpuBq8z41mc",
+   "title": "🔴 PRE-MATCH LIVE | ROMA-JUVENTUS | Serie A Enilive 2026/27",
+   "published": "2026-12-18T10:46:13+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
+   "sport": "serie-a",
+   "id": "eZ1etjTQJQ0",
+   "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+   "published": "2026-12-18T08:00:07+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
    "sport": "premier-league",
    "id": "GciRepPEz6I",
    "title": "How To Bolster Your BENCH! | FPL Podcast 2026/7",
@@ -260,6 +252,14 @@
    "channel": "Premier League"
   },
   {
+   "sport": "serie-a",
+   "id": "hZzde4JYtrI",
+   "title": "ROMA-JUVENTUS 3-3 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+   "published": "2026-12-17T14:00:07+00:00",
+   "shorts": false,
+   "channel": "Serie A"
+  },
+  {
    "sport": "premier-league",
    "id": "KlEpkgfZQnE",
    "title": "How Iraola's Tactics Have TRANSFORMED Wirtz",
@@ -268,60 +268,12 @@
    "channel": "Premier League"
   },
   {
-   "sport": "f1",
-   "id": "qh_ThKx5EZE",
-   "title": "Kimi Antonelli: ‘Winning Is The Best Feeling’ | F1 Beyond The Grid Podcast",
-   "published": "2026-12-16T17:30:32+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
    "sport": "premier-league",
    "id": "vqIV75vENHA",
    "title": "Liverpool Win The Title In Style! | Liverpool v Tottenham Hotspur 2024/25",
    "published": "2026-12-16T11:00:17+00:00",
    "shorts": false,
    "channel": "Premier League"
-  },
-  {
-   "sport": "f1",
-   "id": "R4rFolPz_sc",
-   "title": "Alex Dunne's Best Moments | 2026 FIA Formula 2 Championship",
-   "published": "2026-12-15T15:00:18+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "f1",
-   "id": "7WNQ7gfnv6E",
-   "title": "Fred Vasseur Departs Ferrari | All Nine Victories As Team Principal",
-   "published": "2026-12-14T18:03:44+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "f1",
-   "id": "1hAWuKaGkyI",
-   "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
-   "published": "2026-12-14T14:15:35+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "f1",
-   "id": "8O9FVa-OE-s",
-   "title": "Ugo Ugochukwu's Road To Glory! | 2026 FIA Formula 3 Championship",
-   "published": "2026-12-14T14:00:24+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "f1",
-   "id": "-IQaTiYfF54",
-   "title": "F1 2026 Season Montage",
-   "published": "2026-12-13T17:00:24+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
   }
  ]
 }
