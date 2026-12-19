@@ -39,62 +39,18 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T10:16:33.440Z",
+ "footballAt": "2026-12-19T10:33:15.750Z",
  "cricket": [
   {
    "st": "live",
-   "comp": "6th Match · Big Bash League 2026-27",
-   "h": "Sydney Thunder",
-   "a": "Sydney Sixers",
-   "hs": "163/6 (17)",
+   "comp": "4th Match · Thailand T20I Tri-Series",
+   "h": "Thailand",
+   "a": "Singapore",
+   "hs": "",
    "as": "",
-   "note": "Innings Break",
+   "note": "Singapore opt to bat",
    "t": "LIVE",
-   "d": "2026-12-19T08:15:00"
-  },
-  {
-   "st": "done",
-   "comp": "5th Match · Big Bash League 2026-27",
-   "h": "Melbourne Stars",
-   "a": "Adelaide Strikers",
-   "hs": "157/5 (19.2)",
-   "as": "155/5 (20)",
-   "note": "Melbourne Stars won by 5 wkts",
-   "t": "Result",
-   "d": "2026-12-18T08:15:00"
-  },
-  {
-   "st": "live",
-   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Mpumalanga Rhinos",
-   "a": "Limpopo",
-   "hs": "151/10 (50)",
-   "as": "452/9 (106.3) & 119/2 (47)",
-   "note": "Day 2: Stumps - Mpumalanga Rhinos trail by 182 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Northern Cape",
-   "a": "KwaZulu-Natal Inland Tuskers",
-   "hs": "175/10 (64.5)",
-   "as": "240/8 (82.3)",
-   "note": "Day 2: Stumps - KwaZulu-Natal Inland Tuskers lead by 65 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
-   "h": "Border",
-   "a": "Eastern Storm",
-   "hs": "249/10 (76.4) & 107/4 (38)",
-   "as": "203/10 (60)",
-   "note": "Day 2: Stumps - Border lead by 153 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
+   "d": "2026-12-19T06:30:00"
   },
   {
    "st": "done",
@@ -142,17 +98,6 @@
   },
   {
    "st": "done",
-   "comp": "2nd ODI · Australia Women tour of Sri Lanka",
-   "h": "Sri Lanka Women",
-   "a": "Australia Women",
-   "hs": "40/3 (5.4)",
-   "as": "170/1 (27.2)",
-   "note": "No result due to rain",
-   "t": "Result",
-   "d": "2026-12-18T04:30:00"
-  },
-  {
-   "st": "done",
    "comp": "6th Match · Bhutan T20I Tri-Series",
    "h": "Maldives",
    "a": "Bahrain",
@@ -168,8 +113,8 @@
    "h": "Gujarat",
    "a": "Hyderabad",
    "hs": "289/10 (49.5)",
-   "as": "53/2 (10.2)",
-   "note": "Hyderabad need 237 runs",
+   "as": "178/5 (34)",
+   "note": "Hyderabad need 112 runs",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
@@ -179,8 +124,8 @@
    "h": "Jammu and Kashmir",
    "a": "Haryana",
    "hs": "255/9 (50)",
-   "as": "74/1 (16)",
-   "note": "Haryana need 182 runs",
+   "as": "197/3 (35.2)",
+   "note": "Haryana need 59 runs in 88 balls",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
@@ -190,8 +135,8 @@
    "h": "Saurashtra",
    "a": "Services",
    "hs": "334/7 (50)",
-   "as": "66/2 (12.3)",
-   "note": "Saurashtra need 269 runs",
+   "as": "233/3 (38)",
+   "note": "Saurashtra need 102 runs in 72 balls",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
@@ -201,8 +146,8 @@
    "h": "Andhra",
    "a": "Bihar",
    "hs": "375/5 (50)",
-   "as": "57/3 (11.3)",
-   "note": "Bihar need 319 runs",
+   "as": "197/3 (32)",
+   "note": "Bihar need 179 runs",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
@@ -212,8 +157,8 @@
    "h": "Uttarakhand",
    "a": "Vidarbha",
    "hs": "245/10 (49.3)",
-   "as": "65/1 (12)",
-   "note": "Vidarbha need 181 runs",
+   "as": "218/3 (36)",
+   "note": "Vidarbha need 28 runs in 84 balls",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
@@ -222,9 +167,9 @@
    "comp": "Group A · Vijay Hazare Trophy Elite 2026-27",
    "h": "Railways",
    "a": "Baroda",
-   "hs": "65/2 (16)",
+   "hs": "179/6 (39)",
    "as": "293/6 (50)",
-   "note": "Railways need 229 runs",
+   "note": "Railways need 115 runs in 66 balls",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
@@ -234,20 +179,20 @@
    "h": "Tamil Nadu",
    "a": "Madhya Pradesh",
    "hs": "331/5 (50)",
-   "as": "77/2 (13.5)",
-   "note": "Madhya Pradesh need 255 runs",
+   "as": "170/4 (33)",
+   "note": "Madhya Pradesh need 162 runs",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
   {
-   "st": "live",
+   "st": "done",
    "comp": "Group B · Vijay Hazare Trophy Elite 2026-27",
    "h": "Mumbai",
    "a": "Jharkhand",
-   "hs": "100/3 (16.5)",
+   "hs": "223/3 (31.4)",
    "as": "221/10 (46.1)",
-   "note": "Mumbai need 122 runs",
-   "t": "LIVE",
+   "note": "Mumbai won by 7 wkts",
+   "t": "Result",
    "d": "2026-12-19T03:30:00"
   },
   {
@@ -255,9 +200,9 @@
    "comp": "Group C · Vijay Hazare Trophy Elite 2026-27",
    "h": "Chandigarh",
    "a": "Goa",
-   "hs": "31/3 (10)",
+   "hs": "134/6 (32)",
    "as": "264/7 (50)",
-   "note": "Chandigarh need 234 runs",
+   "note": "Chandigarh need 131 runs",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
@@ -267,8 +212,8 @@
    "h": "Bengal",
    "a": "Odisha",
    "hs": "442/4 (50)",
-   "as": "124/2 (13)",
-   "note": "Odisha need 319 runs",
+   "as": "341/4 (38)",
+   "note": "Odisha need 102 runs in 72 balls",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
@@ -277,9 +222,9 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Tripura",
    "a": "Kerala",
-   "hs": "54/3 (12)",
+   "hs": "141/6 (34)",
    "as": "237/8 (50)",
-   "note": "Tripura need 184 runs",
+   "note": "Tripura need 97 runs",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
@@ -288,20 +233,9 @@
    "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
    "h": "Karnataka",
    "a": "Assam",
-   "hs": "104/0 (17)",
+   "hs": "293/1 (42.3)",
    "as": "326/9 (50)",
-   "note": "Karnataka need 223 runs",
-   "t": "LIVE",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "Group D · Vijay Hazare Trophy Elite 2026-27",
-   "h": "Puducherry",
-   "a": "Uttar Pradesh",
-   "hs": "75/4 (14.4)",
-   "as": "359/5 (50)",
-   "note": "Puducherry need 285 runs",
+   "note": "Karnataka need 34 runs in 45 balls",
    "t": "LIVE",
    "d": "2026-12-19T03:30:00"
   },
@@ -348,17 +282,6 @@
    "note": "India Women U19 won by 55 runs",
    "t": "Result",
    "d": "2026-12-18T09:00:00"
-  },
-  {
-   "st": "done",
-   "comp": "Semi Final 1 (B1 v A2) · ACC Womens U19 Asia Cup 2026",
-   "h": "Sri Lanka Women U19",
-   "a": "Pakistan Women U19",
-   "hs": "87/4 (13.3)",
-   "as": "83/8 (20)",
-   "note": "Sri Lanka Women U19 won by 6 wkts",
-   "t": "Result",
-   "d": "2026-12-18T04:30:00"
   },
   {
    "st": "live",
@@ -557,10 +480,65 @@
    "note": "Day 3: Stumps - New Zealand lead by 46 runs",
    "t": "LIVE",
    "d": "2026-12-17T00:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "6th Match · Big Bash League 2026-27",
+   "h": "Sydney Thunder",
+   "a": "Sydney Sixers",
+   "hs": "163/6 (17)",
+   "as": "",
+   "note": "Innings Break",
+   "t": "LIVE",
+   "d": "2026-12-19T08:15:00"
+  },
+  {
+   "st": "done",
+   "comp": "5th Match · Big Bash League 2026-27",
+   "h": "Melbourne Stars",
+   "a": "Adelaide Strikers",
+   "hs": "157/5 (19.2)",
+   "as": "155/5 (20)",
+   "note": "Melbourne Stars won by 5 wkts",
+   "t": "Result",
+   "d": "2026-12-18T08:15:00"
+  },
+  {
+   "st": "live",
+   "comp": "15th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Mpumalanga Rhinos",
+   "a": "Limpopo",
+   "hs": "151/10 (50)",
+   "as": "452/9 (106.3) & 119/2 (47)",
+   "note": "Day 2: Stumps - Mpumalanga Rhinos trail by 182 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "14th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Northern Cape",
+   "a": "KwaZulu-Natal Inland Tuskers",
+   "hs": "175/10 (64.5)",
+   "as": "240/8 (82.3)",
+   "note": "Day 2: Stumps - KwaZulu-Natal Inland Tuskers lead by 65 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "13th Match · CSA Three-Day Series Division Two 2026-27",
+   "h": "Border",
+   "a": "Eastern Storm",
+   "hs": "249/10 (76.4) & 107/4 (38)",
+   "as": "203/10 (60)",
+   "note": "Day 2: Stumps - Border lead by 153 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-19T10:16:33.440Z",
- "updated": "2026-12-19T10:16:33.440Z",
+ "cricketAt": "2026-12-19T10:33:15.750Z",
+ "updated": "2026-12-19T10:33:15.750Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
