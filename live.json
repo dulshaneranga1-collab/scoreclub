@@ -1,5 +1,36 @@
 {
- "football": [],
+ "football": [
+  {
+   "key": "serie-a",
+   "st": "done",
+   "h": "Frosinone",
+   "a": "Lazio",
+   "hs": 2,
+   "as": 6,
+   "t": "Full time",
+   "utc": "2026-12-18T17:30:00Z"
+  },
+  {
+   "key": "bundesliga",
+   "st": "done",
+   "h": "Bayern",
+   "a": "Bremen",
+   "hs": 2,
+   "as": 0,
+   "t": "Full time",
+   "utc": "2026-12-18T19:30:00Z"
+  },
+  {
+   "key": "serie-a",
+   "st": "done",
+   "h": "Lecce",
+   "a": "Inter",
+   "hs": 1,
+   "as": 5,
+   "t": "Full time",
+   "utc": "2026-12-18T19:45:00Z"
+  }
+ ],
  "fcomps": [
   "premier-league",
   "champions-league",
@@ -8,73 +39,150 @@
   "bundesliga",
   "ligue-1"
  ],
- "footballAt": "2026-12-19T06:58:22.089Z",
+ "footballAt": "2026-12-19T07:03:17.020Z",
  "cricket": [
   {
-   "st": "done",
-   "comp": "24th Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Uganda",
-   "a": "United Arab Emirates",
-   "hs": "96/10 (28.1)",
-   "as": "101/1 (13.3)",
-   "note": "United Arab Emirates won by 9 wkts",
-   "t": "Result",
-   "d": "2026-12-18T03:15:00"
+   "st": "live",
+   "comp": "2nd Unofficial Test · England Lions tour of South Africa",
+   "h": "South Africa A",
+   "a": "England Lions",
+   "hs": "",
+   "as": "378/5 (90)",
+   "note": "Day 1: Stumps - England Lions opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-18T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
+   "h": "Nagaland",
+   "a": "Sikkim",
+   "hs": "",
+   "as": "274/6 (50)",
+   "note": "Innings Break",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
+   "h": "Mizoram",
+   "a": "Manipur",
+   "hs": "",
+   "as": "214/8 (48)",
+   "note": "Manipur opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
+   "h": "Meghalaya",
+   "a": "Arunachal Pradesh",
+   "hs": "",
+   "as": "206/10 (46)",
+   "note": "Innings Break",
+   "t": "LIVE",
+   "d": "2026-12-19T03:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "1st Test · England tour of South Africa",
+   "h": "South Africa",
+   "a": "England",
+   "hs": "150/10 (50.5)",
+   "as": "372/10 (93.2) & 88/2 (20)",
+   "note": "Day 2: Stumps - England lead by 310 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "TEST",
+   "h": "North West - Eastvaal Renault Dragons",
+   "a": "Knights",
+   "hs": "318/4 (76)",
+   "as": "277/10 (95.1)",
+   "note": "Day 2: Stumps - North West - Eastvaal Renault Dragons lead by 41 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "24th Match · CSA Four-Day Series Division One 2026-27",
+   "h": "Dolphins",
+   "a": "Titans",
+   "hs": "245/10 (70.4)",
+   "as": "143/10 (48) & 212/5 (65)",
+   "note": "Day 2: Stumps - Titans lead by 110 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "23rd Match · CSA Four-Day Series Division One 2026-27",
+   "h": "Warriors",
+   "a": "Western Province",
+   "hs": "170/10 (66.4)",
+   "as": "122/10 (44.1) & 154/4 (48)",
+   "note": "Day 2: Stumps - Western Province lead by 106 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "22nd Match · CSA Four-Day Series Division One 2026-27",
+   "h": "Boland",
+   "a": "Lions",
+   "hs": "147/9 (64)",
+   "as": "405/9 (128)",
+   "note": "Day 2: Stumps - Boland trail by 258 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T08:00:00"
   },
   {
    "st": "done",
-   "comp": "23rd Match · ICC Cricket World Cup Qualifier Play-off 2026",
-   "h": "Nepal",
-   "a": "Namibia",
-   "hs": "240/8 (50)",
-   "as": "232/10 (50)",
-   "note": "Nepal won by 8 runs",
+   "comp": "Qualifier 2 · International League T20 2026",
+   "h": "Gulf Giants",
+   "a": "Dubai Capitals",
+   "hs": "164/10 (20)",
+   "as": "114/10 (18.2)",
+   "note": "Gulf Giants won by 50 runs",
    "t": "Result",
-   "d": "2026-12-18T03:15:00"
+   "d": "2026-12-18T14:30:00"
+  },
+  {
+   "st": "live",
+   "comp": "Only unofficial Test · England A Women tour of India 2026",
+   "h": "India A Women",
+   "a": "England A Women",
+   "hs": "",
+   "as": "107/3 (33.4)",
+   "note": "Day 1: 2nd Session - England A Women opt to bat",
+   "t": "LIVE",
+   "d": "2026-12-19T04:00:00"
+  },
+  {
+   "st": "live",
+   "comp": "2nd Test · New Zealand tour of Australia",
+   "h": "Australia",
+   "a": "New Zealand",
+   "hs": "362/8 (114.4)",
+   "as": "384/10 (131.3)",
+   "note": "Day 3: 3rd Session - Australia trail by 22 runs",
+   "t": "LIVE",
+   "d": "2026-12-17T00:30:00"
   },
   {
    "st": "done",
-   "comp": "93rd Match · Group D",
-   "h": "MP Malwa Royals",
-   "a": "Punjab Golden Fighters",
-   "hs": "65/6 (9)",
-   "as": "65/10 (7.5)",
-   "note": "Match tied",
+   "comp": "1st ODI · Bangladesh Women tour of New Zealand 2026",
+   "h": "New Zealand Women",
+   "a": "Bangladesh Women",
+   "hs": "227/2 (42.5)",
+   "as": "224/7 (50)",
+   "note": "New Zealand Women won by 8 wkts",
    "t": "Result",
-   "d": "2026-12-18T15:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "92nd Match · Group D",
-   "h": "Real Challengers Bengaluru",
-   "a": "Coral Strikers Lakshadweep",
-   "hs": "102/5 (9)",
-   "as": "32/8 (9)",
-   "note": "Real Challengers Bengaluru won by 70 runs",
-   "t": "Result",
-   "d": "2026-12-18T13:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "91st Match · Group D",
-   "h": "Jharkhand Vanguard",
-   "a": "Hima Hawks North East",
-   "hs": "105/5 (9)",
-   "as": "39/10 (7.4)",
-   "note": "Jharkhand Vanguard won by 66 runs",
-   "t": "Result",
-   "d": "2026-12-18T11:30:00"
-  },
-  {
-   "st": "done",
-   "comp": "90th Match · Super 16 (A2 V A4)",
-   "h": "Uttara Raptors",
-   "a": "Mumbai Royals",
-   "hs": "85/8 (9)",
-   "as": "88/4 (7.5)",
-   "note": "Mumbai Royals won by 6 wkts",
-   "t": "Result",
-   "d": "2026-12-18T09:30:00"
+   "d": "2026-12-18T02:00:00"
   },
   {
    "st": "live",
@@ -352,147 +460,70 @@
    "d": "2026-12-18T04:30:00"
   },
   {
-   "st": "live",
-   "comp": "2nd Unofficial Test · England Lions tour of South Africa",
-   "h": "South Africa A",
-   "a": "England Lions",
-   "hs": "",
-   "as": "378/5 (90)",
-   "note": "Day 1: Stumps - England Lions opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-18T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
-   "h": "Nagaland",
-   "a": "Sikkim",
-   "hs": "",
-   "as": "122/3 (23)",
-   "note": "Sikkim opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
-   "h": "Mizoram",
-   "a": "Manipur",
-   "hs": "",
-   "as": "59/3 (21)",
-   "note": "Manipur opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "Plate · Vijay Hazare Trophy Plate 2026",
-   "h": "Meghalaya",
-   "a": "Arunachal Pradesh",
-   "hs": "",
-   "as": "87/5 (23)",
-   "note": "Arunachal Pradesh opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-19T03:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "1st Test · England tour of South Africa",
-   "h": "South Africa",
-   "a": "England",
-   "hs": "150/10 (50.5)",
-   "as": "372/10 (93.2) & 88/2 (20)",
-   "note": "Day 2: Stumps - England lead by 310 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "TEST",
-   "h": "North West - Eastvaal Renault Dragons",
-   "a": "Knights",
-   "hs": "318/4 (76)",
-   "as": "277/10 (95.1)",
-   "note": "Day 2: Stumps - North West - Eastvaal Renault Dragons lead by 41 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "24th Match · CSA Four-Day Series Division One 2026-27",
-   "h": "Dolphins",
-   "a": "Titans",
-   "hs": "245/10 (70.4)",
-   "as": "143/10 (48) & 212/5 (65)",
-   "note": "Day 2: Stumps - Titans lead by 110 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "23rd Match · CSA Four-Day Series Division One 2026-27",
-   "h": "Warriors",
-   "a": "Western Province",
-   "hs": "170/10 (66.4)",
-   "as": "122/10 (44.1) & 154/4 (48)",
-   "note": "Day 2: Stumps - Western Province lead by 106 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "22nd Match · CSA Four-Day Series Division One 2026-27",
-   "h": "Boland",
-   "a": "Lions",
-   "hs": "147/9 (64)",
-   "as": "405/9 (128)",
-   "note": "Day 2: Stumps - Boland trail by 258 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T08:00:00"
+   "st": "done",
+   "comp": "24th Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Uganda",
+   "a": "United Arab Emirates",
+   "hs": "96/10 (28.1)",
+   "as": "101/1 (13.3)",
+   "note": "United Arab Emirates won by 9 wkts",
+   "t": "Result",
+   "d": "2026-12-18T03:15:00"
   },
   {
    "st": "done",
-   "comp": "Qualifier 2 · International League T20 2026",
-   "h": "Gulf Giants",
-   "a": "Dubai Capitals",
-   "hs": "164/10 (20)",
-   "as": "114/10 (18.2)",
-   "note": "Gulf Giants won by 50 runs",
+   "comp": "23rd Match · ICC Cricket World Cup Qualifier Play-off 2026",
+   "h": "Nepal",
+   "a": "Namibia",
+   "hs": "240/8 (50)",
+   "as": "232/10 (50)",
+   "note": "Nepal won by 8 runs",
    "t": "Result",
-   "d": "2026-12-18T14:30:00"
-  },
-  {
-   "st": "live",
-   "comp": "Only unofficial Test · England A Women tour of India 2026",
-   "h": "India A Women",
-   "a": "England A Women",
-   "hs": "",
-   "as": "47/0 (13)",
-   "note": "Day 1: 1st Session - England A Women opt to bat",
-   "t": "LIVE",
-   "d": "2026-12-19T04:00:00"
-  },
-  {
-   "st": "live",
-   "comp": "2nd Test · New Zealand tour of Australia",
-   "h": "Australia",
-   "a": "New Zealand",
-   "hs": "290/7 (96)",
-   "as": "384/10 (131.3)",
-   "note": "Day 3: Tea Break - Australia trail by 94 runs",
-   "t": "LIVE",
-   "d": "2026-12-17T00:30:00"
+   "d": "2026-12-18T03:15:00"
   },
   {
    "st": "done",
-   "comp": "1st ODI · Bangladesh Women tour of New Zealand 2026",
-   "h": "New Zealand Women",
-   "a": "Bangladesh Women",
-   "hs": "227/2 (42.5)",
-   "as": "224/7 (50)",
-   "note": "New Zealand Women won by 8 wkts",
+   "comp": "93rd Match · Group D",
+   "h": "MP Malwa Royals",
+   "a": "Punjab Golden Fighters",
+   "hs": "65/6 (9)",
+   "as": "65/10 (7.5)",
+   "note": "Match tied",
    "t": "Result",
-   "d": "2026-12-18T02:00:00"
+   "d": "2026-12-18T15:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "92nd Match · Group D",
+   "h": "Real Challengers Bengaluru",
+   "a": "Coral Strikers Lakshadweep",
+   "hs": "102/5 (9)",
+   "as": "32/8 (9)",
+   "note": "Real Challengers Bengaluru won by 70 runs",
+   "t": "Result",
+   "d": "2026-12-18T13:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "91st Match · Group D",
+   "h": "Jharkhand Vanguard",
+   "a": "Hima Hawks North East",
+   "hs": "105/5 (9)",
+   "as": "39/10 (7.4)",
+   "note": "Jharkhand Vanguard won by 66 runs",
+   "t": "Result",
+   "d": "2026-12-18T11:30:00"
+  },
+  {
+   "st": "done",
+   "comp": "90th Match · Super 16 (A2 V A4)",
+   "h": "Uttara Raptors",
+   "a": "Mumbai Royals",
+   "hs": "85/8 (9)",
+   "as": "88/4 (7.5)",
+   "note": "Mumbai Royals won by 6 wkts",
+   "t": "Result",
+   "d": "2026-12-18T09:30:00"
   },
   {
    "st": "done",
@@ -539,8 +570,8 @@
    "d": "2026-12-17T08:00:00"
   }
  ],
- "cricketAt": "2026-12-19T06:46:57.903Z",
- "updated": "2026-12-19T06:58:22.089Z",
+ "cricketAt": "2026-12-19T07:03:17.020Z",
+ "updated": "2026-12-19T07:03:17.020Z",
  "crestsAt": "2026-12-18T16:25:56.455Z",
  "crests": {
   "Atalanta": "https://crests.football-data.org/102.png",
