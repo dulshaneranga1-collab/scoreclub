@@ -1,0 +1,19 @@
+{
+ "key": "pre:premier-league:Brentford|Newcastle:2026-12-19",
+ "kind": "pre",
+ "caption": "⚽ Brentford v Newcastle in 1 hour!\nPremier League\n\nWho wins this one? Tell us below 👇\nLive on scoreclub.xyz\n\n#PremierLeague #PL #Football #Brentford #Newcastle #ScoreClub",
+ "drafted": "2026-12-19T11:16:00.376Z",
+ "expires": "2026-12-19T12:36:00.376Z",
+ "facts": {
+  "head": "Kick-off in 1 hour",
+  "comp": "Premier League",
+  "h": {
+   "name": "Brentford"
+  },
+  "a": {
+   "name": "Newcastle"
+  },
+  "note": "Who wins this one? Tell us below 👇",
+  "photo": "site photo"
+ }
+}
