@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:22:20.978Z",
+ "updated": "2026-12-19T14:46:35.292Z",
  "channels": {
   "cricket": {
    "id": "UCt2JXOLNxqry7B_4rRZME3Q",
@@ -51,6 +51,30 @@
   }
  },
  "items": [
+  {
+   "sport": "bundesliga",
+   "id": "3v8NJEP_74A",
+   "title": "VfL Wolfsburg vs. DSC Arminia Bielefeld | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-19T14:18:04+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "nTlYL49Rd7k",
+   "title": "CRAZIEST 7-Goal Thriller? | KARLSRUHER SC - DYNAMO DRESDEN | Highlights | Matchday 16 – Bundesliga 2",
+   "published": "2026-12-19T14:17:18+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "UHNCqZe2Gj8",
+   "title": "FC St. Pauli vs. Hertha BSC | Matchday 16 - Bundesliga 2 2026/27",
+   "published": "2026-12-19T14:17:14+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
   {
    "sport": "f1",
    "id": "eFeqpSTpNCA",
@@ -180,14 +204,6 @@
    "channel": "NHL"
   },
   {
-   "sport": "nhl",
-   "id": "ZaoynPhlJCo",
-   "title": "Predators vs. Rangers | NHL Highlights | Dec 18, 2026",
-   "published": "2026-12-19T03:15:01+00:00",
-   "shorts": false,
-   "channel": "NHL"
-  },
-  {
    "sport": "serie-a",
    "id": "ShQe0nQjMiY",
    "title": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
@@ -204,14 +220,6 @@
    "channel": "NFL"
   },
   {
-   "sport": "bundesliga",
-   "id": "0e7FWbbF81A",
-   "title": "FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
-   "published": "2026-12-19T00:47:47+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
    "sport": "serie-a",
    "id": "rjvbgT0TY0Q",
    "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
@@ -226,22 +234,6 @@
    "published": "2026-12-18T22:39:59+00:00",
    "shorts": false,
    "channel": "Serie A"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "AQIZOXaqyMU",
-   "title": "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga",
-   "published": "2026-12-18T22:39:05+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "BMYuZNj9Omw",
-   "title": "FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27",
-   "published": "2026-12-18T22:01:48+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
   },
   {
    "sport": "la-liga",
@@ -282,30 +274,6 @@
    "published": "2026-12-18T19:58:18+00:00",
    "shorts": false,
    "channel": "LALIGA EA SPORTS"
-  },
-  {
-   "sport": "la-liga",
-   "id": "JLFt0YQ0OfQ",
-   "title": "SEVILLA FC vs R. RACING CLUB | RUEDA DE PRENSA",
-   "published": "2026-12-18T19:55:59+00:00",
-   "shorts": false,
-   "channel": "LALIGA EA SPORTS"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "AstNzII7lP0",
-   "title": "FC Energie Cottbus vs. Holstein Kiel | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-18T19:48:31+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
-  },
-  {
-   "sport": "bundesliga",
-   "id": "eeejeUY5EuY",
-   "title": "1. FC Nürnberg vs. VFL Osnabrück | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-18T19:45:47+00:00",
-   "shorts": false,
-   "channel": "Bundesliga"
   },
   {
    "sport": "nfl",
@@ -486,24 +454,40 @@
   {
    "sport": "bundesliga",
    "id": "HB0yuAbBXCk",
-   "title": "LIVE 🔴 Karlsruher SC vs. SG Dynamo Dresden | Matchday 16 - Bundesliga 2 2026/27",
+   "title": "Karlsruher SC vs. SG Dynamo Dresden | Matchday 16 - Bundesliga 2 2026/27",
    "published": "2026-12-16T13:28:19+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
   {
    "sport": "bundesliga",
-   "id": "UHNCqZe2Gj8",
-   "title": "LIVE 🔴 FC St. Pauli vs. Hertha BSC | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:16+00:00",
+   "id": "e77aUWRS2UI",
+   "title": "LIVE 🔴 SV Elversberg vs. Hamburger SV | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-16T13:27:55+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
   {
    "sport": "bundesliga",
-   "id": "3v8NJEP_74A",
-   "title": "LIVE 🔴 VfL Wolfsburg vs. DSC Arminia Bielefeld | Matchday 16 - Bundesliga 2 2026/27",
-   "published": "2026-12-16T13:28:14+00:00",
+   "id": "ktwe9FRPZhg",
+   "title": "LIVE 🔴 1. FSV Mainz 05 vs. 1. FC Köln | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-16T13:27:53+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "7WSaTT9tHAU",
+   "title": "LIVE 🔴 FC Augsburg vs. SC Paderborn 07 | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-16T13:27:50+00:00",
+   "shorts": false,
+   "channel": "Bundesliga"
+  },
+  {
+   "sport": "bundesliga",
+   "id": "zuUk9I8os5A",
+   "title": "LIVE 🔴 Bayer 04 Leverkusen vs. Eintracht Frankfurt | Matchday 14 - Bundesliga 2026/27",
+   "published": "2026-12-16T13:27:48+00:00",
    "shorts": false,
    "channel": "Bundesliga"
   },
@@ -536,14 +520,6 @@
    "id": "1hAWuKaGkyI",
    "title": "Fred Vasseur Resigns: What Next For Ferrari? | Official F1 Podcast",
    "published": "2026-12-14T14:15:35+00:00",
-   "shorts": false,
-   "channel": "FORMULA 1"
-  },
-  {
-   "sport": "f1",
-   "id": "8O9FVa-OE-s",
-   "title": "Ugo Ugochukwu's Road To Glory! | 2026 FIA Formula 3 Championship",
-   "published": "2026-12-14T14:00:24+00:00",
    "shorts": false,
    "channel": "FORMULA 1"
   },
